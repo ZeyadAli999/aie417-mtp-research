@@ -67,7 +67,7 @@ def run(args, config):
     # Match dropout randomness after the MTP-only initialization.
     torch.manual_seed(args.seed)
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay, foreach=False)
-    scaler = torch.amp.GradScaler("cuda", enabled=args.precision == "fp16", init_scale=4096)
+    scaler = torch.amp.GradScaler("cuda", enabled=args.precision == "fp16", init_scale=128)
     parameter_count = sum(p.numel() for p in model.parameters() if p.requires_grad)
     aux_parameters = sum(p.numel() for p in model.aux.parameters()) if model.aux is not None else 0
     if device.type == "cuda":
@@ -119,6 +119,7 @@ def run(args, config):
         "data": {key: value for key, value in data_metadata.items() if key != "splits"},
         "hardware": {"device": device.type, "name": torch.cuda.get_device_name() if device.type == "cuda" else "CPU",
                      "torch": str(torch.__version__), "cuda_runtime": torch.version.cuda},
+        "initial_loss_scale": 128 if args.precision == "fp16" else None,
         "trainable_parameters": parameter_count, "additional_parameters": aux_parameters,
         "optimizer_updates": len(history), "tokens_processed": input_tokens, "training_seconds": elapsed,
         "peak_cuda_allocated_bytes": torch.cuda.max_memory_allocated() if device.type == "cuda" else None,
@@ -151,7 +152,7 @@ def main():
     parser.add_argument("--weight-decay", type=float, default=0.01)
     parser.add_argument("--lambda-aux", type=float, default=0.5)
     parser.add_argument("--device", choices=["cuda", "cpu"], default="cuda")
-    parser.add_argument("--precision", choices=["fp32", "fp16", "bf16"], default="fp16")
+    parser.add_argument("--precision", choices=["fp32", "fp16", "bf16"], default="bf16")
     parser.add_argument("--no-checkpoint", action="store_true")
     args = parser.parse_args()
     if min(args.updates, args.batch_size, args.eval_batches if args.eval_batches is not None else 1) < 1:
