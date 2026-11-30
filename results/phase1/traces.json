@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "columns": [
+    "update",
+    "tokens_processed",
+    "head1_loss",
+    "head2_loss",
+    "loss"
+  ],
+  "metadata": {
+    "config.json": "f70308a0628a9df64a7742b076a0691d559686d8a0f32cc56c02bd58b928d96c",
+    "metrics.json": "114ba843847c7d43ae3ecc58aff6d57f84654181e4deb7dd307e38c6917ad215"
+  },
+  "traces": {
+    "ntp": {
+      "file": "ntp-updates.csv.gz",
+      "sha256": "3fe37c5320fe90a3259ea829cb325feb100313b7553a44ba5b118b7982e0c205",
+      "rows": 19015
+    },
+    "mtp": {
+      "file": "mtp-updates.csv.gz",
+      "sha256": "5ce0b8ceb10178d2eded9002115b06db3e5f10477f1c0dbbb28df80a973b56f6",
+      "rows": 19015
+    }
+  }
+}

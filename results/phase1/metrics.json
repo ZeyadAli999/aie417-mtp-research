@@ -1,0 +1,160 @@
+{
+  "experiment": "phase1-controlled",
+  "variants": {
+    "ntp": {
+      "config": {
+        "variant": "ntp",
+        "updates": 19015,
+        "batch_size": 1,
+        "eval_batches": null,
+        "seed": 417,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "bf16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "987c22756ce3e679c737d9b05d3bf382bb145800",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu128",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.12.7",
+        "os": "Windows",
+        "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "cuda_runtime": "12.8"
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "48096290845a351baf43e1f16c2c3c77186e5b2a932212377b0e21e40c2a2de9",
+        "validation": "dbd11fd46ce332367fe157b9ffe94446cf6158d33a94f071ae7866ac42a81c26"
+      },
+      "trainable_parameters": 81912576,
+      "additional_parameters": 0,
+      "optimizer_updates": 19015,
+      "tokens_processed": 2393698,
+      "initial_validation": {
+        "cross_entropy": 4.500965205493607,
+        "perplexity": 90.10405827461969,
+        "top1_accuracy": 0.25837946161271796,
+        "valid_targets": 245511,
+        "correct": 63435
+      },
+      "validation": {
+        "cross_entropy": 3.870442556314553,
+        "perplexity": 47.96360798211089,
+        "top1_accuracy": 0.3442086097975243,
+        "valid_targets": 245511,
+        "correct": 84507
+      },
+      "training_seconds": 1618.4406300000428,
+      "elapsed_wall_seconds": 1787.8799152374268,
+      "logging_seconds_within_training": 2.960170599795674,
+      "recovery_checkpoint_seconds": 129.25089350000235,
+      "final_checkpoint_seconds": 1.720242400000643,
+      "initial_validation_seconds": 20.198773599999186,
+      "final_validation_seconds": 18.24090350000006,
+      "peak_cuda_allocated_bytes": 1659833344,
+      "peak_cuda_reserved_bytes": 1900019712,
+      "resume_segments": [],
+      "failures": [],
+      "training_head1_loss": {
+        "first": 5.057826519012451,
+        "last": 3.757904291152954,
+        "mean_over_updates": 3.8470786277658293
+      }
+    },
+    "mtp": {
+      "config": {
+        "variant": "mtp",
+        "updates": 19015,
+        "batch_size": 1,
+        "eval_batches": null,
+        "seed": 417,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "bf16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "987c22756ce3e679c737d9b05d3bf382bb145800",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu128",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.12.7",
+        "os": "Windows",
+        "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "cuda_runtime": "12.8"
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "48096290845a351baf43e1f16c2c3c77186e5b2a932212377b0e21e40c2a2de9",
+        "validation": "dbd11fd46ce332367fe157b9ffe94446cf6158d33a94f071ae7866ac42a81c26"
+      },
+      "trainable_parameters": 82502400,
+      "additional_parameters": 589824,
+      "optimizer_updates": 19015,
+      "tokens_processed": 2393698,
+      "initial_validation": {
+        "cross_entropy": 4.500965205493607,
+        "perplexity": 90.10405827461969,
+        "top1_accuracy": 0.25837946161271796,
+        "valid_targets": 245511,
+        "correct": 63435
+      },
+      "validation": {
+        "cross_entropy": 3.8781128809873917,
+        "perplexity": 48.33291898479753,
+        "top1_accuracy": 0.34324327626868045,
+        "valid_targets": 245511,
+        "correct": 84270
+      },
+      "training_seconds": 1623.966256500229,
+      "elapsed_wall_seconds": 1719.8825557231903,
+      "logging_seconds_within_training": 2.4652614002006885,
+      "recovery_checkpoint_seconds": 55.83428680000179,
+      "final_checkpoint_seconds": 0.514890699998432,
+      "initial_validation_seconds": 20.964202500001193,
+      "final_validation_seconds": 18.58194580000054,
+      "peak_cuda_allocated_bytes": 1684365824,
+      "peak_cuda_reserved_bytes": 1929379840,
+      "resume_segments": [],
+      "failures": [],
+      "training_head1_loss": {
+        "first": 5.057826519012451,
+        "last": 3.7626535892486572,
+        "mean_over_updates": 3.8606659705352695
+      },
+      "training_head2_loss": {
+        "first": 48.73674774169922,
+        "last": 5.212801456451416,
+        "mean_over_updates": 5.872827501020015
+      }
+    }
+  }
+}
