@@ -1,11 +1,11 @@
-# IEEE conference paper draft
+# Phase 1 IEEE conference paper
 
 - [LaTeX manuscript](phase1-paper.tex)
 - [Compiled PDF](phase1-paper.pdf)
 - [Verified bibliography](references.bib)
 - [Generated Phase 1 number definitions](phase1-metrics.tex)
 
-The manuscript uses the IEEEtran conference class. It presents the completed Phase 1 study and the proposed Phase 2 method separately. Replace the marked author and affiliation placeholders before submission.
+The manuscript uses the IEEEtran conference class and lists the confirmed authors and shared affiliation for AIE417. It presents the completed Phase 1 study and the proposed Phase 2 method separately.
 
 From the repository root, run `python paper/build_metrics.py --check` to verify the LaTeX values against the immutable Phase 1 metrics. Add `--figure` with Matplotlib 3.10.9 to regenerate the paper's single-column validation plot. The training curves use the published Phase 1 figure directly. With a standard IEEEtran-capable TeX installation, change to the `paper` directory and run `latexmk -pdf phase1-paper.tex`.
 
