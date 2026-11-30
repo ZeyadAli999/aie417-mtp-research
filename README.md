@@ -2,6 +2,11 @@
 
 Phase 1 compares next-token prediction with a two-horizon objective on DistilGPT2 and WikiText-2. The experiment uses the official WikiText splits and evaluates both variants on their next-token predictions.
 
+- [Completed Phase 1 comparison, archive, and figures](results/phase1/README.md)
+- [Frozen configuration and exact measured metrics](results/phase1/config.json) ([metrics JSON](results/phase1/metrics.json))
+- [IEEE conference paper draft and build instructions](paper/README.md)
+- [GA-MTP research proposal](docs/RESEARCH_PROPOSAL.md), [Phase 2 protocol](docs/PHASE2_PROTOCOL.md), and [instructor discussion guide](docs/DISCUSSION_GUIDE.md)
+
 ## Setup
 
 Use Python 3.12. For a fresh Windows CUDA 12.8 environment, the Windows dependency specification pins the PyTorch wheel with its SHA-256 and constrains its supporting packages:
@@ -16,25 +21,18 @@ For CPU tests, create a fresh venv, activate it, then run `python -m pip install
 
 The development machine temporarily uses `.venv-dev` from `python -m venv --system-site-packages .venv-dev`. It inherits the existing PyTorch 2.11.0+cu128 and Transformers 5.8.0 and installs missing data and test dependencies locally. Set `$py = ".\.venv-dev\Scripts\python.exe"` for that environment. System packages make it machine-specific.
 
-## Phase 1 smoke run
+## Verify Phase 1 without training
 
 ```powershell
 & $py -m pytest -q
-& $py -m mtp.data --output data/wikitext2-128 --sequence-length 128
-& $py -m mtp.train --variant ntp --updates 20 --eval-batches 32 --output runs/smoke-ntp
-& $py -m mtp.train --variant mtp --updates 20 --eval-batches 32 --output runs/smoke-mtp
+& $py tools/publish_phase1.py --verify-only
+& $py paper/build_metrics.py --check
 ```
 
-First use downloads the pinned model and dataset from Hugging Face. Use a fresh output directory per run. Prepared splits, per-step metrics and weights stay local. See [architecture](docs/ARCHITECTURE.md), [protocol](docs/EXPERIMENT_PROTOCOL.md), and [progress](docs/PROGRESS.md).
+With Matplotlib 3.10.9, run `python tools/publish_phase1.py --output reproduced-figures` to recreate the published figures directly from the archived traces. See the [architecture](docs/ARCHITECTURE.md), [historical experiment protocol](docs/EXPERIMENT_PROTOCOL.md), and [progress notes](docs/PROGRESS.md).
 
-## Controlled Phase 1 run
+## Historical training and Phase 2
 
-The [frozen config](experiments/phase1.json) runs NTP and MTP sequentially on the RTX 3050. Use the existing prepared dataset and the same clean commit when resuming.
+The [frozen Phase 1 run](experiments/phase1.json) ran NTP and MTP sequentially on the same local RTX 3050. The repository retains the training, recovery, and standalone Head 1 evaluation CLIs for review. The final weights, prepared splits, and full raw logs remain local. The held-out test split remains reserved.
 
-```powershell
-& $py -m mtp.experiment
-& $py -m mtp.experiment --resume
-& $py -m mtp.evaluate --checkpoint runs/phase1-controlled/ntp/checkpoint.pt --split validation
-```
-
-Use the first command for a fresh run, the second only after an interruption, and the third for independent Head 1 evaluation. Validation is the evaluation CLI default. The held-out test split requires explicit `--split test` and is reserved for final evaluation. Each training variant keeps a local `events.jsonl`, console log, full metrics, inference checkpoint and the latest two recovery files, saved at update 0, every 1,000 updates and the run endpoint. The launcher resumes from the newest recovery file and skips a completed variant.
+All future training for this project will run on Kaggle. GA-MTP is a proposal at this stage. See the [comparison, ablations, and Kaggle prerequisites](docs/PHASE2_PROTOCOL.md).

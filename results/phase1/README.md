@@ -29,4 +29,6 @@ The event logs and saved histories agree at every update. The per-update token c
 - [Raw Head 1 training traces](head1-training.png). Every recorded update is plotted on shared scales.
 - [Validation perplexity and accuracy](validation.png), [training time and CUDA memory](runtime-memory.png), and [parameter counts](parameters.png).
 
-The full raw logs and model weights remain local under the ignored `runs/phase1-controlled/` directory. To regenerate the compact artifacts, run `python tools/publish_phase1.py` with Matplotlib 3.10.9 and both completed run directories available.
+The [NTP trace](ntp-updates.csv.gz) and [MTP trace](mtp-updates.csv.gz) each contain one row per optimizer update. Columns are update, cumulative nonpadding tokens, primary loss, auxiliary loss (blank for NTP), and the actual combined objective. Values use round-trip decimal precision. The [trace manifest](traces.json) records counts, columns, and SHA-256 checksums. Its checked metadata files preserve source commit, package versions, hardware, run metadata, pinned data and model revisions, and hashes.
+
+From the repository root, run `python tools/publish_phase1.py --verify-only` to check the archive with the standard library, or `python tools/publish_phase1.py --output reproduced-figures` with Matplotlib 3.10.9 to regenerate all four figures. Neither command requires raw runs, a dataset download, CUDA, or checkpoint files. The full logs and model weights remain local under the ignored `runs/phase1-controlled/` directory.

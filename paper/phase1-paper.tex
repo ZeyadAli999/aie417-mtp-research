@@ -1,0 +1,129 @@
+\RequirePackage[T1]{fontenc}
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,graphicx,booktabs,cite,url}
+\graphicspath{{./}{../results/phase1/}}
+\input{phase1-metrics.tex}
+
+\title{Evaluating Multi-Token Prediction in Small Pretrained Language Models: Controlled Baselines and Gradient-Aligned Auxiliary Learning}
+\author{\IEEEauthorblockN{[Author name(s) to be supplied]}
+\IEEEauthorblockA{[Affiliation to be supplied]}}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare next-token prediction (NTP) and a two-horizon multi-token prediction (MTP) objective when fine-tuning DistilGPT2 on WikiText-2. The models start from identical pretrained weights and train for \PhaseUpdates{} updates over the same \PhaseInputTokens{} input tokens. On \PhaseValTargets{} validation targets, NTP achieves \PhaseNtpPPL{} perplexity and \PhaseNtpAcc\% top-1 accuracy, compared with \PhaseMtpPPL{} and \PhaseMtpAcc\% for standard MTP. These differences are small and reflect a single seed. The randomly initialized second head begins with a much larger loss than the primary head, motivating a proposed controller that uses the direction and magnitude of gradients at the final shared representation. We specify the controller and its evaluation protocol. The gradient-aligned method has not been implemented or evaluated.
+\end{abstract}
+
+\begin{IEEEkeywords}
+language modeling, multi-token prediction, auxiliary loss, gradient alignment
+\end{IEEEkeywords}
+
+\section{Introduction}
+A causal language model ordinarily predicts the next token. Multi-token prediction supplies supervision for multiple future positions from the same prefix, which may encourage representations useful over a longer horizon \cite{gloeckle2024}. In a small pretrained model, adding a randomly initialized prediction head raises a separate question: how should its learning signal be weighted relative to the existing head? A constant weight is easy to reproduce, but leaves the direction and size of the auxiliary gradient unexamined.
+
+We ask three questions. (Q1) Under a matched fine-tuning budget, how do Base NTP and Standard MTP compare on next-token validation metrics and resource use? (Q2) In a future matched comparison, can an adaptive weight improve next-token perplexity over Standard MTP? (Q3) What do the direction gate and the magnitude cap contribute individually, and how much overhead do they incur? Phase 1 addresses Q1. Q2 and Q3 define Phase 2.
+
+\section{Related Work}
+Gloeckle \emph{et al.} \cite{gloeckle2024} predict several successive tokens using independent transformer heads on a shared trunk and a shared vocabulary projection. Their design motivates our multiple horizons and shared projection. We use a single linear transformation for the second horizon and fine-tune a small pretrained model, so the results do not reproduce their architecture or training setting.
+
+GradNorm \cite{chen2018} adapts task weights to balance gradient magnitudes and relative training rates. Monitoring a shared part of the network informs our use of gradient norms, but our proposal is a fixed rule at a hidden tensor. It does not learn task weights or target relative training rates. Du \emph{et al.} \cite{du2018} use the positive part of a gradient cosine to modulate an auxiliary contribution. We apply that idea to a representation-space diagnostic, combine it with a magnitude cap, and make no claim that the parameter-space analysis carries over.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.84\textwidth]{head1-training.png}
+\caption{Unsmoothed next-token training loss at every optimizer update. The panels use the same axes and plot the primary loss for both variants.}
+\label{fig:trace}
+\end{figure*}
+
+\section{Phase 1 Methodology}
+\subsection{Models and losses}
+Let $h_t$ be the final shared representation at position $t$, conditioned only on $x_{\leq t}$, and let $W$ denote the existing vocabulary projection tied to the input embeddings. Base NTP uses logits $Wh_t$ for $x_{t+1}$. Standard MTP also uses logits $WAh_t$ for $x_{t+2}$, where $A$ is an independently initialized, bias-free $768\times 768$ linear map. Both use the same pretrained DistilGPT2 starting weights \cite{distilgpt2}. Standard MTP adds \PhaseAddedParams{} trainable parameters.
+
+For horizon $i$, let $\mathcal{V}_i$ be the valid prediction positions in the batch and let $\ell_i(t)$ be the cross-entropy for target $x_{t+i}$ at position $t$. The sums extend over batch and time:
+\begin{equation}
+L_i =
+\begin{cases}
+|\mathcal{V}_i|^{-1}\sum_{t\in\mathcal{V}_i}\ell_i(t), & |\mathcal{V}_i|>0,\\
+0, & |\mathcal{V}_i|=0.
+\end{cases}
+\end{equation}
+The objectives are $L_{\mathrm{NTP}}=L_1$ and $L_{\mathrm{MTP}}=L_1+0.5L_2$. An empty head contributes zero gradient.
+
+\subsection{Data, shifts, and masks}
+We use the pinned DistilGPT2 tokenizer and official WikiText-2 raw splits \cite{wikitext}. Each article receives one end-of-sequence token (EOS). Nonoverlapping, length-128 windows are formed within articles, and tails are padded. The padding ID equals EOS, so the valid mask is constructed from sequence lengths rather than token IDs. Targets at horizons one and two are aligned once. A target contributes only if its source-through-target span is valid within the window. The final evaluation uses only Head 1, aggregates cross-entropy and top-1 accuracy by valid token, and exponentiates mean cross-entropy for perplexity.
+
+The CPU tests cover exact target shifts, padding, genuine EOS, empty heads, causal attention, gradient flow, and agreement with the model's next-token API. They also check token-weighted evaluation and checkpoint round trips. A deterministic interruption test reproduces the tiny model, optimizer, loss history, and random states across resume. A separate CUDA probe verifies that a saved recovery checkpoint can resume optimizer updates.
+
+\subsection{Controlled settings}
+Both local runs used seed 417, identical shuffled sequence order, one sequence per update, BF16 autocast, and AdamW with learning rate $10^{-4}$, weight decay $0.01$, and gradient clipping at $1.0$. They ran sequentially on one RTX 3050 Laptop GPU under PyTorch 2.11.0+cu128 and Transformers 5.8.0. Each completed \PhaseUpdates{} optimizer updates over \PhaseInputTokens{} nonpadding input tokens. Configuration, revisions, hashes, software versions, and per-update training traces are released in the Phase 1 evidence archive. We evaluated the shared start and the terminal checkpoints on the complete validation split. The held-out test split was reserved.
+
+\section{Phase 1 Results}
+Both models improved from the same starting cross-entropy of \PhaseStartCE, perplexity of \PhaseStartPPL, and accuracy of \PhaseStartAcc\%. Table~\ref{tab:phase1} reports the terminal results on \PhaseValTargets{} Head 1 targets. Standalone evaluation reproduced them from the saved checkpoints.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\columnwidth]{phase1-validation.png}
+\caption{Initial and terminal scores on the same full validation split.}
+\label{fig:validation}
+\end{figure}
+
+\begin{table}[tb]
+\caption{Measured Phase 1 results on the local RTX 3050.}
+\label{tab:phase1}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrr}
+\toprule
+Metric & NTP & MTP \\
+\midrule
+Validation cross-entropy & \PhaseNtpCE & \PhaseMtpCE \\
+Validation perplexity & \PhaseNtpPPL & \PhaseMtpPPL \\
+Validation top-1 (\%) & \PhaseNtpAcc & \PhaseMtpAcc \\
+Correct validation targets & \PhaseNtpCorrect & \PhaseMtpCorrect \\
+Mean training Head 1 loss & \PhaseNtpTrainHeadOne & \PhaseMtpTrainHeadOne \\
+Mean training Head 2 loss & --- & \PhaseMtpTrainHeadTwo \\
+Active optimizer loop (min) & \PhaseNtpLoop & \PhaseMtpLoop \\
+Elapsed run time (min) & \PhaseNtpElapsed & \PhaseMtpElapsed \\
+Recovery checkpoint I/O (s) & \PhaseNtpCheckpoint & \PhaseMtpCheckpoint \\
+Peak CUDA allocated (MiB) & \PhaseNtpAllocated & \PhaseMtpAllocated \\
+Peak CUDA reserved (MiB) & \PhaseNtpReserved & \PhaseMtpReserved \\
+Trainable parameters & \PhaseNtpParams & \PhaseMtpParams \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+NTP finishes with \PhasePPLGap{} lower perplexity and \PhaseCorrectGap{} more correct predictions, a \PhaseAccGap{} percentage-point difference. This is a descriptive comparison for one seed, one backbone, and one trained pass, and does not establish consistent superiority. The traces in Fig.~\ref{fig:trace} compare the same Head 1 objective at every update. Figure~\ref{fig:validation} shows the initial and final validation scores. Active loop times were similar. The elapsed-time gap largely reflects different measured checkpoint overhead. Equal input tokens and updates do not imply equal floating-point work: MTP computes a second projection and loss.
+
+\section{Proposed Gradient-Aligned MTP}
+The first Standard MTP auxiliary loss was \PhaseFirstHeadTwo, while the primary loss was \PhaseFirstHeadOne. The size of a loss alone does not identify the size or direction of its gradient. We propose diagnosing both at the common final hidden tensor $h$ and adjusting the second loss only when its direction and scale are suitable according to that diagnostic.
+
+Let $g_i=\nabla_h L_i$, flattened on the same batch, time, and feature coordinates. Invalid positions contribute zero through the loss masks. Define $a=\lVert g_1\rVert_2$ and $b=\lVert g_2\rVert_2$. When both norms are valid and nonzero,
+\begin{align}
+c &= \langle g_1,g_2\rangle/(ab), &
+S &= \max(0,c), \\
+M &= \min\left(1,\frac{a}{\lambda_{\max}b+\epsilon}\right), &
+\lambda_{\max} &= 0.5, \\
+\lambda_t &= \lambda_{\max}SM, \\
+L_{\mathrm{GA}} &= L_1+\operatorname{sg}(\lambda_t)L_2.
+\end{align}
+Here $\operatorname{sg}$ stops the gradient. The cap bounds the weighted auxiliary gradient norm by $a$ at $h$. Use FP32 norms and dot products, clamp the finite cosine to $[-1,1]$, and set $\epsilon=10^{-12}$. If either norm is at most $\epsilon$ or the auxiliary has no valid targets, use $\lambda_t=0$ and mark the cosine undefined. If the primary has no valid targets, skip the optimizer update. Nonfinite values are recorded as numerical failures.
+
+Compute two vector--Jacobian products with respect to $h$ alone, retaining the forward graph and disabling higher-order differentiation. This exposes the two head-to-hidden gradients without materializing separate model-parameter gradient vectors. Reduce the detached gradients and then perform one ordinary backward pass through the weighted loss. The tied embedding/output projection still receives its normal gradients in that backward pass. Any FP16 diagnostic path must be checked for loss scaling and underflow before freezing precision.
+
+\section{Planned Phase 2 Evaluation}
+All future training will run on Kaggle. Rerun Base NTP, Standard MTP, and GA-MTP under a common accelerator type, image, package setup, and verified precision. Verify accelerator and numerical support explicitly, especially for BF16 on T4 and stability under FP16. Kaggle access and quota remain unverified. Local Phase 1 timings are separate from the future Kaggle comparison.
+
+Keep the pinned dataset, tokenizer, starting backbone and per-seed data order, and match the token and update budgets. Predefine seeds 417, 418, and 419 where resources permit. Report per-seed differences and descriptive variation. Compare GA-MTP with Standard MTP on full-validation Head 1 perplexity as the primary metric. Report Head 1 cross-entropy and accuracy, test metrics after freezing settings, time, memory, parameter counts, the cosine and auxiliary-weight distributions, and the share of updates with zero weight. Test an alignment-only weight $\lambda_{\max}S$ and a magnitude-cap-only weight $\lambda_{\max}M$ with the same safeguards.
+
+\section{Limitations and Conclusion}
+Hidden-space alignment is a proxy for parameter-gradient alignment. The trunk Jacobian changes gradient geometry, and the tied projection also receives direct gradients outside the measured path. The controller may suppress useful auxiliary learning, and two diagnostic passes add compute and can raise memory use. Even if the diagnostic responds as intended, GA-MTP may fail to beat either baseline. Phase 1 also uses a single seed, a small dataset, and one pretrained backbone with uncertain prior exposure to benchmark text.
+
+Phase 1 establishes a reproducible local baseline: both objectives improved on full validation, with a small observed edge for NTP under the frozen settings. The proposed controller turns the auxiliary-gradient hypothesis into a comparison with predefined metrics and ablations. Its benefit and cost remain to be measured.
+
+\section*{AI Assistance Disclosure}
+Codex assisted with software implementation, testing, experiment execution, evidence packaging, and manuscript drafting. Author names and affiliations remain placeholders pending contributor confirmation and review.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

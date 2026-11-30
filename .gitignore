@@ -4,6 +4,7 @@ __pycache__/
 *.py[cod]
 .env*
 *.pdf
+!/paper/phase1-paper.pdf
 *.pem
 *.key
 kaggle.json
