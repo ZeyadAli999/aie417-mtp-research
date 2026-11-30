@@ -1,5 +1,7 @@
 # Phase 1 progress
 
+The controlled experiment is complete. See the [measured comparison](../results/phase1/README.md) for the full validation results, matched data budget, training costs, and figures. The sections below record the earlier preparation and smoke tests.
+
 The feature branch implements pinned WikiText preparation, matched full-parameter training, Head 1 validation, and weights-only checkpoints. All 15 numerical CPU tests passed with pytest 9.0.2.
 
 ## Prepared data

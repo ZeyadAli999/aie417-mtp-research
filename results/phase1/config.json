@@ -1,0 +1,44 @@
+{
+  "experiment": "phase1-controlled",
+  "variants": [
+    "ntp",
+    "mtp"
+  ],
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "data": {
+    "model": "distilbert/distilgpt2",
+    "model_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "dataset": "Salesforce/wikitext",
+    "dataset_config": "wikitext-2-raw-v1",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "sequence_length": 128,
+    "packing_version": 1
+  },
+  "prepared_sha256": {
+    "train": "48096290845a351baf43e1f16c2c3c77186e5b2a932212377b0e21e40c2a2de9",
+    "validation": "dbd11fd46ce332367fe157b9ffe94446cf6158d33a94f071ae7866ac42a81c26"
+  },
+  "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+  "validation_target_sha256": "5ab88b3d4af862974f5c533f8d2440bbdf99e18df6928b4fc73dcaf244663061",
+  "expected": {
+    "train_tokens": 2393698,
+    "validation_targets": 245511
+  },
+  "optimizer": "AdamW",
+  "gradient_clip_norm": 1.0,
+  "training": {
+    "seed": 417,
+    "updates": 19015,
+    "batch_size": 1,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "lambda_aux": 0.5,
+    "device": "cuda",
+    "precision": "bf16",
+    "eval_batches": null,
+    "initial_validation": true,
+    "checkpoint_every": 1000,
+    "keep": 2,
+    "no_checkpoint": false
+  }
+}
