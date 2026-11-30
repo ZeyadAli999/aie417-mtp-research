@@ -26,3 +26,15 @@ The development machine temporarily uses `.venv-dev` from `python -m venv --syst
 ```
 
 First use downloads the pinned model and dataset from Hugging Face. Use a fresh output directory per run. Prepared splits, per-step metrics and weights stay local. See [architecture](docs/ARCHITECTURE.md), [protocol](docs/EXPERIMENT_PROTOCOL.md), and [progress](docs/PROGRESS.md).
+
+## Controlled Phase 1 run
+
+The [frozen config](experiments/phase1.json) runs NTP and MTP sequentially on the RTX 3050. Use the existing prepared dataset and the same clean commit when resuming.
+
+```powershell
+& $py -m mtp.experiment
+& $py -m mtp.experiment --resume
+& $py -m mtp.evaluate --checkpoint runs/phase1-controlled/ntp/checkpoint.pt --split validation
+```
+
+Use the first command for a fresh run, the second only after an interruption, and the third for independent Head 1 evaluation. Validation is the evaluation CLI default. The held-out test split requires explicit `--split test` and is reserved for final evaluation. Each training variant keeps a local `events.jsonl`, console log, full metrics, inference checkpoint and the latest two recovery files, saved at update 0, every 1,000 updates and the run endpoint. The launcher resumes from the newest recovery file and skips a completed variant.

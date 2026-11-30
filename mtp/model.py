@@ -6,6 +6,8 @@ from torch import nn
 from torch.nn import functional as F
 from transformers import GPT2Config, GPT2LMHeadModel
 
+from .recovery import atomic_save
+
 
 class Predictor(nn.Module):
     def __init__(self, lm: GPT2LMHeadModel, variant: str):
@@ -32,10 +34,10 @@ class Predictor(nn.Module):
         return primary, auxiliary
 
     def save_checkpoint(self, path: Path, metadata: dict):
-        torch.save({
+        atomic_save(path, {
             "format_version": 1, "variant": self.variant, "config": self.lm.config.to_dict(),
             "state_dict": self.state_dict(), "metadata": metadata,
-        }, path)
+        })
 
     @classmethod
     def load_checkpoint(cls, path: Path):
