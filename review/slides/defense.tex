@@ -1,0 +1,319 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+\usepackage{amsmath,booktabs,graphicx}
+\definecolor{paper}{HTML}{F5F1E6}
+\definecolor{ink}{HTML}{222923}
+\definecolor{green}{HTML}{30584E}
+\definecolor{red}{HTML}{8C422F}
+\setbeamercolor{normal text}{fg=ink,bg=paper}
+\setbeamercolor{frametitle}{fg=paper,bg=green}
+\setbeamercolor{structure}{fg=green}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+\setbeamertemplate{footline}{\hfill\color{green}\scriptsize\insertframenumber\hspace{8mm}\vspace{2mm}}
+\graphicspath{{../../paper/final/figures/}}
+\input{../../paper/phase1-metrics.tex}
+\newcommand{\stamp}[1]{\par\vfill{\footnotesize\color{green}#1}}
+\newcommand{\metric}[1]{{\fontsize{30}{33}\selectfont\color{red}#1}}
+\newcommand{\tagline}[1]{{\small\color{green}\textbf{#1}}\par\smallskip}
+\begin{document}
+
+\begin{frame}[plain]
+\tagline{AIE417  /  SELECTED TOPICS IN AI 1}
+\vspace{6mm}
+{\fontsize{28}{31}\selectfont\bfseries Does gradient alignment help\\multi-token prediction?\par}
+\vspace{4mm}
+{\large Two phases of controlled fine-tuning on DistilGPT2}\par
+\vspace{6mm}
+Zeyad Said, Khaled Mohamed, and Fatema Fathy\\
+Alamein International University
+\end{frame}
+
+\begin{frame}{One prefix can supervise two predictions}
+\begin{columns}[c,onlytextwidth]
+\column{.51\textwidth}
+\centering
+\textbf{Causal prefix $x_{\le t}$}\\
+$\downarrow$\\
+Shared hidden state $h_t$\\
+$\swarrow \hspace{17mm}\searrow$\\
+\begin{tabular}{c@{\hspace{5mm}}c}
+$Wh_t$ & $WAh_t$\\
+predicts $x_{t+1}$ & predicts $x_{t+2}$
+\end{tabular}
+\column{.44\textwidth}
+\textbf{NTP} predicts the token at $t+1$.
+\medskip
+
+\textbf{Standard MTP} adds the target at $t+2$.
+\medskip
+
+\textbf{GA-MTP} changes the weight on that second loss.
+\end{columns}
+\medskip
+\[
+L_1 \quad\longrightarrow\quad L_1+0.5L_2
+       \quad\longrightarrow\quad L_1+\operatorname{sg}(\lambda)L_2
+\]
+\stamp{Masked CE at each horizon. Only Head 1 is evaluated or used for generation.}
+\end{frame}
+
+\begin{frame}{The Phase 1 baselines motivated a gradient probe}
+\tagline{PHASE 1  /  SEED 417  /  VALIDATION ONLY}
+\centering
+\begin{tabular}{lrr}
+\toprule
+& Base NTP & Standard MTP\\
+\midrule
+CE (nats) & \PhaseNtpCE & \PhaseMtpCE\\
+Perplexity & \PhaseNtpPPL & \PhaseMtpPPL\\
+Top-1 (\%) & \PhaseNtpAcc & \PhaseMtpAcc\\
+Active time (min) & \PhaseNtpLoop & \PhaseMtpLoop\\
+Peak allocated (MiB) & \PhaseNtpAllocated & \PhaseMtpAllocated\\
+\bottomrule
+\end{tabular}
+\medskip
+
+Head 2 began at \textbf{\PhaseFirstHeadTwo{} nats}, versus \PhaseFirstHeadOne{} for Head 1.\\
+Loss values motivated measuring the gradients directly.
+\stamp{Matched local comparison with one RTX 3050 Laptop GPU and 19,015 updates per arm.}
+\end{frame}
+
+\begin{frame}{GA-MTP weights the auxiliary loss before backward}
+\begin{columns}[c,onlytextwidth]
+\column{.49\textwidth}
+\centering
+$L_1,\,L_2$\\
+$\downarrow$\\
+\textbf{Probe separately at $h$}\\
+$\downarrow$\\
+$c,\ M \ \Rightarrow\ \operatorname{sg}(\lambda)$\\
+$\downarrow$\\
+\textbf{Backpropagate the weighted loss}
+\column{.46\textwidth}
+\[
+g_i=\nabla_h L_i,\qquad c=\cos(g_1,g_2)
+\]
+\[
+ M=\min\left(1,\frac{\|g_1\|}{0.5\|g_2\|+\epsilon}\right)
+\]
+\[
+\lambda_{\rm V1}=0.5\max(0,c)\,M
+\]
+The controller measures gradients at the shared hidden state.
+\end{columns}
+\stamp{Hypothesis: a detached adaptive weight lowers epoch-30 validation perplexity versus Standard MTP.}
+\end{frame}
+
+\begin{frame}{Five conditions in each matched seed block}
+\begin{columns}[T,onlytextwidth]
+\column{.45\textwidth}
+\textbf{Training arms}
+\begin{itemize}
+\item Base NTP
+\item Standard MTP
+\item GA-MTP V1
+\item Alignment-only
+\item Magnitude-cap-only
+\end{itemize}
+\column{.49\textwidth}
+\textbf{Common protocol}
+\begin{itemize}
+\item Seeds 417, 418 and 419
+\item Pinned DistilGPT2 and WikiText-2
+\item One T4, FP16, batch 32, context 128
+\item 30 epochs and 17,850 updates
+\item Same Head 1 metric and frozen epoch
+\end{itemize}
+\end{columns}
+\stamp{Equal token and update budgets. Training time and peak memory are measured outcomes.}
+\end{frame}
+
+\begin{frame}{V1 missed the primary validation target}
+\tagline{OFFICIAL VALIDATION  /  EPOCH 30}
+\centering
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Model & CE & PPL & Top-1 & Active & Peak\\
+& (nats) & & (\%) & (min) & (GiB)\\
+\midrule
+Base NTP & 4.913 & 136.05 & 32.81 & 85.8 & 5.30\\
+\textbf{Standard MTP} & 4.094 & \textbf{59.97} & 34.59 & 122.4 & 6.45\\
+GA-MTP V1 & 4.380 & 79.82 & 34.03 & 149.3 & 6.47\\
+Alignment-only & 4.380 & 79.83 & 34.02 & 149.2 & 6.47\\
+Cap-only & 4.086 & 59.48 & 34.59 & 153.1 & 6.47\\
+\bottomrule
+\end{tabular}
+\medskip
+
+\textcolor{red}{V1 minus Standard: \textbf{+19.853 PPL} on average, SD 1.088}
+\stamp{Three seed means. The registered target metric is Head 1 validation PPL, lower is better.}
+\end{frame}
+
+\begin{frame}{The gate weakened the auxiliary signal}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\metric{0 / 107,100}\par
+cap bindings across six eligible histories
+
+\medskip
+Cap-only kept $\lambda=0.5$. Active capping cannot explain its score differences.
+\column{.45\textwidth}
+\metric{0.013}\par
+approximate mean V1 weight
+
+\medskip
+The cosines were usually positive but small. Alignment-only ended close to V1.
+\end{columns}
+\bigskip
+The probes explain the small weights. Dosage and timing remain intertwined with later updates.
+\stamp{Official controller histories. V1 and Standard share the same parameter count.}
+\end{frame}
+
+\begin{frame}{V2 narrowed the gap in development}
+\begin{columns}[c,onlytextwidth]
+\column{.44\textwidth}
+\includegraphics[width=\linewidth]{gate-response}
+\column{.51\textwidth}
+\tagline{DEVELOPMENT VALIDATION PPL}
+\begin{tabular}{lrr}
+\toprule
+ & Seed 501 & Seed 502\\
+ & Epoch 3 & Epoch 30\\
+\midrule
+Standard & 41.875 & 61.346\\
+V1 & 39.981 & 79.871\\
+V2 & 39.907 & 62.128\\
+\bottomrule
+\end{tabular}
+
+\medskip
+V2 remained \textbf{0.782 PPL} behind Standard at epoch 30.
+\end{columns}
+\stamp{V2 saturates at cosine 0.05. The independent fixed-dose confirmation remains deferred.}
+\end{frame}
+
+\begin{frame}{Held-out test preserves the paired ordering}
+\tagline{OFFICIAL HELD-OUT TEST  /  FROZEN EPOCH-30 CHECKPOINTS}
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Model & CE (nats) & PPL & Top-1 (\%)\\
+\midrule
+Base NTP & 4.941 & 139.97 & 32.77\\
+\textbf{Standard MTP} & 4.124 & \textbf{61.78} & 34.54\\
+GA-MTP V1 & 4.410 & 82.25 & 34.02\\
+Alignment-only & 4.410 & 82.25 & 34.02\\
+Cap-only & 4.115 & 61.25 & 34.54\\
+\bottomrule
+\end{tabular}
+\medskip
+
+V1 minus Standard PPL at seeds 417 / 418 / 419\\
+\textcolor{red}{\textbf{+21.730 \qquad +19.347 \qquad +20.338}}
+\stamp{Three seed means above. 281,242 common Head 1 targets in each of 15 test evaluations.}
+\end{frame}
+
+\begin{frame}{KV caching reuses earlier attention state}
+\tagline{INDEPENDENT INFERENCE BONUS  /  PRETRAINED DISTILGPT2}
+\begin{columns}[T,onlytextwidth]
+\column{.45\textwidth}
+\textbf{Uncached step}
+
+\medskip
+Recompute all prefix positions to predict one token.
+
+\medskip
+\centering
+$[x_1,x_2,\ldots,x_t]\;\Rightarrow\;x_{t+1}$
+\column{.49\textwidth}
+\textbf{Cached step}
+
+\medskip
+Prefill once. Process the newest token and reuse stored keys and values.
+
+\medskip
+\centering
+$[K_{<t},V_{<t}],\,x_t\;\Rightarrow\;x_{t+1}$
+\end{columns}
+\bigskip
+Both paths use the same next-token weights and greedy decoding. The cache grows with context.
+\stamp{FP16 history: a near tie at token 2 changed argmax in four workloads.}
+\end{frame}
+
+\begin{frame}{The FP32 T4 speedup grows with context}
+\begin{columns}[T,onlytextwidth]
+\column{.47\textwidth}
+\metric{2.802$\times$}\par
+median across 32 primary workloads
+\medskip
+
+\metric{5.530$\times$}\par
+median at 512-token prompts
+\column{.49\textwidth}
+\tagline{512-TOKEN PROMPTS}
+\begin{tabular}{lrr}
+\toprule
+Median & Off & On\\
+\midrule
+Wall time (ms) & 1870.4 & 335.1\\
+Throughput (tok/s) & 51.8 & 285.2\\
+Peak alloc. (MiB) & 363.6 & 378.0\\
+\bottomrule
+\end{tabular}
+\medskip
+
+\textbf{328/328 exact token pairs}\\
+across 41 registered workloads
+\end{columns}
+\stamp{Tesla T4, FP32 SDPA, TF32 disabled. Speedup uses paired wall-time ratios.}
+\end{frame}
+
+\begin{frame}{Live comparison and takeaways}
+\begin{columns}[T,onlytextwidth]
+\column{.49\textwidth}
+\textbf{Live CPU demonstration}
+\begin{enumerate}
+\item Open the official comparison.
+\item Run the same prompt on all three seed-417 checkpoints.
+\item Show token IDs and local measured timing for both modes.
+\end{enumerate}
+\column{.45\textwidth}
+\textbf{What the evidence establishes}
+\medskip
+
+Standard MTP beat V1 in every registered pair.
+\medskip
+
+V2 recovery is exploratory. Confirmation needs an independent corpus.
+\end{columns}
+\stamp{The offline archive retains genuine rehearsal outputs. T4 measurements come from the separate benchmark.}
+\end{frame}
+
+\begin{frame}{Backup / Training and validation separate late}
+\includegraphics[width=\linewidth]{training-dynamics}
+\small
+All 15 arms had lower training Head 1 CE at epoch 30 than at their best validation epoch. The frozen endpoint applies to every held-out checkpoint.
+\end{frame}
+
+\begin{frame}{Backup / The clipping change missed the gates}
+\centering
+\begin{tabular}{lrr}
+\toprule
+Paired NTP criterion & Observed & Required\\
+\midrule
+Mean CE reduction (nats) & 0.000480 & 0.02\\
+Mean top-1 gain (points) & 0.0261 & 0.20\\
+\bottomrule
+\end{tabular}
+\bigskip
+
+Paired CE improved and numerical checks passed.\\
+The retained global threshold is 1.0.
+\medskip
+
+36.5568\% belongs to one development validation arm.
+\stamp{P2-011B, epoch 8. Seeds 502 and 503 for the paired NTP gates.}
+\end{frame}
+\end{document}

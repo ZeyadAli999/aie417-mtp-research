@@ -1,0 +1,4 @@
+arm,status,completed_epoch,verified_optimizer_updates,logged_optimizer_updates,descriptive_best_epoch,descriptive_best_perplexity,terminal_cross_entropy,terminal_perplexity,terminal_accuracy,verified_terminal
+standard_mtp,verified,30,17850,17850,8,40.394658603812054,4.116526673257512,61.34579779779396,0.34612298430620214,True
+ga_mtp_v1,verified,30,17850,17850,3,40.257945523363304,4.380409818386447,79.8707592044708,0.34123114646594244,True
+calibrated_ga_mtp_v2,verified,30,17850,17850,6,39.39054958331202,4.129196950283032,62.128011014905255,0.3466117607765029,True

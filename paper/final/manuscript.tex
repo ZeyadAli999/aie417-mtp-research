@@ -1,0 +1,198 @@
+\RequirePackage[T1]{fontenc}
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,booktabs,graphicx,cite,url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}}
+\input{../phase1-metrics.tex}
+\newcommand{\sg}{\operatorname{sg}}
+\newcommand{\clip}{\operatorname{clip}}
+\title{Does Gradient Alignment Help Multi-Token Prediction?\\A Two-Phase Study on DistilGPT2}
+\author{\IEEEauthorblockN{Zeyad Said, Khaled Mohamed, and Fatema Fathy}
+\IEEEauthorblockA{Alamein International University\\AIE417, Selected Topics in AI 1}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Adding a second prediction horizon changes the supervision received by a pretrained language model. We first implemented next-token prediction (NTP) and two-horizon multi-token prediction (MTP) on DistilGPT2 with WikiText-2. A single matched Phase 1 comparison yielded similar next-token validation results and a high initial loss for the new head. This motivated GA-MTP V1, which weights the auxiliary loss using gradient cosine and norm at the shared hidden state. Over three matched seeds in Phase 2, V1 increased epoch-30 validation perplexity by $19.853\pm1.088$ points relative to Standard MTP (mean $\pm$ sample SD). The norm cap never bound and small positive cosines reduced the mean auxiliary coefficient to about $0.013$ from $0.5$. A calibrated gate recovered most of the V1 gap in one long-horizon development comparison, with a remaining $0.782$-point gap to Standard MTP. All three frozen held-out pairs also favored Standard MTP over V1. Separately, key-value caching preserved all 328 paired greedy outputs and yielded a $2.802\times$ primary-workload median speedup on a Tesla T4 in FP32.
+\end{abstract}
+\begin{IEEEkeywords}
+multi-token prediction, auxiliary losses, gradient alignment, language modeling, key-value caching
+\end{IEEEkeywords}
+
+\section{Introduction}
+Multi-token prediction supplies supervision for several future positions from each causal prefix \cite{gloeckle2024}. In a pretrained model, the next-token head starts with a learned vocabulary projection while a newly added head starts without task-specific training. How much weight should the second horizon receive during fine-tuning?
+
+We designed the investigation in two stages. Phase 1 asked whether a lightweight two-horizon implementation could be evaluated fairly against Base NTP and what happened under equal local training exposure. The two arms finished close on validation, and the auxiliary head began with markedly higher loss. Phase 2 translated that observation into a testable proposal: use the gradients of the two heads to vary the auxiliary weight and test whether doing so lowers terminal Head 1 perplexity relative to Standard MTP. We froze the comparison, including two component ablations, before running the three-seed cohort.
+
+The project contributes a reproducible two-horizon implementation, an adaptive hidden-gradient controller, and a controlled account of where the controller failed. The follow-up calibrates the gate and evaluates whether stronger auxiliary weighting recovers the loss in performance. A separate benchmark studies inference efficiency using ordinary next-token decoding and a key-value cache.
+
+\section{Related Work}
+Gloeckle \emph{et al.} use multiple transformer heads with a shared vocabulary projection \cite{gloeckle2024}. We adapt the shared projection and parallel horizons to a small pretrained decoder with a linear second head. GradNorm balances gradient magnitudes and relative task training rates using learned weights \cite{chen2018}. Du \emph{et al.} use positive gradient cosine to adapt the auxiliary contribution \cite{du2018}. Our rule combines the positive cosine with a norm cap and measures both at the hidden tensor. This proxy describes the signal entering the trunk and omits effects from the trunk Jacobian and direct gradients into tied weights.
+
+\section{Phase 1: Baseline Implementation}
+\subsection{Shared model and prediction task}
+Let $x_{b,t}$ be the token at position $t$ of example $b$ and $h_{b,t}=f_\theta(x_{b,\le t})$ the causal DistilGPT2 representation \cite{distilgpt2}. With the input embedding tied to vocabulary projection $W$, the logits are $z_{1,b,t}=Wh_{b,t}$ for $x_{b,t+1}$. MTP adds $z_{2,b,t}=WAh_{b,t}$ for $x_{b,t+2}$. The bias-free $768\times768$ map $A$ adds \PhaseAddedParams{} trainable parameters to the \PhaseNtpParams{}-parameter backbone and primary head. All model variants use Head 1 at evaluation and generation (Fig.~\ref{fig:model}).
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{architecture}
+\caption{The shared trunk and tied projection $W$ compute next-token logits for all models. Standard and gradient-aligned MTP add $A$ and a second training target.}
+\label{fig:model}
+\end{figure}
+
+Pinned WikiText-2 raw splits \cite{merity,wikitext} are prepared separately with the pinned DistilGPT2 tokenizer. Append one EOS token per article and pack nonoverlapping 128-token windows within each article. A window tail can contain real EOS and padding with the same ID. Validity comes from a length mask. If $m_{b,t}$ is that mask, the set $\mathcal V_i$ contains positions where $\prod_{j=0}^{i}m_{b,t+j}=1$ within the window. Define
+\begin{equation}
+ L_i=-\frac{1}{|\mathcal V_i|}\sum_{(b,t)\in\mathcal V_i}
+        \log \operatorname{softmax}(z_{i,b,t})_{x_{b,t+i}},
+ \label{eq:loss}
+\end{equation}
+with $L_i=0$ when $\mathcal V_i$ is empty. Base NTP minimizes $L_1$. Standard MTP minimizes $L_1+0.5L_2$. Tests cover target shifts, genuine EOS, empty horizons, gradient flow, causality, token-weighted evaluation and deterministic checkpoint recovery.
+
+\subsection{First comparison and design implication}
+In Phase 1, both arms used seed 417, one RTX 3050 Laptop GPU, BF16 autocast, batch size one, and AdamW with learning rate $10^{-4}$, weight decay 0.01 and global gradient clipping at 1.0. They processed \PhaseInputTokens{} nonpadding tokens in \PhaseUpdates{} updates per arm. The shared starting validation PPL was \PhaseStartPPL{} and top-1 was \PhaseStartAcc\%. Table~\ref{tab:phase1} shows the common full-validation endpoint over \PhaseValTargets{} targets. The held-out split stayed reserved.
+
+\begin{table}[t]
+\caption{Phase 1 local comparison. Each row describes the same matched seed.}
+\label{tab:phase1}
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Measurement & Base NTP & Standard MTP\\
+\midrule
+Validation CE (nats) & \PhaseNtpCE & \PhaseMtpCE\\
+Validation perplexity & \PhaseNtpPPL & \PhaseMtpPPL\\
+Validation top-1 (\%) & \PhaseNtpAcc & \PhaseMtpAcc\\
+Active training (min) & \PhaseNtpLoop & \PhaseMtpLoop\\
+Peak allocated (MiB) & \PhaseNtpAllocated & \PhaseMtpAllocated\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+NTP finished \PhasePPLGap{} points lower in perplexity and \PhaseAccGap{} percentage points higher in accuracy. This small one-seed difference left the value of auxiliary supervision unresolved. The first logged MTP batch provided a more specific design cue: Head 2 CE was \PhaseFirstHeadTwo{} nats while Head 1 CE was \PhaseFirstHeadOne{}. A large scalar loss gives no direct measure of gradient direction or relative norm. The Phase 1 proposal therefore measured both at the representation where the two branches meet.
+
+\section{Phase 2: Controller and Experimental Design}
+\subsection{Gradient-aligned auxiliary weight}
+From one forward pass, take separate vector--Jacobian products $g_i=\nabla_hL_i$ over the same batched hidden tensor $h$. Under FP16, scale before each probe, then detach and unscale in FP32. Set $a=\lVert g_1\rVert_2$, $b=\lVert g_2\rVert_2$, $\epsilon=10^{-12}$ and $\lambda_0=0.5$. When $a,b>\epsilon$, define
+\begin{align}
+ c &= \clip\big(\langle g_1,g_2\rangle/(ab),-1,1\big),\\
+ M &= \min\big(1,a/(\lambda_0 b+\epsilon)\big),\\
+ \lambda_{\mathrm{V1}} &= \lambda_0 \max(0,c) M, \qquad
+ L = L_1 + \sg(\lambda_{\mathrm{V1}})L_2 .
+ \label{eq:ga}
+\end{align}
+The alignment-only ablation sets $M=1$. The cap-only ablation sets the cosine gate to 1. A norm at or below $\epsilon$ sets $\lambda=0$. An absent auxiliary target uses $L_1$ alone. Nonfinite diagnostics are failures. The cap bounds $\|\lambda g_2\|\le a$ at $h$ because $\lambda\le\lambda_0 M$. The combined backward pass sends $g_1+\lambda g_2$ into the trunk, then unscaling and global parameter-gradient clipping precede AdamW. The stop-gradient operator $\sg$ prevents differentiation through the coefficient (Fig.~\ref{fig:grad}). Global clipping and the auxiliary cap operate at different points in the update.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{gradient-flow}
+\caption{Separate loss gradients at $h$ determine the detached coefficient. The optimizer uses one backward pass through the combined loss.}
+\label{fig:grad}
+\end{figure}
+
+\subsection{Five-arm matched design and analysis}
+Seeds 417, 418 and 419 each contain NTP, Standard MTP, V1 and both ablations. The small backbone and short windows fit one Tesla T4 per run. Each arm uses the same pretrained state, data order policy, tokenizer, masks and evaluator. MTP arms use the same capacity and seeded auxiliary initialization policy. The official protocol does not include per-example order hashes or separate auxiliary initialization fingerprints. Matching is grounded in frozen code, seed policy and recorded input and update counts.
+
+All 15 official runs use FP16 with loss scale 128, batch 32, context 128, AdamW with learning rate $10^{-4}$ and weight decay 0.01, and clipping at 1.0. The budget is 30 epochs, 17,850 optimizer updates and 71,811,120 nonpadding input tokens per run. The project pins model, tokenizer, input digests, software and code revisions. Evaluation sums Head 1 CE and correct predictions over valid tokens, divides each sum by the token count, and reports $\mathrm{PPL}=\exp(\mathrm{CE})$. Per-run PPLs are averaged across seeds.
+
+The directional hypothesis was lower epoch-30 validation PPL for V1 than for Standard MTP. We report paired $d_s=\mathrm{PPL}_{\mathrm{V1},s}-\mathrm{PPL}_{\mathrm{Std},s}$ and use sample SD to describe seed variation. The same validation split supplies 245,511 valid targets per run. The 15 frozen epoch-30 checkpoints were subsequently scored on the held-out split under separately registered evaluation rules. Validation minima and development outcomes did not select a held-out checkpoint.
+
+\begin{table*}[t]
+\caption{Phase 2 official epoch-30 Head 1 results. Mean $\pm$ sample SD across seeds 417--419. Time is active training and memory is peak CUDA allocated.}
+\label{tab:official}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccccc}
+\toprule
+& \multicolumn{3}{c}{Validation} & \multicolumn{3}{c}{Held-out test} & \multicolumn{2}{c}{Training resources}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-9}
+Model & CE & PPL & Top-1 (\%) & CE & PPL & Top-1 (\%) & min & GiB\\
+\midrule
+\input{official-rows}
+\end{tabular}
+\end{table*}
+
+\section{Registered Validation Results}
+\subsection{Primary result and training dynamics}
+Standard MTP ended at 59.97 mean validation PPL and GA-MTP V1 at 79.82, compared with Base NTP at 136.05 (Table~\ref{tab:official}). Every paired difference favored Standard MTP, with V1 increasing the mean by $19.853\pm1.088$ PPL points. Phase 1 and Phase 2 use different batch sizes, precision and data exposure. Their NTP--Standard MTP ordering is therefore conditional on the respective protocol.
+
+Validation PPL improved early and then rose. Minima occurred at epoch 3 for Base NTP, epochs 3--4 for V1 and alignment-only, and epochs 8--9 for Standard MTP and cap-only. Training Head 1 CE fell between the validation minimum and terminal epoch in all 15 runs, consistent with possible overfitting (Fig.~\ref{fig:dynamics}). Training CE averages update-level means and validation CE is token-weighted. Objectives with different auxiliary coefficients need not have comparable total training loss.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.98\textwidth]{training-dynamics}
+\caption{Official learning dynamics. Both panels summarize three seeds per model. Training CE falls while full-validation PPL rises late in training. Curves for the two main MTP objectives and NTP are shown. Solid lines are seed means and shading spans one sample SD.}
+\label{fig:dynamics}
+\end{figure*}
+
+\section{Ablations and Calibrated Follow-up}
+\subsection{What the ablations explain}
+All six cap-equipped histories record 0 bindings across 107,100 eligible updates. Cap-only therefore retained $\lambda=0.5$ throughout. Its small terminal differences from Standard MTP cannot come from active capping. Both V1 and alignment-only showed high terminal PPL relative to Standard and closely matched one another. The probes add compute, and the study did not isolate the source of small score differences between nearly matched arms.
+
+Mean V1 cosine was 0.0252--0.0261 by seed, and zero weights occurred only 11, 38 and 86 times per 17,850 updates. The gate was usually open, but the weight averaged 0.01262--0.01305, about 2.5--2.6\% of the fixed Standard coefficient. With $M=1$ throughout, weak positive alignment explains the coefficient suppression. Comparative performance may also depend on the unweighted norms, the timing of the weights and their effect on the next updates. The observed association cannot quantify how much the reduced auxiliary contribution caused V1's gap.
+
+No additional model parameters distinguish V1 from Standard. Relative to Standard's 122.4 active minutes and 6.45 GiB mean peak, V1 used 149.3 minutes and 6.47 GiB. The two hidden-gradient probes explain an additional operation in the training loop. Matched data and optimizer steps allow runtime and memory to vary. Active time and CUDA allocator peaks are distinct from wall time and provider quota.
+
+\subsection{Calibrated V2 development}
+For weak positive $c$, V1's coefficient is small even with an inactive cap. V2 replaces the direction gate with $\clip(c/\tau,0,1)$, $\tau=0.05$, fixed before the pilot. For the same eligible gradients and $0<c<\tau$, the coefficient increases by $1/\tau$. V2 retains the zero and sign safeguards, cap and architecture. Fig.~\ref{fig:gates} shows the policy change with the cap held at one.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{gate-response}
+\caption{Analytical gate functions for $M=1$. The shaded strip marks the range of observed V1 seed-mean cosines. V2 saturates at $\tau=0.05$. The plot compares coefficients at the same input cosine, independent of how V2 changes the training trajectory.}
+\label{fig:gates}
+\end{figure}
+
+The development-only seed-501 pilot passed its operational gates after three epochs. Mean $\lambda$ was 0.22722 for V2 versus 0.01178 for V1. V2 achieved 39.907 PPL versus 39.981 for V1 and 41.875 for Standard. V2 top-1 trailed V1 by 0.103 percentage points and active training took $1.237\times$ Standard's. At seed 502 and epoch 30 under a matched recipe, V2 reduced V1's validation PPL from 79.871 to 62.128, with Standard at 61.346. A separate eight-epoch development schedule on seed 502 reversed the V1--V2 PPL ordering (39.516 versus 40.550). Base NTP led that cohort at 37.715. These trajectories show why the pilot and development endpoints cannot establish V2 efficacy. The registered three-seed independent-corpus study with a cap-matched fixed-dose control remains deferred.
+
+A separate development clipping comparison raised the global threshold to 5.0. Paired NTP CE fell at seeds 502 and 503 with zero numerical failures, but the mean CE reduction (0.000480 nats) and top-1 gain (0.0261 percentage points) missed the 0.02-nat and 0.20-point gates. We retain threshold 1.0. The 36.5568\% top-1 observation is seed-502 clip-5 NTP development validation.
+
+\section{Final Held-Out Evaluation}
+The original five arms at three seeds were scored at epoch 30 on the same 281,242 valid test targets. The evaluation pinned the checkpoint digests, test input identity and common Head 1 evaluator. Table~\ref{tab:paired} pairs each seed's PPL contrast with the registered validation contrast. Standard MTP achieved mean held-out PPL 61.78 against V1's 82.25 and Base NTP's 139.97. Each V1--Standard test difference is positive. The held-out test evaluates the original training cohort and was excluded from selecting settings and checkpoints. V2 has development validation results only.
+
+\begin{table}[t]
+\caption{Matched V1 minus Standard perplexity at epoch 30. Positive differences favor Standard.}
+\label{tab:paired}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{r rrr rrr}
+\toprule
+&\multicolumn{3}{c}{Validation}&\multicolumn{3}{c}{Held-out test}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Seed&Std.&V1&$\Delta$&Std.&V1&$\Delta$\\
+\midrule
+\input{pair-rows}
+\end{tabular}
+\end{table}
+
+\section{Independent Inference Optimization}
+In causal self-attention, past key and value tensors remain valid at later positions \cite{vaswani,cache}. The uncached loop reprocesses the entire prefix to get each next-token distribution. The cache path prefills once and then supplies the last token plus stored keys and values at every decode step. It avoids redoing earlier projections and hidden states while retaining per-layer tensors that grow with context. Both modes use Head 1, the same pretrained DistilGPT2 weights, identical prompts and a fixed-length greedy decode.
+
+The registered run used batch one on a Tesla T4 with FP32 SDPA and TF32 disabled. Each workload alternated mode order across two warmup and six timed pairs. Across 41 workloads, 328/328 pairs matched exactly. The 32 primary workloads span two prompt families, four input lengths and four decode lengths. The median of workload-median uncached/cached wall ratios was $2.802\times$, and the corresponding median at 512 prompt tokens was $5.530\times$. Fig.~\ref{fig:kv} plots the latency and speedup across lengths. Table~\ref{tab:cache} reports throughput and memory. At 512 prompt tokens, the cached peak allocation exceeded the uncached peak by the recorded workload medians. Both paths peaked at 430 MiB reserved memory on the primary grid.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.91\textwidth]{kv-cache}
+\caption{FP32 T4 primary grid. Left: median of workload-median synchronized wall latencies. Right: median and observed range of workload-level paired speedups. Each input length aggregates eight workloads.}
+\label{fig:kv}
+\end{figure*}
+
+\begin{table}[t]
+\caption{FP32 T4 primary grid. Off/On indicates cache state. Each length aggregates eight workload medians. Memory is peak allocated.}
+\label{tab:cache}
+\centering\footnotesize\setlength{\tabcolsep}{2.25pt}
+\begin{tabular}{r rr rr rr r}
+\toprule
+&\multicolumn{2}{c}{Wall ms}&\multicolumn{2}{c}{tok/s}&\multicolumn{2}{c}{MiB}&\\
+Tokens & Off & On & Off & On & Off & On & $\times$\\
+\midrule
+\input{cache-rows}
+\end{tabular}
+\end{table}
+
+The historical FP16 run matched 296/328 pairs. Its second-token divergence on the 32-token science prompt coincided with a tie in the full-prefix logits and a 0.0625 cached margin. FP32 agreed at that step. Shape-dependent floating-point arithmetic can change the argmax near a tie \cite{sdpa}. This diagnostic supports numerical sensitivity and leaves the exact source of rounding differences unresolved. Timing excludes tokenization and host token transfer. The result is scoped to the benchmark precision, model, hardware and decoding grid. A separate CPU demo measures wall times and token parity using frozen project checkpoints.
+
+\section{Discussion and Conclusion}
+Phase 1 established both baselines and exposed a poorly characterized auxiliary signal. The registered Phase 2 comparison showed that the original adaptive rule underperformed a fixed dose. The diagnostics locate its effect on the coefficient in weak positive cosines, and the matched held-out comparison confirms the ordering for the frozen checkpoints. Calibration recovered most of the V1 gap in one development run, with a fixed-dose and independent-corpus confirmation still needed.
+
+The study covers one small pretrained backbone, one corpus, short windows and three official seeds. The seed SDs describe variation rather than uncertainty across datasets or model families. Prior exposure to benchmark text in pretraining is uncertain. A prospective study should compare V2 with Standard and a fixed-dose arm, monitor realized auxiliary exposure, and use an independently stewarded corpus. The separate cache study establishes a verified speedup under its registered conditions and retains the FP16 failure as a boundary on numerical claims.
+
+\section*{Code availability and AI disclosure}
+The project repository is \url{https://github.com/ZeyadAli999/aie417-mtp-research}. The team implements the data packing, objectives, controller, experiment runners and evidence tools. The work adapts the cited MTP and auxiliary-weighting ideas and uses PyTorch, Hugging Face Transformers and Datasets, the DistilGPT2 checkpoint and WikiText. Codex assisted with implementation, testing, experiment support, evidence packaging and manuscript and presentation drafting. ChatGPT assisted with experimental design and technical review.
+
+\IEEEtriggeratref{2}
+\bibliographystyle{IEEEtran}
+\bibliography{../references,additional}
+\end{document}

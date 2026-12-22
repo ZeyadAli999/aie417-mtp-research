@@ -1,0 +1,1702 @@
+{
+  "status": "complete",
+  "endpoint": 30,
+  "rows": [
+    {
+      "seed": 417,
+      "variant": "ntp",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-a/p2-003-s417-lane-a/2#phase2/seed-417/ntp",
+      "kaggle_kernel": "evidence-lane-a/p2-003-s417-lane-a",
+      "kernel_version": 2,
+      "published_path": "phase2/seed-417/ntp/checkpoint.pt",
+      "sha256": "728069ea46ea8a2d6eaeeb55ccafe564113a855311f95c78d84d4ff03248670b",
+      "bytes": 327682879,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/417-ntp.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-ntp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-ntp.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-ntp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-ntp.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:19:56.264154+00:00",
+      "finished_utc": "2026-12-21T12:20:10.511351+00:00",
+      "elapsed_seconds": 14.247233377999976,
+      "metrics": {
+        "cross_entropy": 4.9343559366105305,
+        "perplexity": 138.98359945132046,
+        "top1_accuracy": 0.3278884377155617,
+        "valid_targets": 281242,
+        "correct": 92216,
+        "variant": "ntp",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2385578496,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 417,
+      "variant": "mtp",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-a/p2-003-s417-lane-a/2#phase2/seed-417/mtp",
+      "kaggle_kernel": "evidence-lane-a/p2-003-s417-lane-a",
+      "kernel_version": 2,
+      "published_path": "phase2/seed-417/mtp/checkpoint.pt",
+      "sha256": "b0b9cdee9915549e0c902c0ae0a09eca7d2caeca2afbcbc14f9b7f44b9d94372",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/417-mtp.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-mtp.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-mtp.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:20:10.518209+00:00",
+      "finished_utc": "2026-12-21T12:20:24.666252+00:00",
+      "elapsed_seconds": 14.148063598000022,
+      "metrics": {
+        "cross_entropy": 4.113678511299877,
+        "perplexity": 61.171323613557504,
+        "top1_accuracy": 0.3462605158546732,
+        "valid_targets": 281242,
+        "correct": 97383,
+        "variant": "mtp",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 417,
+      "variant": "ga_mtp",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-a/p2-003-s417-lane-a/2#phase2/seed-417/ga_mtp",
+      "kaggle_kernel": "evidence-lane-a/p2-003-s417-lane-a",
+      "kernel_version": 2,
+      "published_path": "phase2/seed-417/ga_mtp/checkpoint.pt",
+      "sha256": "5a67e8cd76fa2457384a1d8768c13b4a2881cfb418913bc01942d2dad94b9424",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/417-ga_mtp.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-ga_mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-ga_mtp.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-ga_mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-ga_mtp.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:20:24.672457+00:00",
+      "finished_utc": "2026-12-21T12:20:38.976310+00:00",
+      "elapsed_seconds": 14.303872210999998,
+      "metrics": {
+        "cross_entropy": 4.417652497948831,
+        "perplexity": 82.9014454410497,
+        "top1_accuracy": 0.34037945968240874,
+        "valid_targets": 281242,
+        "correct": 95729,
+        "variant": "ga_mtp",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 417,
+      "variant": "alignment_only",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-b/p2-003-s417-lane-b/1#phase2/seed-417/alignment_only",
+      "kaggle_kernel": "evidence-lane-b/p2-003-s417-lane-b",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-417/alignment_only/checkpoint.pt",
+      "sha256": "ec9cba2d22e79160877e0bed8d7e09ace87653bacaadc997bf66323ec6c26efb",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/417-alignment_only.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-alignment_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-alignment_only.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-alignment_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-alignment_only.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:20:38.984129+00:00",
+      "finished_utc": "2026-12-21T12:20:53.384464+00:00",
+      "elapsed_seconds": 14.400354193999988,
+      "metrics": {
+        "cross_entropy": 4.401612937545779,
+        "perplexity": 81.58234983612815,
+        "top1_accuracy": 0.3409305864700152,
+        "valid_targets": 281242,
+        "correct": 95884,
+        "variant": "alignment_only",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 417,
+      "variant": "magnitude_cap_only",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-b/p2-003-s417-lane-b/1#phase2/seed-417/magnitude_cap_only",
+      "kaggle_kernel": "evidence-lane-b/p2-003-s417-lane-b",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-417/magnitude_cap_only/checkpoint.pt",
+      "sha256": "8e219e14a155a20ebeca0d07c9dd880200c09554cb71f3530efa53063f06af1c",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/417-magnitude_cap_only.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-magnitude_cap_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-magnitude_cap_only.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/417-magnitude_cap_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/417-magnitude_cap_only.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:20:53.391649+00:00",
+      "finished_utc": "2026-12-21T12:21:07.740387+00:00",
+      "elapsed_seconds": 14.348759099999995,
+      "metrics": {
+        "cross_entropy": 4.098364598273573,
+        "perplexity": 60.241687634102995,
+        "top1_accuracy": 0.34630673939169826,
+        "valid_targets": 281242,
+        "correct": 97396,
+        "variant": "magnitude_cap_only",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 418,
+      "variant": "ntp",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-b/p2-003-s418-lane-b/1#phase2/seed-418/ntp",
+      "kaggle_kernel": "evidence-lane-b/p2-003-s418-lane-b",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-418/ntp/checkpoint.pt",
+      "sha256": "bc1622ba35b9982b9d0b55977f648be752859a38f5b4501f03e28bb512aa6cbe",
+      "bytes": 327682879,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/418-ntp.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-ntp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-ntp.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-ntp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-ntp.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:21:07.747916+00:00",
+      "finished_utc": "2026-12-21T12:21:22.097147+00:00",
+      "elapsed_seconds": 14.349250985000026,
+      "metrics": {
+        "cross_entropy": 4.951647718396212,
+        "perplexity": 141.4077722552296,
+        "top1_accuracy": 0.32744753628547657,
+        "valid_targets": 281242,
+        "correct": 92092,
+        "variant": "ntp",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2385578496,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 418,
+      "variant": "mtp",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-b/p2-003-s418-lane-b/1#phase2/seed-418/mtp",
+      "kaggle_kernel": "evidence-lane-b/p2-003-s418-lane-b",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-418/mtp/checkpoint.pt",
+      "sha256": "0b709433fad8f8501772f43ff2c96c49488f177732210ca02060d200be937ab3",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/418-mtp.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-mtp.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-mtp.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:21:22.105109+00:00",
+      "finished_utc": "2026-12-21T12:21:36.505072+00:00",
+      "elapsed_seconds": 14.399981320999984,
+      "metrics": {
+        "cross_entropy": 4.131598540990444,
+        "perplexity": 62.27739637827882,
+        "top1_accuracy": 0.34430846032953827,
+        "valid_targets": 281242,
+        "correct": 96834,
+        "variant": "mtp",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 418,
+      "variant": "ga_mtp",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-a/p2-003-s418-lane-a/1#phase2/seed-418/ga_mtp",
+      "kaggle_kernel": "evidence-lane-a/p2-003-s418-lane-a",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-418/ga_mtp/checkpoint.pt",
+      "sha256": "e24893f5234e87f1f5a67a8616e3fc35ec00fd85aae60f34836b2c195196a6eb",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/418-ga_mtp.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-ga_mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-ga_mtp.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-ga_mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-ga_mtp.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:21:36.512102+00:00",
+      "finished_utc": "2026-12-21T12:21:51.061299+00:00",
+      "elapsed_seconds": 14.549216719000015,
+      "metrics": {
+        "cross_entropy": 4.40212811105377,
+        "perplexity": 81.62438972947326,
+        "top1_accuracy": 0.3402941239217471,
+        "valid_targets": 281242,
+        "correct": 95705,
+        "variant": "ga_mtp",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 418,
+      "variant": "alignment_only",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-b/p2-003-s418-lane-b/1#phase2/seed-418/alignment_only",
+      "kaggle_kernel": "evidence-lane-b/p2-003-s418-lane-b",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-418/alignment_only/checkpoint.pt",
+      "sha256": "79199eff448701dda4aa20e711fbfc7c614b933225c9f1d06f792c5a1d1608b7",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/418-alignment_only.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-alignment_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-alignment_only.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-alignment_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-alignment_only.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:21:51.068224+00:00",
+      "finished_utc": "2026-12-21T12:22:05.670170+00:00",
+      "elapsed_seconds": 14.601965038000003,
+      "metrics": {
+        "cross_entropy": 4.400894512596691,
+        "perplexity": 81.52376008928866,
+        "top1_accuracy": 0.3404363501895165,
+        "valid_targets": 281242,
+        "correct": 95745,
+        "variant": "alignment_only",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 418,
+      "variant": "magnitude_cap_only",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-a/p2-003-s418-lane-a/1#phase2/seed-418/magnitude_cap_only",
+      "kaggle_kernel": "evidence-lane-a/p2-003-s418-lane-a",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-418/magnitude_cap_only/checkpoint.pt",
+      "sha256": "0bb6dcbc765341ae6663f39a5ee0a767f1534094d3a2a2caf42823d439e06e0d",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/418-magnitude_cap_only.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-magnitude_cap_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-magnitude_cap_only.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/418-magnitude_cap_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/418-magnitude_cap_only.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:22:05.677237+00:00",
+      "finished_utc": "2026-12-21T12:22:20.377706+00:00",
+      "elapsed_seconds": 14.700489043999994,
+      "metrics": {
+        "cross_entropy": 4.12282071926157,
+        "perplexity": 61.733128731972286,
+        "top1_accuracy": 0.3447564730730119,
+        "valid_targets": 281242,
+        "correct": 96960,
+        "variant": "magnitude_cap_only",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 419,
+      "variant": "ntp",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-a/p2-003-s419-lane-a/1#phase2/seed-419/ntp",
+      "kaggle_kernel": "evidence-lane-a/p2-003-s419-lane-a",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-419/ntp/checkpoint.pt",
+      "sha256": "cfa2b275865bf182d932be3311e4823304ecf027187c17211fbe2c9359bc8d3d",
+      "bytes": 327682879,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/419-ntp.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-ntp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-ntp.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-ntp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-ntp.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:22:20.385608+00:00",
+      "finished_utc": "2026-12-21T12:22:35.135377+00:00",
+      "elapsed_seconds": 14.749790243999996,
+      "metrics": {
+        "cross_entropy": 4.9382321545062835,
+        "perplexity": 139.52337563593557,
+        "top1_accuracy": 0.3278066576115943,
+        "valid_targets": 281242,
+        "correct": 92193,
+        "variant": "ntp",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2385578496,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 419,
+      "variant": "mtp",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-a/p2-003-s419-lane-a/1#phase2/seed-419/mtp",
+      "kaggle_kernel": "evidence-lane-a/p2-003-s419-lane-a",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-419/mtp/checkpoint.pt",
+      "sha256": "c7ce281c6484d0330d6be6a817b6572349ea305595cad116dc406732207c231e",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/419-mtp.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-mtp.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-mtp.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:22:35.142588+00:00",
+      "finished_utc": "2026-12-21T12:22:50.043235+00:00",
+      "elapsed_seconds": 14.90066755700002,
+      "metrics": {
+        "cross_entropy": 4.125413197517063,
+        "perplexity": 61.893378157677,
+        "top1_accuracy": 0.3456169419930167,
+        "valid_targets": 281242,
+        "correct": 97202,
+        "variant": "mtp",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 419,
+      "variant": "ga_mtp",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-b/p2-003-s419-lane-b/1#phase2/seed-419/ga_mtp",
+      "kaggle_kernel": "evidence-lane-b/p2-003-s419-lane-b",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-419/ga_mtp/checkpoint.pt",
+      "sha256": "8c826f23ea16722a0553e9cee096316617ef4a2a44b461753bf949015534b35b",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/419-ga_mtp.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-ga_mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-ga_mtp.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-ga_mtp.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-ga_mtp.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:22:50.050401+00:00",
+      "finished_utc": "2026-12-21T12:23:05.001195+00:00",
+      "elapsed_seconds": 14.950812608000035,
+      "metrics": {
+        "cross_entropy": 4.4095372315243075,
+        "perplexity": 82.23140059781566,
+        "top1_accuracy": 0.3398247772381081,
+        "valid_targets": 281242,
+        "correct": 95573,
+        "variant": "ga_mtp",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 419,
+      "variant": "alignment_only",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-b/p2-003-s419-lane-b/1#phase2/seed-419/alignment_only",
+      "kaggle_kernel": "evidence-lane-b/p2-003-s419-lane-b",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-419/alignment_only/checkpoint.pt",
+      "sha256": "e459176a9572c7b93b1f69bb7df5cc228f0efb1737fbcec9827eba543e5df7af",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/419-alignment_only.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-alignment_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-alignment_only.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-alignment_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-alignment_only.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:23:05.007644+00:00",
+      "finished_utc": "2026-12-21T12:23:19.856453+00:00",
+      "elapsed_seconds": 14.848828173000015,
+      "metrics": {
+        "cross_entropy": 4.426454585124866,
+        "perplexity": 83.63437210096035,
+        "top1_accuracy": 0.3392772061071959,
+        "valid_targets": 281242,
+        "correct": 95419,
+        "variant": "alignment_only",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    },
+    {
+      "seed": 419,
+      "variant": "magnitude_cap_only",
+      "epoch": 30,
+      "optimizer_updates": 17850,
+      "official_run_id": "evidence-lane-a/p2-003-s419-lane-a/1#phase2/seed-419/magnitude_cap_only",
+      "kaggle_kernel": "evidence-lane-a/p2-003-s419-lane-a",
+      "kernel_version": 1,
+      "published_path": "phase2/seed-419/magnitude_cap_only/checkpoint.pt",
+      "sha256": "e2e07036611982a2b5313ab38e18dc44f000fc94d8447ac8d136b33faa8efaff",
+      "bytes": 330042492,
+      "worker_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-B",
+        "/tmp/aie417-p2-008/source/held_out_job.py",
+        "--worker",
+        "/kaggle/working/p2-008/419-magnitude_cap_only.device.json",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-magnitude_cap_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-magnitude_cap_only.metrics.json"
+      ],
+      "evaluator_argv": [
+        "/tmp/aie417-p2-008/venv/bin/python",
+        "-m",
+        "mtp.evaluate",
+        "--split",
+        "test",
+        "--checkpoint",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-006b-validation-inputs/419-magnitude_cap_only.pt",
+        "--data",
+        "/kaggle/input/datasets/evidence-lane-b/aie417-p2-008-test-only",
+        "--device",
+        "cuda",
+        "--precision",
+        "fp16",
+        "--batch-size",
+        "32",
+        "--output",
+        "/kaggle/working/p2-008/419-magnitude_cap_only.metrics.json"
+      ],
+      "started_utc": "2026-12-21T12:23:19.864343+00:00",
+      "finished_utc": "2026-12-21T12:23:34.514000+00:00",
+      "elapsed_seconds": 14.649677845000042,
+      "metrics": {
+        "cross_entropy": 4.123320855015431,
+        "perplexity": 61.764011398968094,
+        "top1_accuracy": 0.34512626136921226,
+        "valid_targets": 281242,
+        "correct": 97064,
+        "variant": "magnitude_cap_only",
+        "split": "test",
+        "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+        "precision": "fp16"
+      },
+      "memory": {
+        "peak_allocated_bytes": 2387937792,
+        "peak_reserved_bytes": 3592421376
+      }
+    }
+  ],
+  "seed_aggregation": "Unweighted across the three matched seeds",
+  "uncertainty": "Sample standard deviation and range, descriptive over three seeds",
+  "aggregates": {
+    "ntp": {
+      "cross_entropy": {
+        "mean": 4.941411936504342,
+        "sample_sd": 0.009073846455461505,
+        "min": 4.9343559366105305,
+        "max": 4.951647718396212,
+        "n": 3
+      },
+      "perplexity": {
+        "mean": 139.9715824474952,
+        "sample_sd": 1.2727216723421921,
+        "min": 138.98359945132046,
+        "max": 141.4077722552296,
+        "n": 3
+      },
+      "top1_accuracy": {
+        "mean": 0.3277142105375442,
+        "sample_sd": 0.0002345386191826316,
+        "min": 0.32744753628547657,
+        "max": 0.3278884377155617,
+        "n": 3
+      }
+    },
+    "mtp": {
+      "cross_entropy": {
+        "mean": 4.123563416602462,
+        "sample_sd": 0.00910209498421741,
+        "min": 4.113678511299877,
+        "max": 4.131598540990444,
+        "n": 3
+      },
+      "perplexity": {
+        "mean": 61.78069938317111,
+        "sample_sd": 0.5615795757349774,
+        "min": 61.171323613557504,
+        "max": 62.27739637827882,
+        "n": 3
+      },
+      "top1_accuracy": {
+        "mean": 0.34539530605907603,
+        "sample_sd": 0.0009947221012487687,
+        "min": 0.34430846032953827,
+        "max": 0.3462605158546732,
+        "n": 3
+      }
+    },
+    "ga_mtp": {
+      "cross_entropy": {
+        "mean": 4.409772613508969,
+        "sample_sd": 0.0077648696464211655,
+        "min": 4.40212811105377,
+        "max": 4.417652497948831,
+        "n": 3
+      },
+      "perplexity": {
+        "mean": 82.25241192277954,
+        "sample_sd": 0.6387870767713242,
+        "min": 81.62438972947326,
+        "max": 82.9014454410497,
+        "n": 3
+      },
+      "top1_accuracy": {
+        "mean": 0.34016612028075466,
+        "sample_sd": 0.00029867516231572654,
+        "min": 0.3398247772381081,
+        "max": 0.34037945968240874,
+        "n": 3
+      }
+    },
+    "alignment_only": {
+      "cross_entropy": {
+        "mean": 4.409654011755778,
+        "sample_sd": 0.014554156888993022,
+        "min": 4.400894512596691,
+        "max": 4.426454585124866,
+        "n": 3
+      },
+      "perplexity": {
+        "mean": 82.24682734212571,
+        "sample_sd": 1.2020060452991783,
+        "min": 81.52376008928866,
+        "max": 83.63437210096035,
+        "n": 3
+      },
+      "top1_accuracy": {
+        "mean": 0.34021471425557587,
+        "sample_sd": 0.0008486804589769878,
+        "min": 0.3392772061071959,
+        "max": 0.3409305864700152,
+        "n": 3
+      }
+    },
+    "magnitude_cap_only": {
+      "cross_entropy": {
+        "mean": 4.114835390850192,
+        "sample_sd": 0.014266316624117346,
+        "min": 4.098364598273573,
+        "max": 4.123320855015431,
+        "n": 3
+      },
+      "perplexity": {
+        "mean": 61.246275921681125,
+        "sample_sd": 0.8701359982408288,
+        "min": 60.241687634102995,
+        "max": 61.764011398968094,
+        "n": 3
+      },
+      "top1_accuracy": {
+        "mean": 0.3453964912779741,
+        "sample_sd": 0.0008096910320643553,
+        "min": 0.3447564730730119,
+        "max": 0.34630673939169826,
+        "n": 3
+      }
+    }
+  },
+  "paired_comparisons": [
+    {
+      "reference": "ntp",
+      "candidate": "mtp",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": -0.8206774253106532,
+          "perplexity": -77.81227583776295,
+          "accuracy_percentage_points": 1.8372078139111514
+        },
+        {
+          "seed": 418,
+          "cross_entropy": -0.8200491774057683,
+          "perplexity": -79.13037587695077,
+          "accuracy_percentage_points": 1.6860924044061698
+        },
+        {
+          "seed": 419,
+          "cross_entropy": -0.8128189569892204,
+          "perplexity": -77.62999747825856,
+          "accuracy_percentage_points": 1.7810284381422403
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": -0.8178485199018807,
+          "sample_sd": 0.004367041467264072,
+          "min": -0.8206774253106532,
+          "max": -0.8128189569892204,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": -78.1908830643241,
+          "sample_sd": 0.8187132641033643,
+          "min": -79.13037587695077,
+          "max": -77.62999747825856,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": 1.768109552153187,
+          "sample_sd": 0.0763815420037013,
+          "min": 1.6860924044061698,
+          "max": 1.8372078139111514,
+          "n": 3
+        }
+      }
+    },
+    {
+      "reference": "ntp",
+      "candidate": "ga_mtp",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": -0.5167034386616995,
+          "perplexity": -56.082154010270756,
+          "accuracy_percentage_points": 1.2491021966847038
+        },
+        {
+          "seed": 418,
+          "cross_entropy": -0.5495196073424422,
+          "perplexity": -59.78338252575632,
+          "accuracy_percentage_points": 1.2846587636270557
+        },
+        {
+          "seed": 419,
+          "cross_entropy": -0.528694922981976,
+          "perplexity": -57.2919750381199,
+          "accuracy_percentage_points": 1.2018119626513835
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": -0.5316393229953725,
+          "sample_sd": 0.01660503990660385,
+          "min": -0.5495196073424422,
+          "max": -0.5167034386616995,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": -57.71917052471566,
+          "sample_sd": 1.8872321316644423,
+          "min": -59.78338252575632,
+          "max": -56.082154010270756,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": 1.2451909743210476,
+          "sample_sd": 0.04156165724870862,
+          "min": 1.2018119626513835,
+          "max": 1.2846587636270557,
+          "n": 3
+        }
+      }
+    },
+    {
+      "reference": "ntp",
+      "candidate": "alignment_only",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": -0.5327429990647516,
+          "perplexity": -57.40124961519231,
+          "accuracy_percentage_points": 1.3042148754453475
+        },
+        {
+          "seed": 418,
+          "cross_entropy": -0.5507532057995208,
+          "perplexity": -59.88401216594093,
+          "accuracy_percentage_points": 1.2988813904039942
+        },
+        {
+          "seed": 419,
+          "cross_entropy": -0.5117775693814179,
+          "perplexity": -55.88900353497522,
+          "accuracy_percentage_points": 1.147054849560164
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": -0.5317579247485634,
+          "sample_sd": 0.019506481925384362,
+          "min": -0.5507532057995208,
+          "max": -0.5117775693814179,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": -57.72475510536949,
+          "sample_sd": 2.0170561077976283,
+          "min": -59.88401216594093,
+          "max": -55.88900353497522,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": 1.2500503718031686,
+          "sample_sd": 0.08923659404780934,
+          "min": 1.147054849560164,
+          "max": 1.3042148754453475,
+          "n": 3
+        }
+      }
+    },
+    {
+      "reference": "ntp",
+      "candidate": "magnitude_cap_only",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": -0.8359913383369575,
+          "perplexity": -78.74191181721747,
+          "accuracy_percentage_points": 1.8418301676136561
+        },
+        {
+          "seed": 418,
+          "cross_entropy": -0.828826999134642,
+          "perplexity": -79.6746435232573,
+          "accuracy_percentage_points": 1.7308936787535312
+        },
+        {
+          "seed": 419,
+          "cross_entropy": -0.8149112994908521,
+          "perplexity": -77.75936423696747,
+          "accuracy_percentage_points": 1.7319603757617985
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": -0.8265765456541505,
+          "sample_sd": 0.010718694654164779,
+          "min": -0.8359913383369575,
+          "max": -0.8149112994908521,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": -78.72530652581408,
+          "sample_sd": 0.9577476117953334,
+          "min": -79.6746435232573,
+          "max": -77.75936423696747,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": 1.7682280740429952,
+          "sample_sd": 0.06374351413371482,
+          "min": 1.7308936787535312,
+          "max": 1.8418301676136561,
+          "n": 3
+        }
+      }
+    },
+    {
+      "reference": "mtp",
+      "candidate": "ga_mtp",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": 0.3039739866489537,
+          "perplexity": 21.730121827492198,
+          "accuracy_percentage_points": -0.5881056172264476
+        },
+        {
+          "seed": 418,
+          "cross_entropy": 0.2705295700633261,
+          "perplexity": 19.346993351194442,
+          "accuracy_percentage_points": -0.40143364077911414
+        },
+        {
+          "seed": 419,
+          "cross_entropy": 0.2841240340072444,
+          "perplexity": 20.338022440138666,
+          "accuracy_percentage_points": -0.5792164754908569
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": 0.2862091969065081,
+          "sample_sd": 0.016819428599854382,
+          "min": 0.2705295700633261,
+          "max": 0.3039739866489537,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": 20.471712539608436,
+          "sample_sd": 1.1971758916957416,
+          "min": 19.346993351194442,
+          "max": 21.730121827492198,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": -0.5229185778321396,
+          "sample_sd": 0.10530288057922259,
+          "min": -0.5881056172264476,
+          "max": -0.40143364077911414,
+          "n": 3
+        }
+      }
+    },
+    {
+      "reference": "mtp",
+      "candidate": "alignment_only",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": 0.2879344262459016,
+          "perplexity": 20.41102622257064,
+          "accuracy_percentage_points": -0.5329929384658039
+        },
+        {
+          "seed": 418,
+          "cross_entropy": 0.2692959716062475,
+          "perplexity": 19.246363711009835,
+          "accuracy_percentage_points": -0.3872110140021756
+        },
+        {
+          "seed": 419,
+          "cross_entropy": 0.3010413876078024,
+          "perplexity": 21.74099394328335,
+          "accuracy_percentage_points": -0.6339735885820763
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": 0.2860905951533172,
+          "sample_sd": 0.01595282558362092,
+          "min": 0.2692959716062475,
+          "max": 0.3010413876078024,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": 20.46612795895461,
+          "sample_sd": 1.248227603427215,
+          "min": 19.246363711009835,
+          "max": 21.74099394328335,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": -0.5180591803500186,
+          "sample_sd": 0.1240572646076031,
+          "min": -0.6339735885820763,
+          "max": -0.3872110140021756,
+          "n": 3
+        }
+      }
+    },
+    {
+      "reference": "mtp",
+      "candidate": "magnitude_cap_only",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": -0.015313913026304249,
+          "perplexity": -0.9296359794545097,
+          "accuracy_percentage_points": 0.0046223537025047445
+        },
+        {
+          "seed": 418,
+          "cross_entropy": -0.008777821728873647,
+          "perplexity": -0.5442676463065368,
+          "accuracy_percentage_points": 0.044801274347361364
+        },
+        {
+          "seed": 419,
+          "cross_entropy": -0.0020923425016317054,
+          "perplexity": -0.12936675870890468,
+          "accuracy_percentage_points": -0.04906806238044181
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": -0.008728025752269867,
+          "sample_sd": 0.0066109259195809246,
+          "min": -0.015313913026304249,
+          "max": -0.0020923425016317054,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": -0.5344234614899838,
+          "sample_sd": 0.40022542073089423,
+          "min": -0.9296359794545097,
+          "max": -0.12936675870890468,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": 0.00011852188980809863,
+          "sample_sd": 0.04709645921061602,
+          "min": -0.04906806238044181,
+          "max": 0.044801274347361364,
+          "n": 3
+        }
+      }
+    },
+    {
+      "reference": "ga_mtp",
+      "candidate": "alignment_only",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": -0.0160395604030521,
+          "perplexity": -1.3190956049215572,
+          "accuracy_percentage_points": 0.05511267876064374
+        },
+        {
+          "seed": 418,
+          "cross_entropy": -0.0012335984570785996,
+          "perplexity": -0.10062964018460718,
+          "accuracy_percentage_points": 0.01422262677693853
+        },
+        {
+          "seed": 419,
+          "cross_entropy": 0.016917353600558016,
+          "perplexity": 1.402971503144684,
+          "accuracy_percentage_points": -0.054757113091219445
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": -0.0001186017531908945,
+          "sample_sd": 0.016506724641720975,
+          "min": -0.0160395604030521,
+          "max": 0.016917353600558016,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": -0.005584580653826758,
+          "sample_sd": 1.3635202630360632,
+          "min": -1.3190956049215572,
+          "max": 1.402971503144684,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": 0.004859397482120942,
+          "sample_sd": 0.05553012999726755,
+          "min": -0.054757113091219445,
+          "max": 0.05511267876064374,
+          "n": 3
+        }
+      }
+    },
+    {
+      "reference": "ga_mtp",
+      "candidate": "magnitude_cap_only",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": -0.31928789967525795,
+          "perplexity": -22.659757806946708,
+          "accuracy_percentage_points": 0.5927279709289524
+        },
+        {
+          "seed": 418,
+          "cross_entropy": -0.27930739179219977,
+          "perplexity": -19.89126099750098,
+          "accuracy_percentage_points": 0.4462349151264755
+        },
+        {
+          "seed": 419,
+          "cross_entropy": -0.2862163765088761,
+          "perplexity": -20.46738919884757,
+          "accuracy_percentage_points": 0.530148413110415
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": -0.2949372226587779,
+          "sample_sd": 0.02136937343078904,
+          "min": -0.31928789967525795,
+          "max": -0.27930739179219977,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": -21.00613600109842,
+          "sample_sd": 1.4607634078383231,
+          "min": -22.659757806946708,
+          "max": -19.89126099750098,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": 0.5230370997219477,
+          "sample_sd": 0.07350497896856134,
+          "min": 0.4462349151264755,
+          "max": 0.5927279709289524,
+          "n": 3
+        }
+      }
+    },
+    {
+      "reference": "alignment_only",
+      "candidate": "magnitude_cap_only",
+      "candidate_minus_reference": [
+        {
+          "seed": 417,
+          "cross_entropy": -0.30324833927220585,
+          "perplexity": -21.34066220202515,
+          "accuracy_percentage_points": 0.5376152921683086
+        },
+        {
+          "seed": 418,
+          "cross_entropy": -0.27807379333512117,
+          "perplexity": -19.79063135731637,
+          "accuracy_percentage_points": 0.432012288349537
+        },
+        {
+          "seed": 419,
+          "cross_entropy": -0.3031337301094341,
+          "perplexity": -21.870360701992254,
+          "accuracy_percentage_points": 0.5849055262016345
+        }
+      ],
+      "descriptive_uncertainty": {
+        "cross_entropy": {
+          "mean": -0.294818620905587,
+          "sample_sd": 0.014501559281281563,
+          "min": -0.30324833927220585,
+          "max": -0.27807379333512117,
+          "n": 3
+        },
+        "perplexity": {
+          "mean": -21.00055142044459,
+          "sample_sd": 1.0807752053905557,
+          "min": -21.870360701992254,
+          "max": -19.79063135731637,
+          "n": 3
+        },
+        "accuracy_percentage_points": {
+          "mean": 0.5181777022398267,
+          "sample_sd": 0.0782780331376267,
+          "min": 0.432012288349537,
+          "max": 0.5849055262016345,
+          "n": 3
+        }
+      }
+    }
+  ],
+  "runtime": {
+    "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+    "python": "3.13.16",
+    "packages": {
+      "torch": "2.11.0+cu126",
+      "transformers": "5.8.0",
+      "numpy": "2.4.4",
+      "datasets": "4.8.4",
+      "huggingface-hub": "1.14.0",
+      "tokenizers": "0.22.2",
+      "pyarrow": "26.0.1",
+      "fsspec": "2026.2.0"
+    },
+    "cuda_build": "12.6",
+    "os": "Linux",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15636037632,
+    "driver": "580.178.04",
+    "visible_devices": 1,
+    "device_index": 0,
+    "compute_capability": [
+      7,
+      5
+    ],
+    "physical_allocation": [
+      [
+        "0",
+        "Tesla T4",
+        "580.178.04",
+        "15360"
+      ],
+      [
+        "1",
+        "Tesla T4",
+        "580.178.04",
+        "15360"
+      ]
+    ]
+  },
+  "test_files": {
+    "test.npz": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+    "stats.json": "795543f4e84d90dcbeb674d3e8ee48ebef12f478855b8407abde2d57e756988d"
+  },
+  "evaluation_process_seconds_sum": 218.1489620150001,
+  "data_identity": {
+    "model": "distilbert/distilgpt2",
+    "model_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "dataset": "Salesforce/wikitext",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "dataset_config": "wikitext-2-raw-v1",
+    "sequence_length": 128,
+    "eos_id": 50256,
+    "pad_id": 50256,
+    "packing_version": 1
+  }
+}

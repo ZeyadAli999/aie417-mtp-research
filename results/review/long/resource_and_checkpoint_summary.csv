@@ -1,0 +1,4 @@
+arm,versioned_kernel,boolean_verified,gpu_bootstrap_wall_seconds,setup_seconds,training_seconds,arm_elapsed_seconds,peak_allocated_bytes,peak_reserved_bytes,quota_delta_gpu_hours_same_counter_window,terminal_sha256
+standard_mtp,evidence-lane-a/aie417-p2-007d-seed-502-standard-mtp/1,True,8126.513158412,143.49202899299996,7517.727199519944,7971.028895404,6920658432,7677673472,2.26,e93e0cd35df81e2f648c6c72ab723ea974efb9e4bd12be5d3df83385c2ef5cb8
+ga_mtp_v1,evidence-lane-a/aie417-p2-007d-seed-502-ga-mtp-v1/1,True,9922.706471954001,177.11904428900004,9272.484221864004,9730.065170277,6946917376,7683964928,2.77,70f5710ce8b7810502f6f896531413d63c1f5ce7765ec3ab06d4bb946abf37d8
+calibrated_ga_mtp_v2,evidence-lane-a/aie417-p2-007d-seed-502-calibrated-ga-mtp-v2/1,True,10222.791365352,144.213860837,9602.423604697075,10068.445561263,6946917376,7683964928,,02566dfbc0c74fbd713f24cb5e997c8e0884c9d3a315ba9c4c0dfdc040fcdced

@@ -1,0 +1,140 @@
+{
+  "browserNetwork": "loopback only",
+  "runs": [
+    {
+      "mode": "live CPU inference",
+      "runtime": "Windows-11-10.0.26300-SP0",
+      "torch": "2.11.0+cpu",
+      "threads": 4,
+      "backend": "sdpa",
+      "precision": "FP32",
+      "variant": "ntp",
+      "official_run_id": "evidence-lane-a/p2-003-s417-lane-a/2#phase2/seed-417/ntp",
+      "checkpoint_sha256": "728069ea46ea8a2d6eaeeb55ccafe564113a855311f95c78d84d4ff03248670b",
+      "prompt": "In the laboratory, the researchers recorded",
+      "prompt_tokens": 7,
+      "generated_tokens": 8,
+      "exact": true,
+      "uncached": {
+        "token_ids": [
+          2974,
+          286,
+          20603,
+          76,
+          1505,
+          287,
+          262,
+          2910
+        ],
+        "text": " levels of cadmium in the blood",
+        "milliseconds": 182.50500003341585,
+        "tokens_per_second": 43.83441548743999
+      },
+      "cached": {
+        "token_ids": [
+          2974,
+          286,
+          20603,
+          76,
+          1505,
+          287,
+          262,
+          2910
+        ],
+        "text": " levels of cadmium in the blood",
+        "milliseconds": 128.61239997437224,
+        "tokens_per_second": 62.20240040302574
+      }
+    },
+    {
+      "mode": "live CPU inference",
+      "runtime": "Windows-11-10.0.26300-SP0",
+      "torch": "2.11.0+cpu",
+      "threads": 4,
+      "backend": "sdpa",
+      "precision": "FP32",
+      "variant": "mtp",
+      "official_run_id": "evidence-lane-a/p2-003-s417-lane-a/2#phase2/seed-417/mtp",
+      "checkpoint_sha256": "b0b9cdee9915549e0c902c0ae0a09eca7d2caeca2afbcbc14f9b7f44b9d94372",
+      "prompt": "In the laboratory, the researchers recorded",
+      "prompt_tokens": 7,
+      "generated_tokens": 8,
+      "exact": true,
+      "uncached": {
+        "token_ids": [
+          262,
+          12737,
+          286,
+          27132,
+          261,
+          290,
+          27132,
+          261
+        ],
+        "text": " the reactions of xenon and xenon",
+        "milliseconds": 177.62760003097355,
+        "tokens_per_second": 45.03804588141151
+      },
+      "cached": {
+        "token_ids": [
+          262,
+          12737,
+          286,
+          27132,
+          261,
+          290,
+          27132,
+          261
+        ],
+        "text": " the reactions of xenon and xenon",
+        "milliseconds": 135.61090000439435,
+        "tokens_per_second": 58.992308138510744
+      }
+    },
+    {
+      "mode": "live CPU inference",
+      "runtime": "Windows-11-10.0.26300-SP0",
+      "torch": "2.11.0+cpu",
+      "threads": 4,
+      "backend": "sdpa",
+      "precision": "FP32",
+      "variant": "ga_mtp",
+      "official_run_id": "evidence-lane-a/p2-003-s417-lane-a/2#phase2/seed-417/ga_mtp",
+      "checkpoint_sha256": "5a67e8cd76fa2457384a1d8768c13b4a2881cfb418913bc01942d2dad94b9424",
+      "prompt": "In the laboratory, the researchers recorded",
+      "prompt_tokens": 7,
+      "generated_tokens": 8,
+      "exact": true,
+      "uncached": {
+        "token_ids": [
+          262,
+          6317,
+          286,
+          27132,
+          261,
+          284,
+          11863,
+          837
+        ],
+        "text": " the reaction of xenon to oxygen ,",
+        "milliseconds": 141.66859997203574,
+        "tokens_per_second": 56.46981759951843
+      },
+      "cached": {
+        "token_ids": [
+          262,
+          6317,
+          286,
+          27132,
+          261,
+          284,
+          11863,
+          837
+        ],
+        "text": " the reaction of xenon to oxygen ,",
+        "milliseconds": 108.61759999534115,
+        "tokens_per_second": 73.65288866945262
+      }
+    }
+  ]
+}

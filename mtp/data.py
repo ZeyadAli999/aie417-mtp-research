@@ -59,13 +59,15 @@ class PackedSplit(Dataset):
         return ids, self.positions < int(self.lengths[index])
 
 
-def prepare(output: Path, sequence_length: int, model_revision: str, dataset_revision: str):
+def prepare(output: Path, sequence_length: int, model_revision: str, dataset_revision: str, *, splits=SPLITS):
     from datasets import load_dataset
     from huggingface_hub import HfApi, snapshot_download
     from transformers import AutoTokenizer
 
     if sequence_length < 3:
         raise ValueError("Sequence length must allow a t+2 target (at least 3)")
+    if not splits or len(set(splits)) != len(splits) or not set(splits).issubset(SPLITS):
+        raise ValueError("Select one or more distinct official splits")
     if output.exists() and any(output.iterdir()):
         raise FileExistsError(f"Use an empty output directory: {output}")
     api = HfApi()
@@ -75,10 +77,10 @@ def prepare(output: Path, sequence_length: int, model_revision: str, dataset_rev
         dataset_revision = api.dataset_info(DATASET_ID, revision=dataset_revision).sha
     snapshot = Path(snapshot_download(
         DATASET_ID, repo_type="dataset", revision=dataset_revision,
-        allow_patterns=f"{DATASET_CONFIG}/*.parquet",
+        allow_patterns=[f"{DATASET_CONFIG}/{split}-*.parquet" for split in splits],
     ))
     paths = {split: sorted(str(p) for p in (snapshot / DATASET_CONFIG).glob(f"{split}-*.parquet"))
-             for split in SPLITS}
+             for split in splits}
     if any(not files for files in paths.values()):
         raise FileNotFoundError("The pinned WikiText snapshot is missing an official split")
     raw = load_dataset("parquet", data_files=paths)
@@ -93,7 +95,7 @@ def prepare(output: Path, sequence_length: int, model_revision: str, dataset_rev
         "sequence_length": sequence_length, "eos_id": tokenizer.eos_token_id,
         "pad_id": tokenizer.pad_token_id, "packing_version": 1, "splits": {},
     }
-    for split in SPLITS:
+    for split in splits:
         documents = list(group_documents(raw[split]["text"]))
         encoded = tokenizer(documents, add_special_tokens=False, truncation=False, verbose=False)["input_ids"]
         ids, lengths = pack_documents(encoded, tokenizer.eos_token_id, sequence_length)
@@ -117,8 +119,9 @@ def main():
     parser.add_argument("--sequence-length", type=int, default=128)
     parser.add_argument("--model-revision", default=MODEL_REVISION)
     parser.add_argument("--dataset-revision", default=DATASET_REVISION)
+    parser.add_argument("--split", action="append", choices=SPLITS, help="Prepare only the selected split(s)")
     args = parser.parse_args()
-    prepare(args.output, args.sequence_length, args.model_revision, args.dataset_revision)
+    prepare(args.output, args.sequence_length, args.model_revision, args.dataset_revision, splits=args.split or SPLITS)
 
 
 if __name__ == "__main__":

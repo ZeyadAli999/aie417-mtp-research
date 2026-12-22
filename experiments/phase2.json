@@ -1,0 +1,23 @@
+{
+  "epochs": 30,
+  "updates_per_epoch": 595,
+  "nonpadding_tokens_per_epoch": 2393704,
+  "validation_targets": 245511,
+  "software": {
+    "hardware": "Tesla T4",
+    "compute_capability": [7, 5],
+    "cuda_runtime": "12.6",
+    "nvidia_driver": "580.178.04",
+    "python": "3.13.16",
+    "packages": {
+      "torch": "2.11.0+cu126",
+      "transformers": "5.8.0",
+      "numpy": "2.4.4",
+      "datasets": "4.8.4",
+      "huggingface-hub": "1.14.0",
+      "tokenizers": "0.22.2",
+      "pyarrow": "26.0.1",
+      "fsspec": "2026.2.0"
+    }
+  }
+}

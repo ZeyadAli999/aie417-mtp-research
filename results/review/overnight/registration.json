@@ -1,0 +1,496 @@
+{
+  "task": "P2-010",
+  "registered_utc": "2026-12-19T04:38:43.062759+00:00",
+  "model": {
+    "id": "distilbert/distilgpt2",
+    "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "tokenizer_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa"
+  },
+  "account_lanes": {
+    "benchmark": [
+      "evidence-lane-b",
+      "AIE417 P2-010 KV Cache",
+      7200
+    ],
+    "training": [
+      "evidence-lane-a",
+      "AIE417 P2-010 Exploratory Cohort",
+      14400
+    ]
+  },
+  "aggregate_gpu_cap_seconds": 23400,
+  "held_out_reserved_seconds": 1800,
+  "allowed_splits": [
+    "train",
+    "validation"
+  ],
+  "input_manifest_sha256": "f8c640f20cfdcd2778782f6589a811edfb3667d9552980b5c3eda9bebf491add",
+  "training_input_dataset": "evidence-lane-a/aie417-p2-007d-train-validation/1",
+  "historical_opening": {
+    "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+    "initial_aux_sha256": "b7b20002c3215d1f65bfe995651a265845fe7548c7ef9733cbc07d3b37714f33",
+    "initial_rng_sha256": "1a0d23d1c29934d97dd5813c5264a3c6f9be9fb52a42caab5ffb9a7d9bb7b497",
+    "fresh_optimizer_state": true,
+    "prepared_sha256": {
+      "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+      "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+    },
+    "input_manifest_sha256": "f8c640f20cfdcd2778782f6589a811edfb3667d9552980b5c3eda9bebf491add",
+    "initial_validation": {
+      "cross_entropy": 4.493848552419749,
+      "perplexity": 89.46509528706827,
+      "top1_accuracy": 0.26149133847363254,
+      "valid_targets": 245511,
+      "correct": 64199
+    }
+  },
+  "historical_order": [
+    {
+      "epoch": 1,
+      "updates": 595,
+      "cumulative_tokens": 2393704,
+      "order_chain_sha256": "96e62125358d98a7e116a1a83994c9f2aeb3c4518cb9f78e7d910ee552ecaeb8"
+    },
+    {
+      "epoch": 2,
+      "updates": 1190,
+      "cumulative_tokens": 4787408,
+      "order_chain_sha256": "c80efe4b9d8ce1b6762f96160c9a34745017739af50154db361ef204469f3c09"
+    },
+    {
+      "epoch": 3,
+      "updates": 1785,
+      "cumulative_tokens": 7181112,
+      "order_chain_sha256": "18f53c9bd9af3e24077642055232a741f327abe9ad128ac86c6f17a18c7837fd"
+    },
+    {
+      "epoch": 4,
+      "updates": 2380,
+      "cumulative_tokens": 9574816,
+      "order_chain_sha256": "1823fa46c79262a25156c164b6b4d8de4828ade3f51d8a285e726ebcc7d11e66"
+    },
+    {
+      "epoch": 5,
+      "updates": 2975,
+      "cumulative_tokens": 11968520,
+      "order_chain_sha256": "71f190210601af3e71e24cb5796b7bde92f7bc06e51caed18be9b1d99470ee14"
+    },
+    {
+      "epoch": 6,
+      "updates": 3570,
+      "cumulative_tokens": 14362224,
+      "order_chain_sha256": "f250824eee32325ff4b0cfb03c88e9d680d0028d787ca2b71c79e8ed31b35fda"
+    },
+    {
+      "epoch": 7,
+      "updates": 4165,
+      "cumulative_tokens": 16755928,
+      "order_chain_sha256": "52843e46c167af338595e6ec7f95edefb2e7d28ebc0411f3fe18ee58db7b396f"
+    },
+    {
+      "epoch": 8,
+      "updates": 4760,
+      "cumulative_tokens": 19149632,
+      "order_chain_sha256": "730ecc7673575ce226d718facf96a630c5f1f790c54c52ebd04f5c730f8def5f"
+    }
+  ],
+  "historical_epoch_8": {
+    "standard_mtp": {
+      "cross_entropy": 3.6986975634492953,
+      "perplexity": 40.394658603812054,
+      "top1_accuracy": 0.361311713120797,
+      "valid_targets": 245511,
+      "correct": 88706
+    },
+    "ga_mtp_v1": {
+      "cross_entropy": 3.7329344200558987,
+      "perplexity": 41.80159179626089,
+      "top1_accuracy": 0.36071296194467867,
+      "valid_targets": 245511,
+      "correct": 88559
+    },
+    "calibrated_ga_mtp_v2": {
+      "cross_entropy": 3.6779827448859215,
+      "perplexity": 39.56649779405676,
+      "top1_accuracy": 0.36235850939469105,
+      "valid_targets": 245511,
+      "correct": 88963
+    }
+  },
+  "historical_source_commit": "48dfceea018dc15ce60a245e045bdec8bff20c95",
+  "historical_p2_004_sha256": "753b8347568a4dc1a66c631156039e06bf89b08b7b43690777510f02bf122108",
+  "interpretation": "Single development seed and exploratory joint recipe, motivated by prior observations. No independent confirmation, individual hyperparameter attribution, or interim recipe selection.",
+  "training": {
+    "seed": 502,
+    "epochs": 8,
+    "initial_lr": 5e-05,
+    "updates_per_arm": 4760,
+    "hardware": "Tesla T4",
+    "batch_size": 32,
+    "sequence_length": 128,
+    "precision": "fp16",
+    "endpoint": "epoch_8",
+    "lr_semantics": "Before update k (1-based), lr=5e-5*(4761-k)/4760. After update 4760, scheduler state is zero.",
+    "optimizer": "Pinned AdamW options, objective, gradient clipping and FP16 scale from the historical cohort",
+    "arms": {
+      "base_ntp": "ntp",
+      "standard_mtp": "mtp",
+      "ga_mtp_v1": "ga_mtp",
+      "calibrated_ga_mtp_v2": "ga_mtp"
+    },
+    "arm_budgets_seconds": {
+      "base_ntp": 2450,
+      "standard_mtp": 2950,
+      "ga_mtp_v1": 3650,
+      "calibrated_ga_mtp_v2": 3850
+    },
+    "arm_start_floors_seconds": {
+      "base_ntp": 1600,
+      "standard_mtp": 2300,
+      "ga_mtp_v1": 2850,
+      "calibrated_ga_mtp_v2": 2950
+    },
+    "required_time_before_start_seconds": 11000,
+    "checkpoint_policy": "Atomic per-epoch recovery, retain last two per arm, plus terminal inference weights and digests."
+  },
+  "benchmark": {
+    "hardware": "Tesla T4",
+    "precision": "fp16",
+    "batch_size": 1,
+    "attention": "sdpa",
+    "decoding": "Fixed new-token count, greedy argmax, EOS does not stop",
+    "boundary": "CUDA events for prefill forward, first-token readiness and subsequent decode. Synchronized wall clock from before the request to device completion excludes tokenization and host token transfer.",
+    "memory": "CUDA peak allocated, delta over resident and reserved. Allocator warmed; peak stats reset each timed request.",
+    "order": "Alternate paired execution order within each case and alternate first mode between consecutive cases.",
+    "warmup_pairs": 2,
+    "timed_pairs": 6,
+    "negligible_threshold": 1.05,
+    "cases": [
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 32,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 32,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 32,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 32,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 32,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 32,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 32,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 32,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 128,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 128,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 128,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 128,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 128,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 128,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 128,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 128,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 256,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 256,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 256,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 256,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 256,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 256,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 256,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 256,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 512,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 512,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 512,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 512,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 512,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 512,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 512,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 512,
+        "new_tokens": 256
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "fact",
+        "prompt_tokens": 6,
+        "new_tokens": 16
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "fact",
+        "prompt_tokens": 6,
+        "new_tokens": 64
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "fact",
+        "prompt_tokens": 6,
+        "new_tokens": 128
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "news",
+        "prompt_tokens": 14,
+        "new_tokens": 16
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "news",
+        "prompt_tokens": 14,
+        "new_tokens": 64
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "news",
+        "prompt_tokens": 14,
+        "new_tokens": 128
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "technical",
+        "prompt_tokens": 49,
+        "new_tokens": 16
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "technical",
+        "prompt_tokens": 49,
+        "new_tokens": 64
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "technical",
+        "prompt_tokens": 49,
+        "new_tokens": 128
+      }
+    ],
+    "prompt_token_ids_sha256": "2355d36181036b9e933c3ffff9fffaf65dfebbc67a46df3d8da6c41fc86ea8f8",
+    "public_weights": {
+      "config.json": {
+        "sha256": "4ec5947c1d59fee6212cdf3b0ec1a53eac02092554c5ff0a733488cbd2c64f3a",
+        "bytes": 762
+      },
+      "model.safetensors": {
+        "sha256": "e1ff18884359fe8beb795a5f414feb85a6ce3d929ad019c0d958c039d2b94a1b",
+        "bytes": 352824413
+      }
+    },
+    "p2_004_summary": [
+      {
+        "new_tokens": 16,
+        "prompt_count": 3,
+        "speedup": 1.0170827477889703,
+        "exact_token_matches": 3,
+        "modes": {
+          "uncached": {
+            "mean_of_prompt_median_latency_seconds": 0.06277278766665025,
+            "generated_tokens_per_second": 254.8875172625229,
+            "peak_allocated_bytes": 178418176,
+            "peak_above_resident_bytes": 2265088,
+            "peak_reserved_bytes": 186646528
+          },
+          "cached": {
+            "mean_of_prompt_median_latency_seconds": 0.0617184666666617,
+            "generated_tokens_per_second": 259.2416964344754,
+            "peak_allocated_bytes": 178713600,
+            "peak_above_resident_bytes": 2560512,
+            "peak_reserved_bytes": 186646528
+          }
+        }
+      },
+      {
+        "new_tokens": 64,
+        "prompt_count": 3,
+        "speedup": 1.0097413845877303,
+        "exact_token_matches": 3,
+        "modes": {
+          "uncached": {
+            "mean_of_prompt_median_latency_seconds": 0.2516117243333156,
+            "generated_tokens_per_second": 254.36016612333134,
+            "peak_allocated_bytes": 180040704,
+            "peak_above_resident_bytes": 3887616,
+            "peak_reserved_bytes": 188743680
+          },
+          "cached": {
+            "mean_of_prompt_median_latency_seconds": 0.24918432399999801,
+            "generated_tokens_per_second": 256.8379863253377,
+            "peak_allocated_bytes": 178713600,
+            "peak_above_resident_bytes": 2560512,
+            "peak_reserved_bytes": 188743680
+          }
+        }
+      },
+      {
+        "new_tokens": 128,
+        "prompt_count": 3,
+        "speedup": 1.0197957990212307,
+        "exact_token_matches": 3,
+        "modes": {
+          "uncached": {
+            "mean_of_prompt_median_latency_seconds": 0.4992902956666967,
+            "generated_tokens_per_second": 256.3638851203448,
+            "peak_allocated_bytes": 183056384,
+            "peak_above_resident_bytes": 6903296,
+            "peak_reserved_bytes": 190840832
+          },
+          "cached": {
+            "mean_of_prompt_median_latency_seconds": 0.48959830599998594,
+            "generated_tokens_per_second": 261.438813066489,
+            "peak_allocated_bytes": 179779584,
+            "peak_above_resident_bytes": 3626496,
+            "peak_reserved_bytes": 190840832
+          }
+        }
+      }
+    ]
+  }
+}

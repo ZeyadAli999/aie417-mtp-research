@@ -1,0 +1,39 @@
+{
+  "source_commit": "ed59097b409ea40f678297e21900070559633355",
+  "python": "3.13.16",
+  "packages": {
+    "torch": "2.11.0+cu126",
+    "transformers": "5.8.0",
+    "numpy": "2.4.4",
+    "datasets": "4.8.4",
+    "huggingface-hub": "1.14.0",
+    "tokenizers": "0.22.2",
+    "pyarrow": "26.0.1",
+    "fsspec": "2026.2.0"
+  },
+  "cuda_build": "12.6",
+  "os": "Linux",
+  "gpu": "Tesla T4",
+  "gpu_total_bytes": 15636037632,
+  "driver": "580.178.04",
+  "visible_devices": 1,
+  "device_index": 0,
+  "compute_capability": [
+    7,
+    5
+  ],
+  "physical_allocation": [
+    [
+      "0",
+      "Tesla T4",
+      "580.178.04",
+      "15360"
+    ],
+    [
+      "1",
+      "Tesla T4",
+      "580.178.04",
+      "15360"
+    ]
+  ]
+}

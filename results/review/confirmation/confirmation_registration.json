@@ -1,0 +1,158 @@
+{
+  "task": "P2-007C",
+  "status": "prospective_frozen_design_pending_readiness_and_authorization",
+  "pilot": {
+    "commit": "4376033a872d07c69b0d52107fbd1dc4110b1f2c",
+    "archive_sha256": "01e9a99bbcee762a43ea774c644d656458ace6a653f52d126550cf8d33ec97b2",
+    "preregistered_spec_sha256": "faba8b796388dcef2aeccb7352227819f5bb72990997da822183e5fcff652a30"
+  },
+  "frozen_training_and_metric_reference": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+  "arms": [
+    "standard_mtp",
+    "ga_mtp_v1",
+    "calibrated_ga_mtp_v2",
+    "cap_matched_fixed_base"
+  ],
+  "ordered_seeds": [
+    420,
+    421,
+    422
+  ],
+  "epochs": 30,
+  "per_arm": {
+    "optimizer_updates": 17850,
+    "nonpadding_training_tokens": 71811120,
+    "validation_targets_per_pass": 245511
+  },
+  "cohort": {
+    "runs": 12,
+    "optimizer_updates": 214200,
+    "nonpadding_training_tokens": 861733440
+  },
+  "treatment": {
+    "v2_cosine_tau": "0.05",
+    "epsilon": "0.000000000001",
+    "max_aux_weight": "0.5",
+    "fixed_base_mu": "0.22722393292314125",
+    "fixed_base_mu_binary64_hex": "0x1.d15ac8062fe6cp-3",
+    "fixed_base_mu_fp32": 0.2272239327430725,
+    "exact_reference_ratio": {
+      "numerator": "405.5947202678071331462",
+      "denominator": "1785"
+    },
+    "eligible_pilot_updates": 1785,
+    "pilot_v2_log_sha256": "ea3a7e36bdb2e16a86cfce4d97896170110d4e151c69173ad71a69aaf7d0cfb3",
+    "fixed_dose_mean_gap_flag": 0.025
+  },
+  "data": {
+    "model": "distilbert/distilgpt2",
+    "model_and_tokenizer_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "dataset": "Salesforce/wikitext",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "dataset_config": "wikitext-2-raw-v1",
+    "train_sha256": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+    "validation_sha256": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4",
+    "packing_version": 1,
+    "sequence_length": 128,
+    "eos_and_pad_id": 50256
+  },
+  "training": {
+    "hardware": "Tesla T4",
+    "visible_devices": 1,
+    "precision": "fp16",
+    "batch_size": 32,
+    "gradient_accumulation": 1,
+    "optimizer": "AdamW",
+    "lr": 0.0001,
+    "lr_schedule": "constant",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "adamw_eps": 1e-8,
+    "weight_decay": 0.01,
+    "foreach": false,
+    "gradient_clip_norm": 1,
+    "initial_fp16_scale": 128,
+    "growth_interval": 1000000,
+    "updates_per_epoch": 595,
+    "tokens_per_epoch": 2393704,
+    "validation_every_epoch_and_at_initialization": true,
+    "recovery_every_updates": 1000,
+    "recovery_each_epoch": true,
+    "keep_latest_recovery_states": 2,
+    "terminal_epoch": 30,
+    "software": {
+      "cuda": "12.6",
+      "driver": "580.178.04",
+      "python": "3.13.16",
+      "torch": "2.11.0+cu126",
+      "transformers": "5.8.0",
+      "numpy": "2.4.4",
+      "datasets": "4.8.4",
+      "huggingface_hub": "1.14.0",
+      "tokenizers": "0.22.2",
+      "pyarrow": "26.0.1",
+      "fsspec": "2026.2.0"
+    },
+    "max_nonfinite_events": 0,
+    "max_fp16_overflows": 0,
+    "max_skipped_optimizer_updates": 0
+  },
+  "evaluation": {
+    "primary_endpoint": "epoch_30_head1_token_weighted_NLL_nats_per_target_on_independent_corpus",
+    "primary_contrast": "V2 minus Standard MTP",
+    "primary_success_mean_ce_lte": -0.01,
+    "primary_success_negative_pairs_gte": 2,
+    "v2_minus_v1_mean_ce_lt": 0,
+    "all_12_required": true,
+    "secondary": [
+      "V2 minus V1",
+      "V2 minus fixed dose",
+      "perplexity",
+      "top-1 accuracy",
+      "validation trajectories",
+      "controller diagnostics",
+      "resources"
+    ],
+    "seed_is_unit": true,
+    "reranking_by_validation_for_checkpoint_selection": false,
+    "held_out_original_metric_access_authorized": false
+  },
+  "corpus": {
+    "status": "source_manifest_verified_untouched_evaluation_artifact_not_certified",
+    "source_snapshot": "enwiki/2026-12-01/mediawiki_content_current/xml/bzip2",
+    "source_manifest_sha256": "826f85c5340a104d580c5153e2b984be2e0161564e1c8d1aef24b3de2ab8d395",
+    "source_manifest_url": "https://dumps.wikimedia.org/other/mediawiki_content_current/enwiki/2026-12-01/xml/bzip2/SHA256SUMS",
+    "first_revision_gte_utc": "2026-01-01T00:00:00Z",
+    "min_articles": 300,
+    "min_targets": 245511,
+    "max_targets": 350000,
+    "near_duplicate_shingle_length": 13,
+    "jaccard_or_containment_gte_excluded": 0.8,
+    "extractor": "mwparserfromhell==0.7.2",
+    "extractor_sdist_sha256": "f4193072e9ea93b9e88f772f60a02125c0602d32890d0bbdcb275ed58c8b3763",
+    "authorized_model_evaluation": false,
+    "steward_attestation": null,
+    "prepared_npz_sha256": null,
+    "canonical_array_sha256": null,
+    "target_count": null
+  },
+  "reuse": {
+    "eligible_train_runs": 0,
+    "official_seeds": [
+      417,
+      418,
+      419
+    ],
+    "pilot_seed": 501,
+    "reason": "new matched preregistered seed blocks"
+  },
+  "budget": {
+    "expected_confirmation_gpu_hours": 31.17884994770039,
+    "planning_ceiling_gpu_hours": 35.5,
+    "original_held_out_separate_reserve_gpu_hours": 0.75
+  },
+  "launch": "NO_GO",
+  "confirmation_authorized": false
+}

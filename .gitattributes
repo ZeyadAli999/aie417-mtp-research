@@ -1,0 +1,2 @@
+# Preserve the exact bytes pinned by the archive source manifest.
+/results/review/** -text

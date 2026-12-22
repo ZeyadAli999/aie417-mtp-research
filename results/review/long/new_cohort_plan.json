@@ -1,0 +1,45 @@
+{
+  "task": "P2-007D",
+  "mode": "fresh_exploratory_cohort",
+  "seed": 502,
+  "seed_choice": "Next unused integer development seed after pilot seed 501. Distinct from the official seeds 417–419 and proposed confirmation seeds 420–422. Registered before submission and before any results.",
+  "continuation_disposition": "Cached Zeyad OAuth access credential expired and introspection marked it inactive; exact private pilot version 1 returned HTTP 403. Zero recovery bytes were accessible. Existing pilot is preserved without asserting that recovery state is incompatible.",
+  "registered_utc": "2026-12-18T17:35:56.494Z",
+  "arms": [
+    "standard_mtp",
+    "ga_mtp_v1",
+    "calibrated_ga_mtp_v2"
+  ],
+  "epochs_per_arm": 30,
+  "optimizer_updates_per_arm": 17850,
+  "nonpadding_input_tokens_per_arm": 71811120,
+  "val_targets": 245511,
+  "schedule": "constant",
+  "lr": 0.0001,
+  "tau": 0.05,
+  "precision": "fp16",
+  "micro_batch": 32,
+  "sequence_length": 128,
+  "frozen_reference": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+  "pilot_source": "4376033a872d07c69b0d52107fbd1dc4110b1f2c",
+  "pilot_preregistration_sha256": "faba8b796388dcef2aeccb7352227819f5bb72990997da822183e5fcff652a30",
+  "input_manifest_sha256": "f8c640f20cfdcd2778782f6589a811edfb3667d9552980b5c3eda9bebf491add",
+  "dataset": "evidence-lane-a/aie417-p2-007d-train-validation/1",
+  "job_timeouts_s": {
+    "standard_mtp": 10800,
+    "ga_mtp_v1": 14400,
+    "calibrated_ga_mtp_v2": 14400
+  },
+  "job_close_margin_s": 300,
+  "expected_gpu_hours_approx": 7.55,
+  "aggregate_gpu_hours_cap": 12,
+  "aggregate_job_timeouts_hours": 11,
+  "automatic_resubmission": false,
+  "sequential_one_visible_t4": true,
+  "checkpoint_selection": "terminal_epoch_30",
+  "allowed_splits": [
+    "train",
+    "validation"
+  ],
+  "protocol_scope": "new single-seed validation-only exploratory comparison; no official retraining, confirmation or held-out access"
+}

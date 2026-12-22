@@ -5,6 +5,12 @@ __pycache__/
 .env*
 *.pdf
 !/paper/phase1-paper.pdf
+!/paper/final/manuscript.pdf
+!/paper/final/figures/*.pdf
+!/review/slides/defense.pdf
+/paper/final/*.log
+/paper/final/*.blg
+/review/slides/*.log
 *.pem
 *.key
 kaggle.json

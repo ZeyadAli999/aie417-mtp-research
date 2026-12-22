@@ -1,38 +1,37 @@
-# AIE417 MTP Research
+# AIE417 Multi-Token Prediction
 
-Phase 1 compares next-token prediction with a two-horizon objective on DistilGPT2 and WikiText-2. The experiment uses the official WikiText splits and evaluates both variants on their next-token predictions.
+Phase 1 established Base NTP and fixed-weight Standard MTP on DistilGPT2 and WikiText-2. The new head's initial loss motivated a gradient probe and the GA-MTP controller. In Phase 2, V1 trails Standard MTP in each of three matched validation and held-out seed pairs. The ablations explain how the original gate suppressed the auxiliary coefficient. The calibrated V2 has development results. The separate KV-cache study tests exact greedy-token agreement on a registered FP32 Tesla T4 grid.
 
-- [Completed Phase 1 comparison, archive, and figures](results/phase1/README.md)
-- [Frozen configuration and exact measured metrics](results/phase1/config.json) ([metrics JSON](results/phase1/metrics.json))
-- [IEEE conference paper draft and build instructions](paper/README.md)
-- [GA-MTP research proposal](docs/RESEARCH_PROPOSAL.md), [Phase 2 protocol](docs/PHASE2_PROTOCOL.md), and [instructor discussion guide](docs/DISCUSSION_GUIDE.md)
+## Review the candidate
 
-## Setup
+- [Final IEEE paper PDF](paper/final/manuscript.pdf), [editable LaTeX](paper/final/manuscript.tex) and [PDF/SVG figures](paper/final/figures)
+- [Exact university submission list](review/SUBMISSION.md), [supervisor handoff](review/HANDOFF.md), [rubric checklist](review/RUBRIC.md) and [scientific claim map](review/CLAIMS.md)
+- [Defense deck](review/slides/defense.pdf), [editable Beamer deck](review/slides/defense.tex) and [individual defense questions](review/DEFENSE.md)
+- [Official validation](results/phase2_final_validation/README.md), [official held-out receipts](results/review/held-out/held_out_report.json) and [development and bonus evidence](results/review/source-manifest.json)
+- [Phase 1 paper](paper/phase1-paper.pdf), [Phase 1 archive](results/phase1/README.md), [proposal](docs/RESEARCH_PROPOSAL.md) and [frozen Phase 2 protocol](docs/PHASE2_PROTOCOL.md)
 
-Use Python 3.12. For a fresh Windows CUDA 12.8 environment, the Windows dependency specification pins the PyTorch wheel with its SHA-256 and constrains its supporting packages:
+The release retains 31 Phase 2 runs and 15 held-out evaluations. The raw companion ZIP includes all training event streams. Weights, prepared data and credentials stay local. [Code reuse and AI assistance](docs/AI_ASSISTANCE.md) are documented. The review package records that the final public repository update and code license decision await owner approval.
+
+## Open the dashboard
+
+Run `python -m tools.review_server` from the repository root and open [the local archive](http://127.0.0.1:8174/). The evidence archive requires Python 3.12 and works offline. The [presentation laptop launcher](review/HANDOFF.md#launch-on-the-presentation-laptop) uses the local environment and verifies the three retained checkpoints before live inference.
+
+## Install and verify
 
 ```powershell
 python -m venv .venv
-$py = ".\.venv\Scripts\python.exe"
-& $py -m pip install -r requirements-win-cu128.txt
-```
-
-For CPU tests, create a fresh venv, activate it, then run `python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu` and `python -m pip install -r requirements.txt`. For other GPU platforms, select the matching PyTorch 2.11.0 wheel from [official instructions](https://pytorch.org/get-started/previous-versions/) before installing `requirements.txt`.
-
-The development machine temporarily uses `.venv-dev` from `python -m venv --system-site-packages .venv-dev`. It inherits the existing PyTorch 2.11.0+cu128 and Transformers 5.8.0 and installs missing data and test dependencies locally. Set `$py = ".\.venv-dev\Scripts\python.exe"` for that environment. System packages make it machine-specific.
-
-## Verify Phase 1 without training
-
-```powershell
+$py = '.\.venv\Scripts\python.exe'
+& $py -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+& $py -m pip install -r requirements.txt -r requirements-review.txt
+$env:CUDA_VISIBLE_DEVICES = '-1'
 & $py -m pytest -q
 & $py tools/publish_phase1.py --verify-only
 & $py paper/build_metrics.py --check
+& $py tools/build_review.py
 ```
 
-With Matplotlib 3.10.9, run `python tools/publish_phase1.py --output reproduced-figures` to recreate the published figures directly from the archived traces. See the [architecture](docs/ARCHITECTURE.md), [historical experiment protocol](docs/EXPERIMENT_PROTOCOL.md), and [progress notes](docs/PROGRESS.md).
+The CUDA 12.8 environment uses [requirements-win-cu128.txt](requirements-win-cu128.txt). [Experiment settings](experiments/phase2.json) record the frozen Kaggle software versions. [Local verification receipts](review/receipts/README.md) describe the review machine and executed checks.
 
-## Historical training and Phase 2
+To rebuild the paper and defense PDF with Tectonic 0.17.0, run `tectonic manuscript.tex` from `paper/final` and `tectonic defense.tex` from `review/slides`. The first compilation may download TeX support files. IEEEtran and Beamer compilation require no model or dataset access.
 
-The [frozen Phase 1 run](experiments/phase1.json) ran NTP and MTP sequentially on the same local RTX 3050. The repository retains the training, recovery, and standalone Head 1 evaluation CLIs for review. The final weights, prepared splits, and full raw logs remain local. The held-out test split remains reserved.
-
-All future training for this project will run on Kaggle. GA-MTP is a proposal at this stage. See the [comparison, ablations, and Kaggle prerequisites](docs/PHASE2_PROTOCOL.md).
+To reanalyze official training logs, extract the raw companion and use its `P2-005` directory as the input to `python -B -m tools.analyze_phase2 --final --input-root <P2-005> --output-dir <new-output>`. The review build rederives all figure and table data from the archived CSV and JSON. Inference uses only the retained checkpoint files in the [demo handoff](review/HANDOFF.md). These commands perform CPU verification without resuming training or scoring the test corpus.

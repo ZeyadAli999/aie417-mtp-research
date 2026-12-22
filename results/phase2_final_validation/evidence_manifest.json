@@ -1,0 +1,1630 @@
+{
+  "run_count": 15,
+  "shards": [
+    {
+      "kernel": "evidence-lane-a/p2-003-s417-lane-a",
+      "version": 2,
+      "seed": 417,
+      "variants": [
+        "ntp",
+        "mtp",
+        "ga_mtp"
+      ],
+      "listing_observed_utc": "2026-12-17T07:52:27.538099+00:00",
+      "software": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6",
+        "nvidia_driver": "580.178.04",
+        "visible_gpus": 2,
+        "compute_capability": [
+          7,
+          5
+        ]
+      },
+      "completion_receipt": {
+        "path": "phase2/status.json",
+        "bytes": 1319,
+        "sha256": "383c0e92ae2cfa5ad142c0400750bbd9bc3773dc91339f2283a3e8d69ca6e939"
+      },
+      "published_listing": {
+        "path": "published_files.json",
+        "bytes": 1017,
+        "sha256": "f34110abd85c36740485e3b88325dbfde539bc9c7499bd0fe6455a0b7b213dcf"
+      },
+      "status": "complete"
+    },
+    {
+      "kernel": "evidence-lane-b/p2-003-s417-lane-b",
+      "version": 1,
+      "seed": 417,
+      "variants": [
+        "alignment_only",
+        "magnitude_cap_only"
+      ],
+      "listing_observed_utc": "2026-12-17T07:52:27.031494+00:00",
+      "software": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6",
+        "nvidia_driver": "580.178.04",
+        "visible_gpus": 2,
+        "compute_capability": [
+          7,
+          5
+        ]
+      },
+      "completion_receipt": {
+        "path": "phase2/status.json",
+        "bytes": 1119,
+        "sha256": "ea649ebe530419f2d143547a63b3503f56fe7fd1a9ab559246173e4ed7e7a582"
+      },
+      "published_listing": {
+        "path": "published_files.json",
+        "bytes": 880,
+        "sha256": "81ea525fb6324baf3293eba795fc5b4e3481312d74d6c71d076c96ed8321bb8c"
+      },
+      "status": "complete"
+    },
+    {
+      "kernel": "evidence-lane-a/p2-003-s418-lane-a",
+      "version": 1,
+      "seed": 418,
+      "variants": [
+        "ga_mtp",
+        "magnitude_cap_only"
+      ],
+      "listing_observed_utc": "2026-12-17T07:52:28.811937+00:00",
+      "software": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6",
+        "nvidia_driver": "580.178.04",
+        "visible_gpus": 2,
+        "compute_capability": [
+          7,
+          5
+        ]
+      },
+      "completion_receipt": {
+        "path": "phase2/status.json",
+        "bytes": 1112,
+        "sha256": "f0f2ae66363d160efd127a27b6d70c0f49e1a30f740e323e9fd5b0804bf71e28"
+      },
+      "published_listing": {
+        "path": "published_files.json",
+        "bytes": 832,
+        "sha256": "ee56d9561a5c679831555686f03cf201c9c21162363a0a97a8e3c1dc47376e04"
+      },
+      "status": "complete"
+    },
+    {
+      "kernel": "evidence-lane-b/p2-003-s418-lane-b",
+      "version": 1,
+      "seed": 418,
+      "variants": [
+        "ntp",
+        "mtp",
+        "alignment_only"
+      ],
+      "listing_observed_utc": "2026-12-17T07:52:28.372177+00:00",
+      "software": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6",
+        "nvidia_driver": "580.178.04",
+        "visible_gpus": 2,
+        "compute_capability": [
+          7,
+          5
+        ]
+      },
+      "completion_receipt": {
+        "path": "phase2/status.json",
+        "bytes": 1329,
+        "sha256": "e10fc5182f293aadd7b6f90f7cff3064865bb9185746669c8961a19006462747"
+      },
+      "published_listing": {
+        "path": "published_files.json",
+        "bytes": 1065,
+        "sha256": "4706493b7e003f4f0e83a5d5e8cd81116c4c9bf25ecff0ba5afaedd966ee3eb4"
+      },
+      "status": "complete"
+    },
+    {
+      "kernel": "evidence-lane-a/p2-003-s419-lane-a",
+      "version": 1,
+      "seed": 419,
+      "variants": [
+        "ntp",
+        "mtp",
+        "magnitude_cap_only"
+      ],
+      "listing_observed_utc": "2026-12-17T07:53:36.419071+00:00",
+      "software": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6",
+        "nvidia_driver": "580.178.04",
+        "visible_gpus": 2,
+        "compute_capability": [
+          7,
+          5
+        ]
+      },
+      "completion_receipt": {
+        "path": "phase2/status.json",
+        "bytes": 1329,
+        "sha256": "e7ed6577adb396364f1d18bd15eaa4dca8d0d1b5a577be0629b6338362376d8f"
+      },
+      "published_listing": {
+        "path": "published_files.json",
+        "bytes": 1089,
+        "sha256": "293c6bf4adb23e0bf2f48dac2418fb7ff4ada675301c553e6ed11ac7a645a9e9"
+      },
+      "status": "complete"
+    },
+    {
+      "kernel": "evidence-lane-b/p2-003-s419-lane-b",
+      "version": 1,
+      "seed": 419,
+      "variants": [
+        "ga_mtp",
+        "alignment_only"
+      ],
+      "listing_observed_utc": "2026-12-17T07:53:31.456039+00:00",
+      "software": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6",
+        "nvidia_driver": "580.178.04",
+        "visible_gpus": 2,
+        "compute_capability": [
+          7,
+          5
+        ]
+      },
+      "completion_receipt": {
+        "path": "phase2/status.json",
+        "bytes": 1107,
+        "sha256": "1aa03098c07b0c13806058fd1ae42127dda86af8d3031e838dee16524fad5207"
+      },
+      "published_listing": {
+        "path": "published_files.json",
+        "bytes": 808,
+        "sha256": "81165381330139de33de6c8dbc0ee33b518fa7f45ac2f326f5835e4791d424ab"
+      },
+      "status": "complete"
+    }
+  ],
+  "runs": [
+    {
+      "seed": 417,
+      "variant": "ntp",
+      "kernel": "evidence-lane-a/p2-003-s417-lane-a",
+      "version": 2,
+      "verification": "passed",
+      "configuration": {
+        "variant": "ntp",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 417,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.905357756214334,
+        "perplexity": 135.0112024645185,
+        "top1_accuracy": 0.32891397941436434,
+        "valid_targets": 245511,
+        "correct": 80752
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-417/ntp/metrics.json",
+        "bytes": 7968843,
+        "sha256": "d16c51a7c17a2fd27f8f82ab8f250036c6cf2d11da6b6cdf6511338256287f24"
+      },
+      "events": {
+        "path": "phase2/seed-417/ntp/events.jsonl",
+        "bytes": 7597731,
+        "sha256": "ed5aa74fd841c6b45e0cc797f1c372ef28b93f4fe61413fb68f9264f104e922b"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-10T23:21:46.109133+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-417/ntp/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-417/ntp/recovery/update-000017255.pt",
+        "phase2/seed-417/ntp/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 417,
+      "variant": "mtp",
+      "kernel": "evidence-lane-a/p2-003-s417-lane-a",
+      "version": 2,
+      "verification": "passed",
+      "configuration": {
+        "variant": "mtp",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 417,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.0856112194311045,
+        "perplexity": 59.47828092431527,
+        "top1_accuracy": 0.34677061312935065,
+        "valid_targets": 245511,
+        "correct": 85136
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-417/mtp/metrics.json",
+        "bytes": 8465797,
+        "sha256": "a5f81a65fae96d254f2737c487f4ae9f1f8b70030aa8616deb8c690a18324f2b"
+      },
+      "events": {
+        "path": "phase2/seed-417/mtp/events.jsonl",
+        "bytes": 8094681,
+        "sha256": "f5102efe4159fee61d86063ea39b7ebffee21fc88fdd73f3bb64f7593a51d41a"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-11T01:32:37.872783+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-417/mtp/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-417/mtp/recovery/update-000017255.pt",
+        "phase2/seed-417/mtp/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 417,
+      "variant": "ga_mtp",
+      "kernel": "evidence-lane-a/p2-003-s417-lane-a",
+      "version": 2,
+      "verification": "passed",
+      "configuration": {
+        "variant": "ga_mtp",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 417,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.38690714850862,
+        "perplexity": 80.39139543529696,
+        "top1_accuracy": 0.340212862152816,
+        "valid_targets": 245511,
+        "correct": 83526
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-417/ga_mtp/metrics.json",
+        "bytes": 14078853,
+        "sha256": "76ff79b170d7203167e37f226565654c05aded85464032ebbb7fcb448ef397a0"
+      },
+      "events": {
+        "path": "phase2/seed-417/ga_mtp/events.jsonl",
+        "bytes": 12958028,
+        "sha256": "434c78d5ba5beca28daaa34a49de6e7517bc1dc3016a31f29be396bf51164bf2"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-11T04:11:17.367934+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-417/ga_mtp/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-417/ga_mtp/recovery/update-000017255.pt",
+        "phase2/seed-417/ga_mtp/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 417,
+      "variant": "alignment_only",
+      "kernel": "evidence-lane-b/p2-003-s417-lane-b",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "alignment_only",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 417,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.3712055822791545,
+        "perplexity": 79.1389827664509,
+        "top1_accuracy": 0.3409908313680446,
+        "valid_targets": 245511,
+        "correct": 83717
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-417/alignment_only/metrics.json",
+        "bytes": 14061405,
+        "sha256": "4d56aead31774da01d48740687bb8de4398e5def08ea1daff28aceac5338328d"
+      },
+      "events": {
+        "path": "phase2/seed-417/alignment_only/events.jsonl",
+        "bytes": 12940574,
+        "sha256": "7db022d0153afa706061601620ff3121566fababc47896aa5a94186597317957"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-11T00:33:16.642678+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-417/alignment_only/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-417/alignment_only/recovery/update-000017255.pt",
+        "phase2/seed-417/alignment_only/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 417,
+      "variant": "magnitude_cap_only",
+      "kernel": "evidence-lane-b/p2-003-s417-lane-b",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "magnitude_cap_only",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 417,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.0700291484680164,
+        "perplexity": 58.55866946251983,
+        "top1_accuracy": 0.3469498311684609,
+        "valid_targets": 245511,
+        "correct": 85180
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-417/magnitude_cap_only/metrics.json",
+        "bytes": 13762900,
+        "sha256": "48d570c91a7f4a0fa4e6da190b0d03791fd40d57cf00239ad7ae10ba0e5d3e25"
+      },
+      "events": {
+        "path": "phase2/seed-417/magnitude_cap_only/events.jsonl",
+        "bytes": 12642061,
+        "sha256": "14fa8deead232c86735894526555b2916f0197ea938810d62272405aef5e9aff"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-11T03:16:39.211764+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-417/magnitude_cap_only/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-417/magnitude_cap_only/recovery/update-000017255.pt",
+        "phase2/seed-417/magnitude_cap_only/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 418,
+      "variant": "ga_mtp",
+      "kernel": "evidence-lane-a/p2-003-s418-lane-a",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "ga_mtp",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 418,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.373144449309934,
+        "perplexity": 79.29257157701242,
+        "top1_accuracy": 0.3407708819564093,
+        "valid_targets": 245511,
+        "correct": 83663
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-418/ga_mtp/metrics.json",
+        "bytes": 14079160,
+        "sha256": "e00931d2e06941ddefa6fe9a68d803f852c7c394d4a5b8dd4aaab0dc9e3757c0"
+      },
+      "events": {
+        "path": "phase2/seed-418/ga_mtp/events.jsonl",
+        "bytes": 12958337,
+        "sha256": "ffaf144b5cbf8671be910bac082a7bb83f10c529b61fb850d386a3e19a75dd7f"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-11T16:47:46.042453+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-418/ga_mtp/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-418/ga_mtp/recovery/update-000017255.pt",
+        "phase2/seed-418/ga_mtp/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 418,
+      "variant": "magnitude_cap_only",
+      "kernel": "evidence-lane-a/p2-003-s418-lane-a",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "magnitude_cap_only",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 418,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.0938166319909035,
+        "perplexity": 59.96833254596684,
+        "top1_accuracy": 0.3455934764633764,
+        "valid_targets": 245511,
+        "correct": 84847
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-418/magnitude_cap_only/metrics.json",
+        "bytes": 13762872,
+        "sha256": "3b8bf802df6db8c80cdc3699215647704eee4f4af0b1f9af559c65c11dae5930"
+      },
+      "events": {
+        "path": "phase2/seed-418/magnitude_cap_only/events.jsonl",
+        "bytes": 12642039,
+        "sha256": "3fb5234d3045b758286362314b36bb21c3c95942c3791a1511d175a7625bc545"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-11T19:26:33.247340+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-418/magnitude_cap_only/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-418/magnitude_cap_only/recovery/update-000017255.pt",
+        "phase2/seed-418/magnitude_cap_only/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 418,
+      "variant": "ntp",
+      "kernel": "evidence-lane-b/p2-003-s418-lane-b",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "ntp",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 418,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.925983013490231,
+        "perplexity": 137.82475867063246,
+        "top1_accuracy": 0.32832337451275095,
+        "valid_targets": 245511,
+        "correct": 80607
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-418/ntp/metrics.json",
+        "bytes": 7968673,
+        "sha256": "ed5df5b191c67a1d8181e7dba0d5ecb9a3d1403ef3bd89d4d800d7d2416f5063"
+      },
+      "events": {
+        "path": "phase2/seed-418/ntp/events.jsonl",
+        "bytes": 7597556,
+        "sha256": "384f3b08fffb3c4032e72708164f3b1ae6b5c43458a77da129bf2142f4436de7"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-11T15:40:58.956426+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-418/ntp/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-418/ntp/recovery/update-000017255.pt",
+        "phase2/seed-418/ntp/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 418,
+      "variant": "mtp",
+      "kernel": "evidence-lane-b/p2-003-s418-lane-b",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "mtp",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 418,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.103531949370395,
+        "perplexity": 60.553783244117966,
+        "top1_accuracy": 0.3454101852870136,
+        "valid_targets": 245511,
+        "correct": 84802
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-418/mtp/metrics.json",
+        "bytes": 8465588,
+        "sha256": "3440914de8224c56136def1db2f65bc1ad6b3ae6b3e403ae2a1cfd2f2e71a6e5"
+      },
+      "events": {
+        "path": "phase2/seed-418/mtp/events.jsonl",
+        "bytes": 8094473,
+        "sha256": "9fda22515f3ac86cbf783b20000f8d685a6734e8f2215c77cc6015c72cf86668"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-11T17:48:01.231800+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-418/mtp/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-418/mtp/recovery/update-000017255.pt",
+        "phase2/seed-418/mtp/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 418,
+      "variant": "alignment_only",
+      "kernel": "evidence-lane-b/p2-003-s418-lane-b",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "alignment_only",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 418,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.372746043583587,
+        "perplexity": 79.26098725454459,
+        "top1_accuracy": 0.34040429960368374,
+        "valid_targets": 245511,
+        "correct": 83573
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-418/alignment_only/metrics.json",
+        "bytes": 14061676,
+        "sha256": "06a1e64c72269e078a57ed153ae7f4978e20ac28e72338593b1a90902dfa059b"
+      },
+      "events": {
+        "path": "phase2/seed-418/alignment_only/events.jsonl",
+        "bytes": 12940848,
+        "sha256": "b4ef0707a81f01cd7d1883745e9a1721dabb422f02ad02a7e1153c0d4e7e01d4"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-11T20:21:42.014671+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-418/alignment_only/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-418/alignment_only/recovery/update-000017255.pt",
+        "phase2/seed-418/alignment_only/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 419,
+      "variant": "ntp",
+      "kernel": "evidence-lane-a/p2-003-s419-lane-a",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "ntp",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 419,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.907597054905381,
+        "perplexity": 135.3138716303305,
+        "top1_accuracy": 0.3271340184350192,
+        "valid_targets": 245511,
+        "correct": 80315
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-419/ntp/metrics.json",
+        "bytes": 7968874,
+        "sha256": "53b6e19a43aea79488ddb3d5256ad4fc72f1a061c39ed3bfa6eee35c72908f16"
+      },
+      "events": {
+        "path": "phase2/seed-419/ntp/events.jsonl",
+        "bytes": 7597758,
+        "sha256": "ed713a1eae5321e6e7da5adc3c5c89322b6e07763f52da6590a187d731662487"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-15T02:53:15.893232+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-419/ntp/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-419/ntp/recovery/update-000017255.pt",
+        "phase2/seed-419/ntp/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 419,
+      "variant": "mtp",
+      "kernel": "evidence-lane-a/p2-003-s419-lane-a",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "mtp",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 419,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.09236340304635,
+        "perplexity": 59.8812481214835,
+        "top1_accuracy": 0.3455038674438213,
+        "valid_targets": 245511,
+        "correct": 84825
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-419/mtp/metrics.json",
+        "bytes": 8466086,
+        "sha256": "4dd7a712b821b4aa5a6243dcbec23bced563e1cf7c4804a485dc07bab33d83a6"
+      },
+      "events": {
+        "path": "phase2/seed-419/mtp/events.jsonl",
+        "bytes": 8094958,
+        "sha256": "2f34a16d434bf6485f6f7f440bea9e8cb5335aff2766bc1e57ec833484d4bc2a"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-15T05:05:23.869102+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-419/mtp/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-419/mtp/recovery/update-000017255.pt",
+        "phase2/seed-419/mtp/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 419,
+      "variant": "magnitude_cap_only",
+      "kernel": "evidence-lane-a/p2-003-s419-lane-a",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "magnitude_cap_only",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 419,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.0926877305777545,
+        "perplexity": 59.90067240860945,
+        "top1_accuracy": 0.3452757717576809,
+        "valid_targets": 245511,
+        "correct": 84769
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-419/magnitude_cap_only/metrics.json",
+        "bytes": 13762408,
+        "sha256": "cdf73770db70ccd5c8e1bf55e22eb885272ff33f4d8ed13929cbc07af2bf0908"
+      },
+      "events": {
+        "path": "phase2/seed-419/magnitude_cap_only/events.jsonl",
+        "bytes": 12641579,
+        "sha256": "f4186677d243a2eeb553ab35fa5de3870d4023b13c4f343b064ace4069da0d2f"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-15T07:45:40.411072+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-419/magnitude_cap_only/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-419/magnitude_cap_only/recovery/update-000017255.pt",
+        "phase2/seed-419/magnitude_cap_only/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 419,
+      "variant": "ga_mtp",
+      "kernel": "evidence-lane-b/p2-003-s419-lane-b",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "ga_mtp",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 419,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.379373853316399,
+        "perplexity": 79.78805873261317,
+        "top1_accuracy": 0.33988293803536296,
+        "valid_targets": 245511,
+        "correct": 83445
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-419/ga_mtp/metrics.json",
+        "bytes": 14077982,
+        "sha256": "62d3b1009d9b349f502890cdb18db785f1e2d5ba9f683c46abefebc4de1ce522"
+      },
+      "events": {
+        "path": "phase2/seed-419/ga_mtp/events.jsonl",
+        "bytes": 12957163,
+        "sha256": "59bffc9ea6923d08c889f02d511c77afb91f4fdacf85a3976aa4beb00c8b2a1d"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-15T03:52:12.156306+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-419/ga_mtp/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-419/ga_mtp/recovery/update-000017255.pt",
+        "phase2/seed-419/ga_mtp/recovery/update-000017850.pt"
+      ]
+    },
+    {
+      "seed": 419,
+      "variant": "alignment_only",
+      "kernel": "evidence-lane-b/p2-003-s419-lane-b",
+      "version": 1,
+      "verification": "passed",
+      "configuration": {
+        "variant": "alignment_only",
+        "epochs": 30,
+        "batch_size": 32,
+        "eval_batches": null,
+        "seed": 419,
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "lambda_aux": 0.5,
+        "device": "cuda",
+        "precision": "fp16",
+        "no_checkpoint": false,
+        "initial_validation": true,
+        "checkpoint_every": 1000,
+        "keep": 2
+      },
+      "provenance": {
+        "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+        "tracked_tree_dirty": false,
+        "packages": {
+          "torch": "2.11.0+cu126",
+          "transformers": "5.8.0",
+          "numpy": "2.4.4",
+          "datasets": "4.8.4",
+          "huggingface-hub": "1.14.0",
+          "tokenizers": "0.22.2",
+          "pyarrow": "26.0.1",
+          "fsspec": "2026.2.0"
+        },
+        "python": "3.13.16",
+        "os": "Linux",
+        "hardware": "Tesla T4",
+        "cuda_runtime": "12.6"
+      },
+      "loss_scale": 128,
+      "epochs": 30,
+      "updates": 17850,
+      "tokens_processed": 71811120,
+      "terminal_validation": {
+        "cross_entropy": 4.395500499548009,
+        "perplexity": 81.08520371631833,
+        "top1_accuracy": 0.3392434554867195,
+        "valid_targets": 245511,
+        "correct": 83288
+      },
+      "initial_backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+      "prepared_sha256": {
+        "train": "90136d4d85ac1c4c33a2f9829facbc5e646af24cca06a569a91f1d78469805f7",
+        "validation": "3f130fe51af8592a3e4c2d9925ac3a285d566925387eddc0f31f33f4b7f8e0b4"
+      },
+      "metrics": {
+        "path": "phase2/seed-419/alignment_only/metrics.json",
+        "bytes": 14060253,
+        "sha256": "da1de4886f18d0b41dcad7c3e5a2fddf5752758be831afb39b2ab1651bb0efc3"
+      },
+      "events": {
+        "path": "phase2/seed-419/alignment_only/events.jsonl",
+        "bytes": 12939422,
+        "sha256": "60cde30380a4f197aa9299866acc073ae3844943ff1bef3b75ada917fbe13d21"
+      },
+      "event_counts": {
+        "segment_started": 1,
+        "initial_checkpoint_identity": 1,
+        "initial_validation": 1,
+        "checkpoint": 48,
+        "update": 17850,
+        "epoch_validated": 30,
+        "completed": 1
+      },
+      "completed_utc": "2026-12-15T06:26:13.787410+00:00",
+      "skipped_batch_events": 0,
+      "failure_events": 0,
+      "interruption_events": 0,
+      "resume_segments": [],
+      "terminal_checkpoint": {
+        "published": true,
+        "path": "phase2/seed-419/alignment_only/checkpoint.pt",
+        "byte_integrity": "unverified"
+      },
+      "published_recovery_checkpoints": [
+        "phase2/seed-419/alignment_only/recovery/update-000017255.pt",
+        "phase2/seed-419/alignment_only/recovery/update-000017850.pt"
+      ]
+    }
+  ]
+}

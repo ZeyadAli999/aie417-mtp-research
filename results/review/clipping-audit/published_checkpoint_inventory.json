@@ -1,0 +1,116 @@
+{
+  "versioned_reference": "evidence-lane-a/aie417-p2-011b-clipping-ablation/1",
+  "manifest_checkpoint_records": {
+    "p2-011b/seed502-base-ntp-clip5/best_validation.pt": {
+      "bytes": 327684991,
+      "sha256": "3ebb0dd8e4724733677b64fbe188d27cd72a72652bf299924f112f545c2df866"
+    },
+    "p2-011b/seed502-base-ntp-clip5/checkpoint.pt": {
+      "bytes": 327685887,
+      "sha256": "a388a6c15033943f798f93ab2cdba0e3ab89ee52a4fb7557b9a7938fc375608b"
+    },
+    "p2-011b/seed502-calibrated-ga-mtp-v2-clip5/best_validation.pt": {
+      "bytes": 330044732,
+      "sha256": "52bbd8b3c7995d3bd6bd128a0b57f058f1aa85aac083a24cd4377471577b340a"
+    },
+    "p2-011b/seed502-calibrated-ga-mtp-v2-clip5/checkpoint.pt": {
+      "bytes": 330045628,
+      "sha256": "96a5a5438b12ae0448bec7042354758caeca042aa1ccdb6df7dca1630756d644"
+    },
+    "p2-011b/seed502-ga-mtp-v1-clip5/best_validation.pt": {
+      "bytes": 330044732,
+      "sha256": "445605daf1453d148b804e124ecca96bec0f2a7046adad73b40e438170bd68bb"
+    },
+    "p2-011b/seed502-ga-mtp-v1-clip5/checkpoint.pt": {
+      "bytes": 330045628,
+      "sha256": "422844dc6fc5b5e9f460356b4c0c1c6cef3c0d059c8d87a9e01a560c40248952"
+    },
+    "p2-011b/seed502-standard-mtp-clip5/best_validation.pt": {
+      "bytes": 330044732,
+      "sha256": "7267408843b410b1f88b0581fd04de186df1278ba9a0fa93fb04f25c25f80b1d"
+    },
+    "p2-011b/seed502-standard-mtp-clip5/checkpoint.pt": {
+      "bytes": 330045628,
+      "sha256": "af032d5f627e7bdb70fdd30703449a3fd2b4cbfd5b476fb1398e965f4de9b601"
+    },
+    "p2-011b/seed503-base-ntp-clip1/best_validation.pt": {
+      "bytes": 327684991,
+      "sha256": "7d5ee4e91ac8e50d1710ac4cfa99fb60b89caedbb796373819dc095ebe43102d"
+    },
+    "p2-011b/seed503-base-ntp-clip1/checkpoint.pt": {
+      "bytes": 327685887,
+      "sha256": "544acbaa97336c98d575a3742b95f85df592d61d9737fd0713233275d1b1d8e3"
+    },
+    "p2-011b/seed503-base-ntp-clip5/best_validation.pt": {
+      "bytes": 327684991,
+      "sha256": "1fd6a831068e045920708d0ba69d0c637e14073ba2fa2bf9499d35deb8d70811"
+    },
+    "p2-011b/seed503-base-ntp-clip5/checkpoint.pt": {
+      "bytes": 327685887,
+      "sha256": "b5f3146b32f9332d1f4db3a3ad8baf7ea1aebb8dae5277c0f99741922d7fac79"
+    }
+  },
+  "provider_file_listing_verified": true,
+  "provider_byte_sizes": [
+    {
+      "path": "p2-011b/seed502-base-ntp-clip5/best_validation.pt",
+      "observed_size": 327684991,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed502-base-ntp-clip5/checkpoint.pt",
+      "observed_size": 327685887,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed502-calibrated-ga-mtp-v2-clip5/best_validation.pt",
+      "observed_size": 330044732,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed502-calibrated-ga-mtp-v2-clip5/checkpoint.pt",
+      "observed_size": 330045628,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed502-ga-mtp-v1-clip5/best_validation.pt",
+      "observed_size": 330044732,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed502-ga-mtp-v1-clip5/checkpoint.pt",
+      "observed_size": 330045628,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed502-standard-mtp-clip5/best_validation.pt",
+      "observed_size": 330044732,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed502-standard-mtp-clip5/checkpoint.pt",
+      "observed_size": 330045628,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed503-base-ntp-clip1/best_validation.pt",
+      "observed_size": 327684991,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed503-base-ntp-clip1/checkpoint.pt",
+      "observed_size": 327685887,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed503-base-ntp-clip5/best_validation.pt",
+      "observed_size": 327684991,
+      "matched": true
+    },
+    {
+      "path": "p2-011b/seed503-base-ntp-clip5/checkpoint.pt",
+      "observed_size": 327685887,
+      "matched": true
+    }
+  ]
+}

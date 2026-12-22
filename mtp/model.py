@@ -8,16 +8,19 @@ from transformers import GPT2Config, GPT2LMHeadModel
 
 from .recovery import atomic_save
 
+ADAPTIVE_VARIANTS = ("ga_mtp", "alignment_only", "magnitude_cap_only")
+VARIANTS = ("ntp", "mtp", *ADAPTIVE_VARIANTS)
+
 
 class Predictor(nn.Module):
     def __init__(self, lm: GPT2LMHeadModel, variant: str):
         super().__init__()
-        if variant not in {"ntp", "mtp"}:
+        if variant not in VARIANTS:
             raise ValueError(f"Unknown variant: {variant}")
         self.lm = lm
         self.variant = variant
         self.aux = None
-        if variant == "mtp":
+        if variant != "ntp":
             self.aux = nn.Linear(lm.config.n_embd, lm.config.n_embd, bias=False)
             nn.init.normal_(self.aux.weight, std=lm.config.initializer_range)
 
@@ -26,11 +29,13 @@ class Predictor(nn.Module):
         lm = GPT2LMHeadModel.from_pretrained(model_id, revision=revision, use_safetensors=True)
         return cls(lm, variant)
 
-    def forward(self, ids, mask, *, include_aux=True):
+    def forward(self, ids, mask, *, include_aux=True, return_hidden=False):
         # Call the causal trunk directly. Hugging Face never sees labels here.
         hidden = self.lm.transformer(input_ids=ids, attention_mask=mask, use_cache=False).last_hidden_state
         primary = self.lm.lm_head(hidden)
         auxiliary = self.lm.lm_head(self.aux(hidden)) if include_aux and self.aux is not None else None
+        if return_hidden:
+            return primary, auxiliary, hidden
         return primary, auxiliary
 
     def save_checkpoint(self, path: Path, metadata: dict):

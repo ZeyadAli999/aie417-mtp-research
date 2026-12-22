@@ -1,0 +1,33 @@
+{
+  "evaluator_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+  "source_commit": "fe272597e4df7c20bba46cb81e2b7b16725c9915",
+  "replay_spec_sha256": "4ddd2ff02e890b337d118676dab82bb0f2492671641c5babfa1cb204db77082a",
+  "replay_gate_sha256": "3ebea661bce003f1046e35c7c9100bc857d8cab64989ceb8d4f17a1031adc514",
+  "checkpoint_dataset": "evidence-lane-b/aie417-p2-006b-validation-inputs/1",
+  "test_dataset": "evidence-lane-b/aie417-p2-008-test-only/1",
+  "test_files": {
+    "test.npz": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+    "stats.json": "795543f4e84d90dcbeb674d3e8ee48ebef12f478855b8407abde2d57e756988d"
+  },
+  "data_identity": {
+    "model": "distilbert/distilgpt2",
+    "model_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "dataset": "Salesforce/wikitext",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "dataset_config": "wikitext-2-raw-v1",
+    "sequence_length": 128,
+    "eos_id": 50256,
+    "pad_id": 50256,
+    "packing_version": 1
+  },
+  "target_count": 281242,
+  "test_raw_parquet_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+  "endpoint_epoch": 30,
+  "batch_size": 32,
+  "precision": "fp16",
+  "hardware": "Tesla T4",
+  "scope": "Frozen terminal Head 1 test only",
+  "task": "P2-008",
+  "registered_utc": "2026-12-21T12:05:06.745852+00:00",
+  "gpu_cap_seconds": 2700
+}

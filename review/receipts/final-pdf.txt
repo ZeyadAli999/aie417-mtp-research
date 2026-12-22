@@ -1,0 +1,3 @@
+5 pages rendered. Embedded fonts and reference markers verified for paper/final/manuscript.pdf.
+14 pages rendered. Embedded fonts and reference markers verified for review/slides/defense.pdf.
+Both final PDFs are byte-identical to P2-013.

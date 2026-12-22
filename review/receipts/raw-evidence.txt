@@ -1,0 +1,1 @@
+Verified 31 training event streams and 94 archived source files; CRC and per-member SHA-256 passed.

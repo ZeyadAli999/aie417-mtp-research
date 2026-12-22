@@ -1,0 +1,3 @@
+PASS: ten views, figure loads, 31 runs, combined filters, source links, 15 held-out rows,
+PASS: custom prompt, three verified CPU models, exact cached/uncached IDs, positive measured durations and no external network requests.
+PASS: 41 benchmark workloads, invalid input, three offline outputs, 1366x768 laptop, 1280x720 projector and mobile layout.

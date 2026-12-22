@@ -1,0 +1,3 @@
+Five IEEE pages and 14 defense slides rendered and visually inspected.
+Checked embedded PDF fonts, reference markers and text bounds, plus official and development slide tables.
+Verified the manuscript repository link, public Git main, and the FP32 T4 slide values.

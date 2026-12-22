@@ -11,10 +11,10 @@ from mtp.recovery import atomic_save, restore_recovery, save_recovery
 from mtp.train import initial_state, train_updates
 
 
-def make_trainer():
+def make_trainer(variant="mtp"):
     config = GPT2Config(vocab_size=13, n_positions=12, n_layer=1, n_embd=8, n_head=2,
                         resid_pdrop=0.2, embd_pdrop=0.2, attn_pdrop=0.2)
-    model = Predictor(GPT2LMHeadModel(config), "mtp")
+    model = Predictor(GPT2LMHeadModel(config), variant)
     return model, torch.optim.AdamW(model.parameters(), lr=0.001, foreach=False), torch.amp.GradScaler(
         "cuda", enabled=False
     )
@@ -82,3 +82,45 @@ def test_atomic_save_preserves_existing_file_if_writer_fails(tmp_path, monkeypat
         atomic_save(path, {"update": 2})
     assert torch.load(path, weights_only=True) == {"update": 1}
     assert list(tmp_path.iterdir()) == [path]
+
+
+def test_adaptive_epoch_training_resumes_before_boundary_validation(tmp_path):
+    device = torch.device("cpu")
+    ids = torch.arange(16).view(4, 4) % 13
+    mask = torch.tensor([[1, 1, 1, 1], [1, 0, 0, 0], [1, 1, 1, 0], [1, 1, 0, 0]]).bool()
+    data = TensorDataset(ids, mask)
+    config = {"epochs": 2, "seed": 417, "batch_size": 1, "precision": "fp32", "lambda_aux": 0.5,
+              "checkpoint_every": 99}
+    identity = {"config": config}
+    paths = []
+
+    def train(trainer, state, stop=None, save=False):
+        def checkpoint():
+            if save:
+                paths.append(save_recovery(tmp_path, *trainer, state, identity, device, 2))
+
+        def validate():
+            trainer[0].eval()
+            return {"valid_targets": 7}
+
+        train_updates(*trainer, data, state, config, device, stop, lambda *_, **__: None,
+                      checkpoint, validate_epoch=validate)
+
+    torch.manual_seed(417)
+    continuous, full = make_trainer("ga_mtp"), dict(initial_state(), epoch_history=[])
+    train(continuous, full)
+    torch.manual_seed(417)
+    paused, partial = make_trainer("ga_mtp"), dict(initial_state(), epoch_history=[])
+    train(paused, partial, stop=3, save=True)
+    assert (partial["epoch"], len(partial["epoch_history"])) == (0, 0)
+    restarted = make_trainer("ga_mtp")
+    recovered = restore_recovery(paths[-1], *restarted, identity, device)
+    train(restarted, recovered, save=True)
+    assert recovered["history"] == full["history"]
+    assert recovered["tokens_processed"] == 18
+    assert [(record["epoch"], record["optimizer_updates"]) for record in recovered["epoch_history"]] == [(1, 3), (2, 6)]
+    assert all(record["validation"] == {"valid_targets": 7} for record in recovered["epoch_history"])
+    assert any(step["zero_weight_reason"] == "no_aux_targets" for step in recovered["history"])
+    assert [p.name for p in paths[-2:]] == ["update-000000003.pt", "update-000000006.pt"]
+    for expected, actual in zip(continuous[0].parameters(), restarted[0].parameters()):
+        torch.testing.assert_close(actual, expected, atol=0, rtol=0)

@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-18T05:22:53.611043+00:00",
+  "gpu_submissions_attempted": 1,
+  "maximum_gpu_seconds": 4500,
+  "automatic_resubmission": false,
+  "dataset": {
+    "ref": "evidence-lane-b/aie417-p2-007b-pilot-inputs",
+    "private": true,
+    "version": 1,
+    "files": {
+      "config.json": 762,
+      "input_manifest.json": 1097,
+      "model.safetensors": 352824413,
+      "stats.json": 1001,
+      "train.npz": 3560408,
+      "validation.npz": 368027
+    }
+  },
+  "source_commit": "4376033a872d07c69b0d52107fbd1dc4110b1f2c",
+  "source_archive_sha256": "8c53b2a229290bd146d365adeea67b3ef20349baac7fca050df3f276fc89cadf",
+  "notebook_files_sha256": {
+    "kernel-metadata.json": "7e611969afa758341f6826dda9278d208b8c13a57c1aedc36db9714bd4bbd60f",
+    "pilot.ipynb": "b14b8ab0ef778321167791ee67c37ec2152a4b4a5582401b73dd86381ffc061a"
+  },
+  "input_manifest_sha256": "f8c640f20cfdcd2778782f6589a811edfb3667d9552980b5c3eda9bebf491add",
+  "quota_before": {
+    "resource": "GPU",
+    "used": "5.42h",
+    "remaining": "24.58h",
+    "total": "30.00h",
+    "refreshAt": "2026-12-19T00:00:00+00:00"
+  },
+  "quota_before_utc": "2026-12-18T05:23:02.440964+00:00",
+  "submitted_utc": "2026-12-18T05:23:02.440964+00:00",
+  "submission_command": [
+    "kernels",
+    "push",
+    "-p",
+    "<user-home>\\Documents\\selectedtopics\\submission\\AIE417_P2-007B_Pilot_Review\\notebook",
+    "--accelerator",
+    "NvidiaTeslaT4",
+    "-t",
+    "4500"
+  ],
+  "versioned_kernel": "evidence-lane-b/aie417-p2-007b-calibrated-pilot/1",
+  "status_observations": [
+    {
+      "utc": "2026-12-18T05:23:07.753184+00:00",
+      "status": "RUNNING"
+    },
+    {
+      "utc": "2026-12-18T06:13:17.099734+00:00",
+      "status": "COMPLETE"
+    }
+  ],
+  "kernel_status": "COMPLETE",
+  "job_status": "complete",
+  "quota_after": {
+    "resource": "GPU",
+    "used": "6.22h",
+    "remaining": "23.78h",
+    "total": "30.00h",
+    "refreshAt": "2026-12-19T00:00:00+00:00"
+  },
+  "quota_after_utc": "2026-12-18T06:13:31.239356+00:00",
+  "finished_utc": "2026-12-18T06:13:31.239356+00:00"
+}

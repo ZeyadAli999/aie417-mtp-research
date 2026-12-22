@@ -1,0 +1,108 @@
+{
+  "fp16": {
+    "first_token": 338,
+    "cached_position_ids": [
+      32
+    ],
+    "cache_length_before": 32,
+    "cache_length_after": 33,
+    "full": {
+      "argmax": 14233,
+      "token_ids": [
+        22204,
+        14233,
+        9922
+      ],
+      "logits": [
+        -64.6875,
+        -64.6875,
+        -65.25
+      ],
+      "top_two_margin": 0.0
+    },
+    "cached": {
+      "argmax": 22204,
+      "token_ids": [
+        22204,
+        14233,
+        9922
+      ],
+      "logits": [
+        -64.625,
+        -64.6875,
+        -65.25
+      ],
+      "top_two_margin": 0.0625
+    },
+    "explicit_positions_and_mask": {
+      "argmax": 22204,
+      "token_ids": [
+        22204,
+        14233,
+        9922
+      ],
+      "logits": [
+        -64.625,
+        -64.6875,
+        -65.25
+      ],
+      "top_two_margin": 0.0625
+    },
+    "max_abs_logit_delta": 0.0625,
+    "explicit_mask_position_logit_delta": 0.0
+  },
+  "fp32": {
+    "first_token": 338,
+    "cached_position_ids": [
+      32
+    ],
+    "cache_length_before": 32,
+    "cache_length_after": 33,
+    "full": {
+      "argmax": 22204,
+      "token_ids": [
+        22204,
+        14233,
+        9922
+      ],
+      "logits": [
+        -64.644287109375,
+        -64.65951538085938,
+        -65.22667694091797
+      ],
+      "top_two_margin": 0.015228271484375
+    },
+    "cached": {
+      "argmax": 22204,
+      "token_ids": [
+        22204,
+        14233,
+        9922
+      ],
+      "logits": [
+        -64.64427947998047,
+        -64.65951538085938,
+        -65.22667694091797
+      ],
+      "top_two_margin": 0.01523590087890625
+    },
+    "explicit_positions_and_mask": {
+      "argmax": 22204,
+      "token_ids": [
+        22204,
+        14233,
+        9922
+      ],
+      "logits": [
+        -64.64427947998047,
+        -64.65951538085938,
+        -65.22667694091797
+      ],
+      "top_two_margin": 0.01523590087890625
+    },
+    "max_abs_logit_delta": 3.0517578125e-05,
+    "explicit_mask_position_logit_delta": 0.0
+  },
+  "historical_t4_difference_reproduced": true,
+  "correction": "Shared FP32 weights and forward computation with SDPA and TF32 disabled"
+}

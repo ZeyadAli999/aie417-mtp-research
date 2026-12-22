@@ -1,0 +1,11 @@
+P2-005 CPU regression suite
+Start UTC 2026-12-17T07:59:55.4443250Z
+Source revision 406dbb20d0ef01a63bdac48daee285ff1dbb5803
+Working directory <user-home>\.codex\worktrees\phase2-research\mtp-research
+CUDA_VISIBLE_DEVICES=-1
+Command & "<user-home>\Documents\selectedtopics\mtp-research\.venv-dev\Scripts\python.exe" -B -m pytest -q
+OS Windows-11-10.0.26300-SP0; Python 3.12.7; torch 2.11.0+cu128; transformers 5.8.0; numpy 2.4.4; matplotlib 3.10.9; pytest 9.0.2; CUDA available False
+......................................                                   [100%]
+38 passed in 10.14s
+Exit code 0
+Finish UTC 2026-12-17T08:00:13.7369480Z

@@ -1,0 +1,2 @@
+University folder contains exactly the approved paper PDF and independently compilable LaTeX source ZIP.
+Defense slide PDF matches the P2-013 delivery bytes and remains in the separate Defense directory.

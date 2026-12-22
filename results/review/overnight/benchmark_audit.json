@@ -1,0 +1,431 @@
+{
+  "status": "equivalence_failed",
+  "primary_cases": 32,
+  "historical_cases": 9,
+  "pairs": 328,
+  "timed_pairs": 246,
+  "exact_cases": 37,
+  "exact_pairs": 296,
+  "mismatching_pairs": [
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 32,
+      "pair": 1,
+      "warmup": true,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 32,
+      "pair": 2,
+      "warmup": true,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 32,
+      "pair": 3,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 32,
+      "pair": 4,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 32,
+      "pair": 5,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 32,
+      "pair": 6,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 32,
+      "pair": 7,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 32,
+      "pair": 8,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 64,
+      "pair": 1,
+      "warmup": true,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 64,
+      "pair": 2,
+      "warmup": true,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 64,
+      "pair": 3,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 64,
+      "pair": 4,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 64,
+      "pair": 5,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 64,
+      "pair": 6,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 64,
+      "pair": 7,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 64,
+      "pair": 8,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 128,
+      "pair": 1,
+      "warmup": true,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 128,
+      "pair": 2,
+      "warmup": true,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 128,
+      "pair": 3,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 128,
+      "pair": 4,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 128,
+      "pair": 5,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 128,
+      "pair": 6,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 128,
+      "pair": 7,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 128,
+      "pair": 8,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 256,
+      "pair": 1,
+      "warmup": true,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 256,
+      "pair": 2,
+      "warmup": true,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 256,
+      "pair": 3,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 256,
+      "pair": 4,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 256,
+      "pair": 5,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 256,
+      "pair": 6,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 256,
+      "pair": 7,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    },
+    {
+      "family": "primary",
+      "prompt": "science",
+      "prompt_tokens": 32,
+      "new_tokens": 256,
+      "pair": 8,
+      "warmup": false,
+      "first_difference_1based": 2,
+      "uncached_token": 14233,
+      "cached_token": 22204
+    }
+  ],
+  "deterministic_cases": 41,
+  "primary_speedup": {
+    "median": 1.0062377386226784,
+    "min": 0.9728493545963286,
+    "max": 1.6958775894016207,
+    "sd": 0.24127421383163491
+  },
+  "exact_primary_speedup": {
+    "median": 1.0043347352653322,
+    "min": 0.9728493545963286,
+    "max": 1.6958775894016207,
+    "sd": 0.2529679537818463
+  },
+  "speedup_by_prompt_length": {
+    "32": {
+      "median": 1.0058390240278956,
+      "min": 0.9728493545963286,
+      "max": 1.0237914907736805,
+      "sd": 0.015979247263655436
+    },
+    "128": {
+      "median": 0.9987314442859977,
+      "min": 0.9809121059490552,
+      "max": 1.0047334498601148,
+      "sd": 0.007817103343538242
+    },
+    "256": {
+      "median": 1.0068379555996168,
+      "min": 0.9906390857062011,
+      "max": 1.1226866345123532,
+      "sd": 0.05080957805886568
+    },
+    "512": {
+      "median": 1.5207599012274762,
+      "min": 1.4318391377167485,
+      "max": 1.6958775894016207,
+      "sd": 0.10065496399750191
+    }
+  },
+  "historical_replay": [
+    {
+      "new_tokens": 16,
+      "p2_004_speedup": 1.0170827477889703,
+      "p2_010_speedup": 0.9923444437831273
+    },
+    {
+      "new_tokens": 64,
+      "p2_004_speedup": 1.0097413845877303,
+      "p2_010_speedup": 1.007638778231558
+    },
+    {
+      "new_tokens": 128,
+      "p2_004_speedup": 1.0197957990212307,
+      "p2_010_speedup": 1.0088170528460632
+    }
+  ],
+  "peak_memory_bytes": {
+    "cached": {
+      "allocated": 202905600,
+      "above_resident": 26748928,
+      "reserved": 247463936
+    },
+    "uncached": {
+      "allocated": 204712448,
+      "above_resident": 28555776,
+      "reserved": 247463936
+    }
+  }
+}

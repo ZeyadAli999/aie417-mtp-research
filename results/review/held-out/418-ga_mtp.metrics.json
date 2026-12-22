@@ -1,0 +1,11 @@
+{
+  "cross_entropy": 4.40212811105377,
+  "perplexity": 81.62438972947326,
+  "top1_accuracy": 0.3402941239217471,
+  "valid_targets": 281242,
+  "correct": 95705,
+  "variant": "ga_mtp",
+  "split": "test",
+  "prepared_sha256": "2e74ff3114cf32d1f015d65ca03d0a446b3700ecd07e86871a4198ca9087f930",
+  "precision": "fp16"
+}

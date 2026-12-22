@@ -1,0 +1,361 @@
+{
+  "source_commit": "ed59097b409ea40f678297e21900070559633355",
+  "model": {
+    "id": "distilbert/distilgpt2",
+    "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+    "tokenizer_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa"
+  },
+  "benchmark": {
+    "hardware": "Tesla T4",
+    "precision": "fp32",
+    "batch_size": 1,
+    "attention": "sdpa",
+    "decoding": "Fixed new-token count, greedy argmax, EOS does not stop",
+    "boundary": "CUDA events for prefill forward, first-token readiness and subsequent decode. Synchronized wall clock from before the request to device completion excludes tokenization and host token transfer.",
+    "memory": "CUDA peak allocated, delta over resident and reserved. Allocator warmed; peak stats reset each timed request.",
+    "order": "Alternate paired execution order within each case and alternate first mode between consecutive cases.",
+    "warmup_pairs": 2,
+    "timed_pairs": 6,
+    "negligible_threshold": 1.05,
+    "cases": [
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 32,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 32,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 32,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 32,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 32,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 32,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 32,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 32,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 128,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 128,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 128,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 128,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 128,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 128,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 128,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 128,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 256,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 256,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 256,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 256,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 256,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 256,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 256,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 256,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 512,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 512,
+        "new_tokens": 32
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 512,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 512,
+        "new_tokens": 64
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 512,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 512,
+        "new_tokens": 128
+      },
+      {
+        "family": "primary",
+        "prompt": "science",
+        "prompt_tokens": 512,
+        "new_tokens": 256
+      },
+      {
+        "family": "primary",
+        "prompt": "narrative",
+        "prompt_tokens": 512,
+        "new_tokens": 256
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "fact",
+        "prompt_tokens": 6,
+        "new_tokens": 16
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "fact",
+        "prompt_tokens": 6,
+        "new_tokens": 64
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "fact",
+        "prompt_tokens": 6,
+        "new_tokens": 128
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "news",
+        "prompt_tokens": 14,
+        "new_tokens": 16
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "news",
+        "prompt_tokens": 14,
+        "new_tokens": 64
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "news",
+        "prompt_tokens": 14,
+        "new_tokens": 128
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "technical",
+        "prompt_tokens": 49,
+        "new_tokens": 16
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "technical",
+        "prompt_tokens": 49,
+        "new_tokens": 64
+      },
+      {
+        "family": "historical_workload",
+        "prompt": "technical",
+        "prompt_tokens": 49,
+        "new_tokens": 128
+      }
+    ],
+    "prompt_token_ids_sha256": "2355d36181036b9e933c3ffff9fffaf65dfebbc67a46df3d8da6c41fc86ea8f8",
+    "public_weights": {
+      "config.json": {
+        "sha256": "4ec5947c1d59fee6212cdf3b0ec1a53eac02092554c5ff0a733488cbd2c64f3a",
+        "bytes": 762
+      },
+      "model.safetensors": {
+        "sha256": "e1ff18884359fe8beb795a5f414feb85a6ce3d929ad019c0d958c039d2b94a1b",
+        "bytes": 352824413
+      }
+    },
+    "p2_004_summary": [
+      {
+        "new_tokens": 16,
+        "prompt_count": 3,
+        "speedup": 1.0170827477889703,
+        "exact_token_matches": 3,
+        "modes": {
+          "uncached": {
+            "mean_of_prompt_median_latency_seconds": 0.06277278766665025,
+            "generated_tokens_per_second": 254.8875172625229,
+            "peak_allocated_bytes": 178418176,
+            "peak_above_resident_bytes": 2265088,
+            "peak_reserved_bytes": 186646528
+          },
+          "cached": {
+            "mean_of_prompt_median_latency_seconds": 0.0617184666666617,
+            "generated_tokens_per_second": 259.2416964344754,
+            "peak_allocated_bytes": 178713600,
+            "peak_above_resident_bytes": 2560512,
+            "peak_reserved_bytes": 186646528
+          }
+        }
+      },
+      {
+        "new_tokens": 64,
+        "prompt_count": 3,
+        "speedup": 1.0097413845877303,
+        "exact_token_matches": 3,
+        "modes": {
+          "uncached": {
+            "mean_of_prompt_median_latency_seconds": 0.2516117243333156,
+            "generated_tokens_per_second": 254.36016612333134,
+            "peak_allocated_bytes": 180040704,
+            "peak_above_resident_bytes": 3887616,
+            "peak_reserved_bytes": 188743680
+          },
+          "cached": {
+            "mean_of_prompt_median_latency_seconds": 0.24918432399999801,
+            "generated_tokens_per_second": 256.8379863253377,
+            "peak_allocated_bytes": 178713600,
+            "peak_above_resident_bytes": 2560512,
+            "peak_reserved_bytes": 188743680
+          }
+        }
+      },
+      {
+        "new_tokens": 128,
+        "prompt_count": 3,
+        "speedup": 1.0197957990212307,
+        "exact_token_matches": 3,
+        "modes": {
+          "uncached": {
+            "mean_of_prompt_median_latency_seconds": 0.4992902956666967,
+            "generated_tokens_per_second": 256.3638851203448,
+            "peak_allocated_bytes": 183056384,
+            "peak_above_resident_bytes": 6903296,
+            "peak_reserved_bytes": 190840832
+          },
+          "cached": {
+            "mean_of_prompt_median_latency_seconds": 0.48959830599998594,
+            "generated_tokens_per_second": 261.438813066489,
+            "peak_allocated_bytes": 179779584,
+            "peak_above_resident_bytes": 3626496,
+            "peak_reserved_bytes": 190840832
+          }
+        }
+      }
+    ],
+    "tf32": false,
+    "tail_statistic": "Inclusive linear empirical p95 over six timed observations, with maximum also reported",
+    "correctness": "Every workload must pass token equality before measuring. Both modes in every warmup and timed pair must match the preflight token IDs exactly.",
+    "historical_precision": "fp16, descriptive context only"
+  },
+  "backbone_sha256": "4cb0e54ca169ab9c96fb12d7604ddf10131eb899f7730ed04d8dfc4f69b765b9",
+  "original_benchmark_sha256": "202f42fbb74e2c79e245b46e7cd4b95c2b28d37dffc80a1ff6b9a29457b7fe3f",
+  "original_registration_sha256": "3a69950422a9d1e752b8ff70fa213f2533ef2531fd54a20c4ac62ce7b5357fcf",
+  "cpu_diagnostic_sha256": "d5a03f5e9f19d4911314a2e286858187ce7c93c8a097a9392cccdb15dc44ad2a",
+  "cpu_science_generation_sha256": "fe590e6a84d2551f862a543f874d85f83f55f526ed4c30c8bca64cb5f1af30a0",
+  "scope": "Only public model weights and fixed benchmark prompts. No project split mounts.",
+  "task": "P2-009-R1",
+  "registered_utc": "2026-12-21T12:05:06.803627+00:00",
+  "gpu_cap_seconds": 3600
+}

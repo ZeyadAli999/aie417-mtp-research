@@ -1,0 +1,5402 @@
+{
+  "per_epoch": [
+    {
+      "arm": "standard_mtp",
+      "epoch": 1,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 2,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 3,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 4,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 5,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 6,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 7,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 8,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 9,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 10,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 11,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 12,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 13,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 14,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 15,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 16,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 17,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 18,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 19,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 20,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 21,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 22,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 23,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 24,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 25,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 26,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 27,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 28,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 29,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "standard_mtp",
+      "epoch": 30,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {},
+      "defined_cosines": null,
+      "negative_cosines": null,
+      "zero_cosines": null,
+      "undefined_cosines": null,
+      "primary_hidden_gradient_norm": {},
+      "auxiliary_hidden_gradient_norm": {},
+      "magnitude_ratio": {},
+      "weighted_auxiliary_over_primary_norm": {},
+      "lambda": {},
+      "constant_lambda": 0.5,
+      "zero_weight_reasons": {},
+      "cap_eligible": null,
+      "cap_bound": null,
+      "positive_cosines": null,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 1,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.01580054330409156,
+        "median": 0.0180989857763052,
+        "p10": 0.0029396777972579002,
+        "p90": 0.02366313897073269,
+        "min": -0.0014709278475493193,
+        "max": 0.026958271861076355
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 3,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.039575809778786504,
+        "median": 0.03947794437408447,
+        "p10": 0.03876738250255585,
+        "p90": 0.04040190950036049,
+        "min": 0.038099657744169235,
+        "max": 0.06059625744819641
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03210730488498171,
+        "median": 0.032423511147499084,
+        "p10": 0.03011331520974636,
+        "p90": 0.03336334601044655,
+        "min": 0.02916182577610016,
+        "max": 0.0517672598361969
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.4690241412956175,
+        "median": 2.429105520248413,
+        "p10": 2.368137836456299,
+        "p90": 2.6356401443481445,
+        "min": 2.148693323135376,
+        "max": 2.69693660736084
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.006485320985041656,
+        "median": 0.007403714668971925,
+        "p10": 0.0011546043813310811,
+        "p90": 0.009940063642655563,
+        "min": 0.0,
+        "max": 0.011320731327212535
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.007902564603687134,
+        "median": 0.0090494928881526,
+        "p10": 0.0014698388986289501,
+        "p90": 0.011831569485366344,
+        "min": 0.0,
+        "max": 0.013479135930538177
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {
+        "nonpositive_cosine": 3
+      },
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 592,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 2,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.026979449738850112,
+        "median": 0.026986150071024895,
+        "p10": 0.02450856938958168,
+        "p90": 0.029436185956001282,
+        "min": 0.02043779008090496,
+        "max": 0.032144252210855484
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.038833236844599744,
+        "median": 0.03872639685869217,
+        "p10": 0.03818388283252716,
+        "p90": 0.039480485022068024,
+        "min": 0.03742912411689758,
+        "max": 0.059925518929958344
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.033135702279435485,
+        "median": 0.033051248639822006,
+        "p10": 0.03261798620223999,
+        "p90": 0.03368237614631653,
+        "min": 0.03227931633591652,
+        "max": 0.0516565665602684
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.3440037903665494,
+        "median": 2.344296455383301,
+        "p10": 2.3124799728393555,
+        "p90": 2.374079465866089,
+        "min": 2.2762885093688965,
+        "max": 2.4136369228363037
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.011514491145606397,
+        "median": 0.011524599594208979,
+        "p10": 0.01041207083299848,
+        "p90": 0.012620224511648718,
+        "min": 0.008729457668858945,
+        "max": 0.013920739807270753
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.013489724869425056,
+        "median": 0.013493075035512447,
+        "p10": 0.01225428469479084,
+        "p90": 0.014718092978000641,
+        "min": 0.01021889504045248,
+        "max": 0.016072126105427742
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 3,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.028794790741776218,
+        "median": 0.02877463959157467,
+        "p10": 0.026497043669223785,
+        "p90": 0.031115487217903137,
+        "min": 0.02356722019612789,
+        "max": 0.03468877449631691
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.0383650202961529,
+        "median": 0.03825829178094864,
+        "p10": 0.03769388049840927,
+        "p90": 0.03909478709101677,
+        "min": 0.03706671670079231,
+        "max": 0.06003874912858009
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.0337993117002379,
+        "median": 0.0337124839425087,
+        "p10": 0.03322542831301689,
+        "p90": 0.03433937579393387,
+        "min": 0.03289565443992615,
+        "max": 0.05311553180217743
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.2703055473936704,
+        "median": 2.270237684249878,
+        "p10": 2.2361953258514404,
+        "p90": 2.3017830848693848,
+        "min": 2.1862525939941406,
+        "max": 2.340151071548462
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.012686893829485317,
+        "median": 0.012684038610308767,
+        "p10": 0.011645836289126407,
+        "p90": 0.013764960474424966,
+        "min": 0.010244571840385288,
+        "max": 0.015512408246173424
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.014397395370888109,
+        "median": 0.014387319795787334,
+        "p10": 0.013248521834611893,
+        "p90": 0.015557743608951569,
+        "min": 0.011783610098063946,
+        "max": 0.017344387248158455
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 4,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02889791239021706,
+        "median": 0.02894052118062973,
+        "p10": 0.02655700594186783,
+        "p90": 0.031169068068265915,
+        "min": 0.023624230176210403,
+        "max": 0.03456241637468338
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.037987909497333175,
+        "median": 0.03792881220579147,
+        "p10": 0.037305425852537155,
+        "p90": 0.03863837569952011,
+        "min": 0.03647627308964729,
+        "max": 0.058363527059555054
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.034587631274421674,
+        "median": 0.03450929373502731,
+        "p10": 0.033896639943122864,
+        "p90": 0.035302743315696716,
+        "min": 0.033131446689367294,
+        "max": 0.05462203174829483
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.1970051797498176,
+        "median": 2.1987669467926025,
+        "p10": 2.154094934463501,
+        "p90": 2.2376303672790527,
+        "min": 2.0108070373535156,
+        "max": 2.263334274291992
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.013157270258151721,
+        "median": 0.013153973629052402,
+        "p10": 0.012077420803334467,
+        "p90": 0.014264909459141198,
+        "min": 0.010769328619899637,
+        "max": 0.015712699860568446
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.01444895619510853,
+        "median": 0.014470260590314865,
+        "p10": 0.013278502970933914,
+        "p90": 0.015584534034132957,
+        "min": 0.011812115088105202,
+        "max": 0.01728120818734169
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 5,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.028913314267992974,
+        "median": 0.02894539013504982,
+        "p10": 0.02613207697868347,
+        "p90": 0.031354162842035294,
+        "min": 0.022711312398314476,
+        "max": 0.0348455086350441
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03765055000030694,
+        "median": 0.03758358210325241,
+        "p10": 0.036900315433740616,
+        "p90": 0.03831696882843971,
+        "min": 0.036179568618535995,
+        "max": 0.0612696036696434
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035607328121902565,
+        "median": 0.03550978749990463,
+        "p10": 0.03497111052274704,
+        "p90": 0.03619808331131935,
+        "min": 0.03436315059661865,
+        "max": 0.05787583813071251
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.1148942997475633,
+        "median": 2.1157498359680176,
+        "p10": 2.082627534866333,
+        "p90": 2.1465797424316406,
+        "min": 1.9909659624099731,
+        "max": 2.1771340370178223
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.013673805181290228,
+        "median": 0.01367892049939981,
+        "p10": 0.012401510330176108,
+        "p90": 0.014817132474202735,
+        "min": 0.010871458714404024,
+        "max": 0.016611710441882217
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.014456657133996487,
+        "median": 0.01447269506752491,
+        "p10": 0.013066038489341736,
+        "p90": 0.015677081421017647,
+        "min": 0.011355656199157238,
+        "max": 0.01742275431752205
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 6,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.028606444152713822,
+        "median": 0.02867327630519867,
+        "p10": 0.026084674522280693,
+        "p90": 0.031116554513573647,
+        "min": 0.022728297859430313,
+        "max": 0.034973494708538055
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.0373514418717192,
+        "median": 0.037284672260284424,
+        "p10": 0.03666531294584274,
+        "p90": 0.03804852440953255,
+        "min": 0.035903315991163254,
+        "max": 0.05866788700222969
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03629056741209591,
+        "median": 0.03618519753217697,
+        "p10": 0.03566687926650047,
+        "p90": 0.03693854436278343,
+        "min": 0.0350688137114048,
+        "max": 0.05626177415251732
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.05864755386064,
+        "median": 2.0595057010650635,
+        "p10": 2.023986577987671,
+        "p90": 2.090768814086914,
+        "min": 1.8261727094650269,
+        "max": 2.130431890487671
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.013897742754928381,
+        "median": 0.013904841567817272,
+        "p10": 0.01263920416293812,
+        "p90": 0.015111335648046498,
+        "min": 0.011419692489217622,
+        "max": 0.01705166585293029
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.014303222076356911,
+        "median": 0.014336638152599335,
+        "p10": 0.013042337261140347,
+        "p90": 0.015558277256786823,
+        "min": 0.011364148929715157,
+        "max": 0.017486747354269028
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 7,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.028209540889668865,
+        "median": 0.028229737654328346,
+        "p10": 0.025743283331394196,
+        "p90": 0.030720379203557968,
+        "min": 0.021456889808177948,
+        "max": 0.033835530281066895
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03708074596874854,
+        "median": 0.03700496256351471,
+        "p10": 0.03640379756689072,
+        "p90": 0.03775990381836891,
+        "min": 0.03561514616012573,
+        "max": 0.05797445774078369
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03687982598648352,
+        "median": 0.03680022805929184,
+        "p10": 0.03619404882192612,
+        "p90": 0.03752536326646805,
+        "min": 0.03562917560338974,
+        "max": 0.057556215673685074
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.01111997476145,
+        "median": 2.0145328044891357,
+        "p10": 1.9764924049377441,
+        "p90": 2.0427427291870117,
+        "min": 1.825903058052063,
+        "max": 2.0811593532562256
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.014028575458415415,
+        "median": 0.014037193075628335,
+        "p10": 0.012770228092847695,
+        "p90": 0.015271144455838069,
+        "min": 0.01067139210583795,
+        "max": 0.017056131529051062
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.014104770444834432,
+        "median": 0.014114868827164173,
+        "p10": 0.012871641665697098,
+        "p90": 0.015360189601778984,
+        "min": 0.010728444904088974,
+        "max": 0.016917765140533447
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 8,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.0277310024164304,
+        "median": 0.0277433879673481,
+        "p10": 0.025073140859603882,
+        "p90": 0.030443377792835236,
+        "min": 0.020516106858849525,
+        "max": 0.03460267186164856
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03683212179721904,
+        "median": 0.036751460283994675,
+        "p10": 0.03612114116549492,
+        "p90": 0.037550028413534164,
+        "min": 0.0349496528506279,
+        "max": 0.05987806245684624
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03750042702470507,
+        "median": 0.03735330328345299,
+        "p10": 0.03678883612155914,
+        "p90": 0.03818562626838684,
+        "min": 0.03624702990055084,
+        "max": 0.06070481240749359
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.9646527085985457,
+        "median": 1.9675099849700928,
+        "p10": 1.932631492614746,
+        "p90": 1.9998581409454346,
+        "min": 1.7919925451278687,
+        "max": 2.0404748916625977
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.014117439364959952,
+        "median": 0.014120696804785764,
+        "p10": 0.01278354368972012,
+        "p90": 0.015507979311574053,
+        "min": 0.010928804903775954,
+        "max": 0.01797963539421976
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.0138655012082152,
+        "median": 0.01387169398367405,
+        "p10": 0.012536570429801941,
+        "p90": 0.015221688896417618,
+        "min": 0.010258053429424763,
+        "max": 0.01730133593082428
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 9,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.027313012698618303,
+        "median": 0.027434591203927994,
+        "p10": 0.024687690660357475,
+        "p90": 0.02989191934466362,
+        "min": 0.017933517694473267,
+        "max": 0.03302476927638054
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03658594499115182,
+        "median": 0.03650910407304764,
+        "p10": 0.03590386360883713,
+        "p90": 0.03728000074625015,
+        "min": 0.03513117507100105,
+        "max": 0.05837254598736763
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03817896660761673,
+        "median": 0.03801945224404335,
+        "p10": 0.03726669028401375,
+        "p90": 0.039033520966768265,
+        "min": 0.03667125105857849,
+        "max": 0.06061232462525368
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.917267371826813,
+        "median": 1.9222887754440308,
+        "p10": 1.8796402215957642,
+        "p90": 1.9535374641418457,
+        "min": 1.5064966678619385,
+        "max": 1.9950177669525146
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.014247131551517269,
+        "median": 0.014246091328838617,
+        "p10": 0.012837187773758946,
+        "p90": 0.0155412405922531,
+        "min": 0.011502533446392621,
+        "max": 0.017144326534713872
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.013656506349309152,
+        "median": 0.013717295601963997,
+        "p10": 0.012343845330178738,
+        "p90": 0.01494595967233181,
+        "min": 0.008966758847236633,
+        "max": 0.01651238463819027
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 10,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.027334445505207326,
+        "median": 0.02728603407740593,
+        "p10": 0.024662844836711884,
+        "p90": 0.030085116624832153,
+        "min": 0.021452151238918304,
+        "max": 0.03249656409025192
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03636066026422156,
+        "median": 0.03629816323518753,
+        "p10": 0.035649046301841736,
+        "p90": 0.03705456107854843,
+        "min": 0.03466124087572098,
+        "max": 0.05576850473880768
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03929216673268991,
+        "median": 0.03911853954195976,
+        "p10": 0.03838206082582474,
+        "p90": 0.04023776203393936,
+        "min": 0.03763576224446297,
+        "max": 0.061850134283304214
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.8515081295446187,
+        "median": 1.854776382446289,
+        "p10": 1.8135883808135986,
+        "p90": 1.892972707748413,
+        "min": 1.482800006866455,
+        "max": 1.9269020557403564
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.014766742007290374,
+        "median": 0.014753085008538313,
+        "p10": 0.013363111080692089,
+        "p90": 0.016270172220704374,
+        "min": 0.01167065792223735,
+        "max": 0.017678607528481344
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.013667222752603663,
+        "median": 0.013643017038702965,
+        "p10": 0.012331422418355942,
+        "p90": 0.015042558312416077,
+        "min": 0.010726075619459152,
+        "max": 0.01624828204512596
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 11,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.027555742468528387,
+        "median": 0.027675798162817955,
+        "p10": 0.02482007071375847,
+        "p90": 0.030081428587436676,
+        "min": 0.021257776767015457,
+        "max": 0.033495236188173294
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.036146698491413054,
+        "median": 0.03605886176228523,
+        "p10": 0.03543206676840782,
+        "p90": 0.03679448366165161,
+        "min": 0.03473389148712158,
+        "max": 0.057849861681461334
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04033728592536029,
+        "median": 0.04020540043711662,
+        "p10": 0.03954008221626282,
+        "p90": 0.0411304347217083,
+        "min": 0.03865240514278412,
+        "max": 0.06317868083715439
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.7925898451765045,
+        "median": 1.7950427532196045,
+        "p10": 1.7586922645568848,
+        "p90": 1.8241157531738281,
+        "min": 1.4988090991973877,
+        "max": 1.8647533655166626
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.01537676130234167,
+        "median": 0.015407184365801978,
+        "p10": 0.013794553281848754,
+        "p90": 0.01683703708111476,
+        "min": 0.011657313158498087,
+        "max": 0.018822619908943142
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.013777871234264194,
+        "median": 0.013837899081408978,
+        "p10": 0.012410035356879234,
+        "p90": 0.015040714293718338,
+        "min": 0.010628888383507729,
+        "max": 0.016747618094086647
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 12,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.027455674731681326,
+        "median": 0.027475154027342796,
+        "p10": 0.024814512580633163,
+        "p90": 0.030128343030810356,
+        "min": 0.02161606028676033,
+        "max": 0.03336889669299126
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03591128737986589,
+        "median": 0.035863880068063736,
+        "p10": 0.035227760672569275,
+        "p90": 0.03657163307070732,
+        "min": 0.034368157386779785,
+        "max": 0.05667884275317192
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.041145387961834416,
+        "median": 0.04102708399295807,
+        "p10": 0.040315791964530945,
+        "p90": 0.04195814207196236,
+        "min": 0.039706408977508545,
+        "max": 0.06468283385038376
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.745893633465807,
+        "median": 1.7483056783676147,
+        "p10": 1.7135860919952393,
+        "p90": 1.7780327796936035,
+        "min": 1.565353512763977,
+        "max": 1.8208513259887695
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.01572794463450925,
+        "median": 0.015699036977061914,
+        "p10": 0.014253134092274264,
+        "p90": 0.017355461173507343,
+        "min": 0.012175647124789565,
+        "max": 0.019025752386521422
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.013727837365840663,
+        "median": 0.013737577013671398,
+        "p10": 0.012407256290316582,
+        "p90": 0.015064171515405178,
+        "min": 0.010808030143380165,
+        "max": 0.01668444834649563
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 13,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.027319697143525636,
+        "median": 0.027384702116250992,
+        "p10": 0.024713603779673576,
+        "p90": 0.029992680996656418,
+        "min": 0.021832184866070747,
+        "max": 0.0333167128264904
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03568972233338516,
+        "median": 0.035614196211099625,
+        "p10": 0.03499520197510719,
+        "p90": 0.036387890577316284,
+        "min": 0.034142058342695236,
+        "max": 0.05500530079007149
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.041825937905481884,
+        "median": 0.04168960824608803,
+        "p10": 0.04095464572310448,
+        "p90": 0.04266985505819321,
+        "min": 0.0398189015686512,
+        "max": 0.06571918725967407
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.7069347750239012,
+        "median": 1.7097439765930176,
+        "p10": 1.6727327108383179,
+        "p90": 1.739851474761963,
+        "min": 1.590071439743042,
+        "max": 1.7659902572631836
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016008444411446884,
+        "median": 0.016042129341680186,
+        "p10": 0.014494186024142349,
+        "p90": 0.01758830680568359,
+        "min": 0.012720650298380112,
+        "max": 0.019355347925281492
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.013659848571762818,
+        "median": 0.013692351058125496,
+        "p10": 0.012356801889836788,
+        "p90": 0.014996340498328209,
+        "min": 0.010916092433035374,
+        "max": 0.0166583564132452
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 14,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.027052814018826525,
+        "median": 0.027020951732993126,
+        "p10": 0.024525383487343788,
+        "p90": 0.02961927279829979,
+        "min": 0.02141464129090309,
+        "max": 0.03336399048566818
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03547997315641211,
+        "median": 0.035392481833696365,
+        "p10": 0.03477941453456879,
+        "p90": 0.03619670122861862,
+        "min": 0.033984191715717316,
+        "max": 0.0561862550675869
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04248200325029237,
+        "median": 0.04230336844921112,
+        "p10": 0.0415312685072422,
+        "p90": 0.043377067893743515,
+        "min": 0.0408485047519207,
+        "max": 0.06688766181468964
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.6707891939067039,
+        "median": 1.6743052005767822,
+        "p10": 1.6378535032272339,
+        "p90": 1.702187180519104,
+        "min": 1.4657979011535645,
+        "max": 1.7354899644851685
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016195968564579687,
+        "median": 0.01618991113406402,
+        "p10": 0.014588860521120958,
+        "p90": 0.01770170259393876,
+        "min": 0.01274235116995545,
+        "max": 0.019707513955861344
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.013526407009413263,
+        "median": 0.013510475866496563,
+        "p10": 0.012262691743671894,
+        "p90": 0.014809636399149895,
+        "min": 0.010707320645451546,
+        "max": 0.01668199524283409
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 15,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.026833414032804866,
+        "median": 0.026830587536096573,
+        "p10": 0.024103958159685135,
+        "p90": 0.029565133154392242,
+        "min": 0.020395588129758835,
+        "max": 0.032461535185575485
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03527619749808512,
+        "median": 0.03521335497498512,
+        "p10": 0.03461410850286484,
+        "p90": 0.035909272730350494,
+        "min": 0.033978383988142014,
+        "max": 0.05588824301958084
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04295023624010447,
+        "median": 0.04276005178689957,
+        "p10": 0.04207928106188774,
+        "p90": 0.04382750764489174,
+        "min": 0.04131169244647026,
+        "max": 0.06678146123886108
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.642986913087989,
+        "median": 1.6447094678878784,
+        "p10": 1.6119005680084229,
+        "p90": 1.673547387123108,
+        "min": 1.473199486732483,
+        "max": 1.7095043659210205
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016334946317754354,
+        "median": 0.01631899493211823,
+        "p10": 0.014666622859459843,
+        "p90": 0.017974804128780584,
+        "min": 0.012250405878103093,
+        "max": 0.01979262570267496
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.013416707016402433,
+        "median": 0.013415293768048286,
+        "p10": 0.012051979079842567,
+        "p90": 0.014782566577196121,
+        "min": 0.010197794064879417,
+        "max": 0.016230767592787743
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 16,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02642755845577276,
+        "median": 0.02635045349597931,
+        "p10": 0.02351296693086624,
+        "p90": 0.02931014448404312,
+        "min": 0.01924438215792179,
+        "max": 0.0332145169377327
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035063410206001344,
+        "median": 0.03502849116921425,
+        "p10": 0.03439824655652046,
+        "p90": 0.03571401908993721,
+        "min": 0.03353236988186836,
+        "max": 0.05319509282708168
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.0436033954264737,
+        "median": 0.04340051859617233,
+        "p10": 0.04254283756017685,
+        "p90": 0.04455285146832466,
+        "min": 0.04180969297885895,
+        "max": 0.0680699497461319
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.609053662644715,
+        "median": 1.6142624616622925,
+        "p10": 1.573736548423767,
+        "p90": 1.6432342529296875,
+        "min": 1.3431674242019653,
+        "max": 1.6853529214859009
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016424900132447188,
+        "median": 0.016416218030756876,
+        "p10": 0.014643900270662463,
+        "p90": 0.018267182863273203,
+        "min": 0.012901008101331277,
+        "max": 0.02078163566163841
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.01321377922788638,
+        "median": 0.013175226747989655,
+        "p10": 0.01175648346543312,
+        "p90": 0.01465507224202156,
+        "min": 0.009622191078960896,
+        "max": 0.01660725846886635
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 17,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02612334605337692,
+        "median": 0.026011519134044647,
+        "p10": 0.023544052615761757,
+        "p90": 0.028867065906524658,
+        "min": 0.018004944548010826,
+        "max": 0.03217938914895058
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03487084073429348,
+        "median": 0.034806739538908005,
+        "p10": 0.034136734902858734,
+        "p90": 0.03556308150291443,
+        "min": 0.033481013029813766,
+        "max": 0.057087335735559464
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04407331182801423,
+        "median": 0.043852224946022034,
+        "p10": 0.0430443212389946,
+        "p90": 0.04516209289431572,
+        "min": 0.042069632560014725,
+        "max": 0.07067365199327469
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.5829933448999869,
+        "median": 1.5870575904846191,
+        "p10": 1.5509569644927979,
+        "p90": 1.6172456741333008,
+        "min": 1.2898811101913452,
+        "max": 1.6558626890182495
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016504189362530695,
+        "median": 0.01643932057125903,
+        "p10": 0.014886708428703037,
+        "p90": 0.018324213021705962,
+        "min": 0.012842409303698876,
+        "max": 0.020449262049489124
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.01306167302668846,
+        "median": 0.013005759567022324,
+        "p10": 0.011772026307880878,
+        "p90": 0.014433532953262329,
+        "min": 0.009002472274005413,
+        "max": 0.01608969457447529
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 18,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.025935861339964787,
+        "median": 0.026028264313936234,
+        "p10": 0.0230240635573864,
+        "p90": 0.028411630541086197,
+        "min": 0.018743958324193954,
+        "max": 0.03396669030189514
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03465911793608625,
+        "median": 0.03461019694805145,
+        "p10": 0.033974871039390564,
+        "p90": 0.03526739776134491,
+        "min": 0.03303242102265358,
+        "max": 0.05599526688456535
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04443677902346899,
+        "median": 0.04421544075012207,
+        "p10": 0.043407637625932693,
+        "p90": 0.04544395953416824,
+        "min": 0.042587511241436005,
+        "max": 0.07183192670345306
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.5605898612687568,
+        "median": 1.5652199983596802,
+        "p10": 1.5278819799423218,
+        "p90": 1.5935375690460205,
+        "min": 1.2287124395370483,
+        "max": 1.6313939094543457
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016622317892017787,
+        "median": 0.016684127238243834,
+        "p10": 0.01473633624648856,
+        "p90": 0.018240292425604442,
+        "min": 0.011978664635819378,
+        "max": 0.021786598616937377
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.012967930669982393,
+        "median": 0.013014132156968117,
+        "p10": 0.0115120317786932,
+        "p90": 0.014205815270543098,
+        "min": 0.009371979162096977,
+        "max": 0.01698334515094757
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 19,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.025587231744112086,
+        "median": 0.025606922805309296,
+        "p10": 0.022686973214149475,
+        "p90": 0.02843959629535675,
+        "min": 0.01866592839360237,
+        "max": 0.03148898482322693
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03445694271255942,
+        "median": 0.034385260194540024,
+        "p10": 0.0337819941341877,
+        "p90": 0.03510676696896553,
+        "min": 0.032885678112506866,
+        "max": 0.052070315927267075
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.044856681612108935,
+        "median": 0.04463164135813713,
+        "p10": 0.043728265911340714,
+        "p90": 0.046017371118068695,
+        "min": 0.042673394083976746,
+        "max": 0.06747637689113617
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.5370545765932868,
+        "median": 1.5418769121170044,
+        "p10": 1.4981704950332642,
+        "p90": 1.5736756324768066,
+        "min": 1.2696501016616821,
+        "max": 1.6169360876083374
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016649715313403007,
+        "median": 0.016645335204153868,
+        "p10": 0.014854142845325971,
+        "p90": 0.01846953041159075,
+        "min": 0.012248418742208014,
+        "max": 0.020338375900301364
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.012793615872056043,
+        "median": 0.012803461402654648,
+        "p10": 0.011343486607074738,
+        "p90": 0.014219798147678375,
+        "min": 0.009332964196801186,
+        "max": 0.015744492411613464
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 20,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.025106345270486437,
+        "median": 0.025091813877224922,
+        "p10": 0.022310789674520493,
+        "p90": 0.02790328487753868,
+        "min": 0.019121669232845306,
+        "max": 0.031714051961898804
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.034256875921948614,
+        "median": 0.034191325306892395,
+        "p10": 0.03354339301586151,
+        "p90": 0.03492845594882965,
+        "min": 0.03262754902243614,
+        "max": 0.05211472138762474
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04534032681033391,
+        "median": 0.045119211077690125,
+        "p10": 0.04418055713176727,
+        "p90": 0.04646119102835655,
+        "min": 0.04309481382369995,
+        "max": 0.07090229541063309
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.5118626598550493,
+        "median": 1.5165330171585083,
+        "p10": 1.477565884590149,
+        "p90": 1.5475437641143799,
+        "min": 1.2240506410598755,
+        "max": 1.5925190448760986
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016607475647805552,
+        "median": 0.016574231786209637,
+        "p10": 0.014811376806832319,
+        "p90": 0.018405557483073147,
+        "min": 0.01266015441127385,
+        "max": 0.020623572608728283
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.012553172635243219,
+        "median": 0.012545906938612461,
+        "p10": 0.011155394837260246,
+        "p90": 0.01395164243876934,
+        "min": 0.009560834616422653,
+        "max": 0.015857025980949402
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 21,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02486724686973235,
+        "median": 0.024980595335364342,
+        "p10": 0.022291790693998337,
+        "p90": 0.027496738359332085,
+        "min": 0.018313676118850708,
+        "max": 0.030793137848377228
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03405599368094396,
+        "median": 0.03400767594575882,
+        "p10": 0.03330271691083908,
+        "p90": 0.03475170210003853,
+        "min": 0.032405901700258255,
+        "max": 0.05345221236348152
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04574213213905567,
+        "median": 0.04544514790177345,
+        "p10": 0.04448866471648216,
+        "p90": 0.04695039242506027,
+        "min": 0.043631281703710556,
+        "max": 0.07074539363384247
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.4901227626479974,
+        "median": 1.4979634284973145,
+        "p10": 1.4452799558639526,
+        "p90": 1.5287421941757202,
+        "min": 1.131969928741455,
+        "max": 1.5927561521530151
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016693026306859832,
+        "median": 0.016695063928721932,
+        "p10": 0.015021172843825295,
+        "p90": 0.018427198989545555,
+        "min": 0.012438901427485867,
+        "max": 0.0203217482492252
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.012433623434866176,
+        "median": 0.012490297667682171,
+        "p10": 0.011145895346999168,
+        "p90": 0.013748369179666042,
+        "min": 0.009156838059425354,
+        "max": 0.015396568924188614
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 22,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024447677243782693,
+        "median": 0.024379391223192215,
+        "p10": 0.021634168922901154,
+        "p90": 0.027386244386434555,
+        "min": 0.016888102516531944,
+        "max": 0.034048132598400116
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.033869698105239064,
+        "median": 0.03381127864122391,
+        "p10": 0.03315967321395874,
+        "p90": 0.03460793197154999,
+        "min": 0.03204736486077309,
+        "max": 0.05187377333641052
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04608482825530677,
+        "median": 0.045805055648088455,
+        "p10": 0.044878311455249786,
+        "p90": 0.0473242923617363,
+        "min": 0.04371420294046402,
+        "max": 0.07132670283317566
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.470841158137602,
+        "median": 1.4778748750686646,
+        "p10": 1.4325382709503174,
+        "p90": 1.5082266330718994,
+        "min": 1.139616847038269,
+        "max": 1.5397228002548218
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016624451262801807,
+        "median": 0.0165853605251626,
+        "p10": 0.014723435024564474,
+        "p90": 0.01866260756039945,
+        "min": 0.011675030795305548,
+        "max": 0.023408177964239572
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.012223838621891346,
+        "median": 0.012189695611596107,
+        "p10": 0.010817084461450577,
+        "p90": 0.013693122193217278,
+        "min": 0.008444051258265972,
+        "max": 0.017024066299200058
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 23,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024120867164695962,
+        "median": 0.024110309779644012,
+        "p10": 0.021289506927132607,
+        "p90": 0.026976758614182472,
+        "min": 0.016085773706436157,
+        "max": 0.02938980609178543
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03366484045982361,
+        "median": 0.03361695632338524,
+        "p10": 0.03295179083943367,
+        "p90": 0.034325677901506424,
+        "min": 0.03221325948834419,
+        "max": 0.05311204493045807
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04643366048190774,
+        "median": 0.04608798027038574,
+        "p10": 0.045151907950639725,
+        "p90": 0.047682635486125946,
+        "min": 0.043782349675893784,
+        "max": 0.06894537806510925
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.451189499342141,
+        "median": 1.4594783782958984,
+        "p10": 1.41257643699646,
+        "p90": 1.4884284734725952,
+        "min": 1.1680186986923218,
+        "max": 1.5406992435455322
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016620978033932123,
+        "median": 0.01659704134932684,
+        "p10": 0.014784964483991555,
+        "p90": 0.01850825602538139,
+        "min": 0.011201803962784761,
+        "max": 0.02020278979347489
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.012060433582347981,
+        "median": 0.012055154889822006,
+        "p10": 0.010644753463566303,
+        "p90": 0.013488379307091236,
+        "min": 0.008042886853218079,
+        "max": 0.014694903045892715
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 24,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02386720731478779,
+        "median": 0.023844584822654724,
+        "p10": 0.02119324542582035,
+        "p90": 0.02657579444348812,
+        "min": 0.017432281747460365,
+        "max": 0.030578825622797012
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03345366723898078,
+        "median": 0.033413924276828766,
+        "p10": 0.03272680193185806,
+        "p90": 0.03411833196878433,
+        "min": 0.03199951350688934,
+        "max": 0.05278151109814644
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04665223764521735,
+        "median": 0.04634759947657585,
+        "p10": 0.045395027846097946,
+        "p90": 0.04795602336525917,
+        "min": 0.04372294619679451,
+        "max": 0.07233656197786331
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.435154380918551,
+        "median": 1.4413704872131348,
+        "p10": 1.393330693244934,
+        "p90": 1.475556492805481,
+        "min": 1.1522164344787598,
+        "max": 1.5097475051879883
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016630359339285923,
+        "median": 0.01663221970349086,
+        "p10": 0.014902161113296633,
+        "p90": 0.018447380063453925,
+        "min": 0.012331526304963526,
+        "max": 0.020800810470441362
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.011933603657393895,
+        "median": 0.011922292411327362,
+        "p10": 0.010596622712910175,
+        "p90": 0.01328789722174406,
+        "min": 0.008716140873730183,
+        "max": 0.015289412811398506
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 25,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.023639413247964963,
+        "median": 0.023683032020926476,
+        "p10": 0.02078182063996792,
+        "p90": 0.0263681523501873,
+        "min": 0.01697375625371933,
+        "max": 0.031559526920318604
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03325959227415694,
+        "median": 0.0331861712038517,
+        "p10": 0.032579418271780014,
+        "p90": 0.03394779562950134,
+        "min": 0.031642064452171326,
+        "max": 0.051716890186071396
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04684413025985245,
+        "median": 0.04652490094304085,
+        "p10": 0.045505035668611526,
+        "p90": 0.048245999962091446,
+        "min": 0.04434620216488838,
+        "max": 0.08109673112630844
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.4210980569615084,
+        "median": 1.427337646484375,
+        "p10": 1.3811700344085693,
+        "p90": 1.458534836769104,
+        "min": 1.1749367713928223,
+        "max": 1.4974242448806763
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.016638176419794266,
+        "median": 0.016660934994063417,
+        "p10": 0.014717566760392257,
+        "p90": 0.018568207545341595,
+        "min": 0.01169096828582806,
+        "max": 0.022345233988275245
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.011819706623982481,
+        "median": 0.011841516010463238,
+        "p10": 0.01039091031998396,
+        "p90": 0.01318407617509365,
+        "min": 0.008486878126859665,
+        "max": 0.015779763460159302
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 26,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.023855181651956894,
+        "median": 0.02382330782711506,
+        "p10": 0.02113295905292034,
+        "p90": 0.0266384519636631,
+        "min": 0.01599402166903019,
+        "max": 0.030557163059711456
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.033056099174403344,
+        "median": 0.03300359472632408,
+        "p10": 0.032331351190805435,
+        "p90": 0.033668152987957,
+        "min": 0.03160472586750984,
+        "max": 0.05105127766728401
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.0469631680295247,
+        "median": 0.04672030359506607,
+        "p10": 0.04560251161456108,
+        "p90": 0.04827868938446045,
+        "min": 0.044412918388843536,
+        "max": 0.0743827149271965
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.4086052267491316,
+        "median": 1.4141349792480469,
+        "p10": 1.3702890872955322,
+        "p90": 1.4451035261154175,
+        "min": 1.2066377401351929,
+        "max": 1.4829384088516235
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.01693591148234613,
+        "median": 0.016854610342916798,
+        "p10": 0.015068800738321439,
+        "p90": 0.018846902102981712,
+        "min": 0.012510027100385634,
+        "max": 0.02219714429533992
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.011927590825978447,
+        "median": 0.01191165391355753,
+        "p10": 0.01056647952646017,
+        "p90": 0.01331922598183155,
+        "min": 0.007997010834515095,
+        "max": 0.015278581529855728
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 27,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02390148923301897,
+        "median": 0.023892691358923912,
+        "p10": 0.021113594993948936,
+        "p90": 0.02672204002737999,
+        "min": 0.017289604991674423,
+        "max": 0.030601046979427338
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03284639867664385,
+        "median": 0.032826200127601624,
+        "p10": 0.032115787267684937,
+        "p90": 0.03350722789764404,
+        "min": 0.03119714930653572,
+        "max": 0.049601685255765915
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.04690891002782253,
+        "median": 0.04666099697351456,
+        "p10": 0.045581668615341187,
+        "p90": 0.04813440516591072,
+        "min": 0.044596459716558456,
+        "max": 0.07315387576818466
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.4013598692517322,
+        "median": 1.4064511060714722,
+        "p10": 1.3638261556625366,
+        "p90": 1.4396661520004272,
+        "min": 1.1720707416534424,
+        "max": 1.4889953136444092
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.01705540152244347,
+        "median": 0.016984631920037987,
+        "p10": 0.015159684754708413,
+        "p90": 0.018955096285955476,
+        "min": 0.012291844807566125,
+        "max": 0.021769952067187272
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.011950744616509485,
+        "median": 0.011946345679461956,
+        "p10": 0.010556797496974468,
+        "p90": 0.013361020013689995,
+        "min": 0.008644802495837212,
+        "max": 0.015300523489713669
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 28,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024225158566812507,
+        "median": 0.02433938905596733,
+        "p10": 0.02115814760327339,
+        "p90": 0.027222629636526108,
+        "min": 0.017431270331144333,
+        "max": 0.03188827633857727
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03264038286977956,
+        "median": 0.0326089933514595,
+        "p10": 0.031916387379169464,
+        "p90": 0.033285751938819885,
+        "min": 0.031249647960066795,
+        "max": 0.051539383828639984
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.046776232805823076,
+        "median": 0.04656849429011345,
+        "p10": 0.045429471880197525,
+        "p90": 0.0481695756316185,
+        "min": 0.0443258211016655,
+        "max": 0.07066177576780319
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.3963088786902549,
+        "median": 1.401121973991394,
+        "p10": 1.3535032272338867,
+        "p90": 1.4331520795822144,
+        "min": 1.1503407955169678,
+        "max": 1.4668048620224
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.017351327985212005,
+        "median": 0.017362325183376097,
+        "p10": 0.01525850164659888,
+        "p90": 0.0193937581119585,
+        "min": 0.01205209649194531,
+        "max": 0.02249805522901009
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.012112579283406253,
+        "median": 0.012169694527983665,
+        "p10": 0.010579073801636696,
+        "p90": 0.013611314818263054,
+        "min": 0.008715635165572166,
+        "max": 0.015944138169288635
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 29,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024574439406019298,
+        "median": 0.02467460185289383,
+        "p10": 0.02157815545797348,
+        "p90": 0.027482880279421806,
+        "min": 0.01624763384461403,
+        "max": 0.03235769644379616
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03240067397846895,
+        "median": 0.03234459459781647,
+        "p10": 0.0316997729241848,
+        "p90": 0.03304089978337288,
+        "min": 0.030757177621126175,
+        "max": 0.05315514653921127
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.046681194289141345,
+        "median": 0.0463779978454113,
+        "p10": 0.04541442170739174,
+        "p90": 0.04806309938430786,
+        "min": 0.04411356523633003,
+        "max": 0.07381871342658997
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.3889648986463787,
+        "median": 1.395073413848877,
+        "p10": 1.346650242805481,
+        "p90": 1.4282840490341187,
+        "min": 1.1072769165039062,
+        "max": 1.4681493043899536
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.017694143946217097,
+        "median": 0.01783249421043318,
+        "p10": 0.015591717949669993,
+        "p90": 0.01972016251574887,
+        "min": 0.012520160681056958,
+        "max": 0.022622981743867447
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.012287219703009649,
+        "median": 0.012337300926446915,
+        "p10": 0.01078907772898674,
+        "p90": 0.013741440139710903,
+        "min": 0.008123816922307014,
+        "max": 0.01617884822189808
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "epoch": 30,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024839019916262948,
+        "median": 0.024903543293476105,
+        "p10": 0.02187855914235115,
+        "p90": 0.027741268277168274,
+        "min": 0.01496480405330658,
+        "max": 0.0315399244427681
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03221621397225296,
+        "median": 0.03212088719010353,
+        "p10": 0.03152957931160927,
+        "p90": 0.032934725284576416,
+        "min": 0.030714713037014008,
+        "max": 0.05204607546329498
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.046695066694201544,
+        "median": 0.046437397599220276,
+        "p10": 0.04553362727165222,
+        "p90": 0.04807280749082565,
+        "min": 0.04417150840163231,
+        "max": 0.07204372435808182
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.3805355637013412,
+        "median": 1.3841015100479126,
+        "p10": 1.341118335723877,
+        "p90": 1.4168813228607178,
+        "min": 1.1003128290176392,
+        "max": 1.4656388759613037
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.01799307113259815,
+        "median": 0.018004543644405454,
+        "p10": 0.015977889244504526,
+        "p90": 0.019946075841947315,
+        "min": 0.010881181653199916,
+        "max": 0.02274373344615793
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.012419509958131474,
+        "median": 0.012451771646738052,
+        "p10": 0.010939279571175575,
+        "p90": 0.013870634138584137,
+        "min": 0.00748240202665329,
+        "max": 0.01576996222138405
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": null,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 1,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.01697554461117012,
+        "median": 0.01906576007604599,
+        "p10": 0.006932861637324095,
+        "p90": 0.0222846157848835,
+        "min": -0.00029763951897621155,
+        "max": 0.02578826993703842
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 2,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03953524701485113,
+        "median": 0.039439015090465546,
+        "p10": 0.03881898894906044,
+        "p90": 0.04029840975999832,
+        "min": 0.03824266418814659,
+        "max": 0.06076638028025627
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.02878853204433157,
+        "median": 0.028721556067466736,
+        "p10": 0.027941834181547165,
+        "p90": 0.02940438501536846,
+        "min": 0.02738012932240963,
+        "max": 0.04571902006864548
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.748252566521909,
+        "median": 2.738546371459961,
+        "p10": 2.6913437843322754,
+        "p90": 2.832385778427124,
+        "min": 2.148693323135376,
+        "max": 2.9000885486602783
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.12390828047810386,
+        "median": 0.13865362716299928,
+        "p10": 0.0483415739286258,
+        "p90": 0.1649967226854705,
+        "min": 0.0,
+        "max": 0.1901908177206772
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.16976350442870294,
+        "median": 0.1906576007604599,
+        "p10": 0.06932861357927322,
+        "p90": 0.2228461503982544,
+        "min": 0.0,
+        "max": 0.2578827142715454
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {
+        "nonpositive_cosine": 2
+      },
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 593,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 2,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024225029136453358,
+        "median": 0.024283241480588913,
+        "p10": 0.02171482890844345,
+        "p90": 0.026724284514784813,
+        "min": 0.018065985292196274,
+        "max": 0.029210306704044342
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.039045171677565375,
+        "median": 0.03892643004655838,
+        "p10": 0.038414619863033295,
+        "p90": 0.03969760984182358,
+        "min": 0.03769533708691597,
+        "max": 0.06005663052201271
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.02972758322828958,
+        "median": 0.029669800773262978,
+        "p10": 0.029136482626199722,
+        "p90": 0.030315039679408073,
+        "min": 0.028682582080364227,
+        "max": 0.046565163880586624
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.6271748406546456,
+        "median": 2.6243884563446045,
+        "p10": 2.586412191390991,
+        "p90": 2.6698687076568604,
+        "min": 2.5465853214263916,
+        "max": 2.7114219665527344
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.18454501207280535,
+        "median": 0.18471046244924408,
+        "p10": 0.16352228833145652,
+        "p90": 0.2054277879121562,
+        "min": 0.1367585989802939,
+        "max": 0.22635571458851886
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.24225029121426975,
+        "median": 0.24283242225646973,
+        "p10": 0.2171482890844345,
+        "p90": 0.2672428488731384,
+        "min": 0.18065986037254333,
+        "max": 0.2921030521392822
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 3,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02711568451290872,
+        "median": 0.02715621516108513,
+        "p10": 0.024680476635694504,
+        "p90": 0.029424138367176056,
+        "min": 0.0216843094676733,
+        "max": 0.03387227654457092
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.0387319365907617,
+        "median": 0.03862164542078972,
+        "p10": 0.03807210549712181,
+        "p90": 0.0394735187292099,
+        "min": 0.03755839914083481,
+        "max": 0.06050274148583412
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.030550829011226903,
+        "median": 0.030487168580293655,
+        "p10": 0.030004305765032768,
+        "p90": 0.031053589656949043,
+        "min": 0.02968805655837059,
+        "max": 0.04783601313829422
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.5357295741554067,
+        "median": 2.535576581954956,
+        "p10": 2.4994187355041504,
+        "p90": 2.5711405277252197,
+        "min": 2.4638609886169434,
+        "max": 2.6137642860412598
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2139586336900741,
+        "median": 0.21440092670939498,
+        "p10": 0.19367329541376455,
+        "p90": 0.23393708522647855,
+        "min": 0.16876954432482325,
+        "max": 0.2716504065845613
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2711568448723865,
+        "median": 0.2715621590614319,
+        "p10": 0.24680477380752563,
+        "p90": 0.29424136877059937,
+        "min": 0.21684309840202332,
+        "max": 0.33872276544570923
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 4,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.028483319708279203,
+        "median": 0.028520368039608,
+        "p10": 0.026152485981583595,
+        "p90": 0.03075859509408474,
+        "min": 0.022848207503557205,
+        "max": 0.03385203331708908
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.038467926769947806,
+        "median": 0.03840075060725212,
+        "p10": 0.03779647871851921,
+        "p90": 0.03909767046570778,
+        "min": 0.03706515580415726,
+        "max": 0.05942681059241295
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03126693733286958,
+        "median": 0.031192708760499954,
+        "p10": 0.030772756785154343,
+        "p90": 0.03176436200737953,
+        "min": 0.030131641775369644,
+        "max": 0.04893556609749794
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.4607127806719613,
+        "median": 2.4609286785125732,
+        "p10": 2.4297356605529785,
+        "p90": 2.491650342941284,
+        "min": 2.3910672664642334,
+        "max": 2.5229408740997314
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.23155879251519776,
+        "median": 0.23145292237436296,
+        "p10": 0.21160665256633465,
+        "p90": 0.2514279948909352,
+        "min": 0.18531921126284218,
+        "max": 0.2764059250031545
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2848331970327041,
+        "median": 0.2852036952972412,
+        "p10": 0.26152485609054565,
+        "p90": 0.3075859546661377,
+        "min": 0.22848206758499146,
+        "max": 0.338520348072052
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 5,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.029151568784057592,
+        "median": 0.029211174696683884,
+        "p10": 0.02669394202530384,
+        "p90": 0.031643323600292206,
+        "min": 0.02383352816104889,
+        "max": 0.03517758473753929
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03822257868757769,
+        "median": 0.03815172240138054,
+        "p10": 0.03746037930250168,
+        "p90": 0.03888282552361488,
+        "min": 0.03677250072360039,
+        "max": 0.0620654858648777
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03186535749490522,
+        "median": 0.03180057555437088,
+        "p10": 0.031310196965932846,
+        "p90": 0.03237152844667435,
+        "min": 0.030742095783352852,
+        "max": 0.05165138095617294
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.3990357671465192,
+        "median": 2.3994908332824707,
+        "p10": 2.3704113960266113,
+        "p90": 2.4283287525177,
+        "min": 2.318751573562622,
+        "max": 2.452237844467163
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.24307318470794348,
+        "median": 0.24328004672680445,
+        "p10": 0.22244683310781385,
+        "p90": 0.26414703123536615,
+        "min": 0.19710190310658482,
+        "max": 0.29273282181517485
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2915156874085675,
+        "median": 0.29211175441741943,
+        "p10": 0.2669394314289093,
+        "p90": 0.31643325090408325,
+        "min": 0.2383352816104889,
+        "max": 0.3517758548259735
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 6,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.029475696228381965,
+        "median": 0.029452119022607803,
+        "p10": 0.027013011276721954,
+        "p90": 0.03196975216269493,
+        "min": 0.02394840493798256,
+        "max": 0.03570517152547836
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.038000670576295935,
+        "median": 0.0379159152507782,
+        "p10": 0.03730875998735428,
+        "p90": 0.03870402276515961,
+        "min": 0.03653710335493088,
+        "max": 0.05956951528787613
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03239467530941763,
+        "median": 0.032315608114004135,
+        "p10": 0.031878478825092316,
+        "p90": 0.032902516424655914,
+        "min": 0.0313391350209713,
+        "max": 0.05089974030852318
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.346159848846307,
+        "median": 2.345757246017456,
+        "p10": 2.3176047801971436,
+        "p90": 2.373770236968994,
+        "min": 2.2862489223480225,
+        "max": 2.405503273010254
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2513081963738388,
+        "median": 0.2506706782880534,
+        "p10": 0.22981666910077525,
+        "p90": 0.27313733765903414,
+        "min": 0.20331534569245757,
+        "max": 0.30237031230951444
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.29475696229634163,
+        "median": 0.29452118277549744,
+        "p10": 0.27013009786605835,
+        "p90": 0.3196975290775299,
+        "min": 0.239484041929245,
+        "max": 0.3570517301559448
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 7,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.029413865738305726,
+        "median": 0.02943756990134716,
+        "p10": 0.026928629726171494,
+        "p90": 0.0318564772605896,
+        "min": 0.022949814796447754,
+        "max": 0.03490978851914406
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.037787476920781014,
+        "median": 0.03772549331188202,
+        "p10": 0.037123195827007294,
+        "p90": 0.03843897581100464,
+        "min": 0.036313410848379135,
+        "max": 0.05887648090720177
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03296850803269058,
+        "median": 0.0328998789191246,
+        "p10": 0.032504040747880936,
+        "p90": 0.03344215080142021,
+        "min": 0.03191046044230461,
+        "max": 0.05127386376261711
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.2923586120124626,
+        "median": 2.293191432952881,
+        "p10": 2.2656474113464355,
+        "p90": 2.316471576690674,
+        "min": 2.2295451164245605,
+        "max": 2.349848508834839
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2566611542469021,
+        "median": 0.2570500449237592,
+        "p10": 0.2348314538745271,
+        "p90": 0.277620583994898,
+        "min": 0.19881290928806383,
+        "max": 0.30825779127181746
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.29413865729540334,
+        "median": 0.2943756878376007,
+        "p10": 0.26928630471229553,
+        "p90": 0.318564772605896,
+        "min": 0.22949814796447754,
+        "max": 0.34909787774086
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 8,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02941195072308809,
+        "median": 0.0293433777987957,
+        "p10": 0.026774486526846886,
+        "p90": 0.03215304762125015,
+        "min": 0.02434353530406952,
+        "max": 0.035289742052555084
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03757965090770681,
+        "median": 0.03749846667051315,
+        "p10": 0.036872029304504395,
+        "p90": 0.03826315328478813,
+        "min": 0.03560665622353554,
+        "max": 0.0610947459936142
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03338943083120995,
+        "median": 0.03329356014728546,
+        "p10": 0.03290765732526779,
+        "p90": 0.03389042243361473,
+        "min": 0.0323541983962059,
+        "max": 0.05416806414723396
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.2509933291363113,
+        "median": 2.2515859603881836,
+        "p10": 2.22399640083313,
+        "p90": 2.275428295135498,
+        "min": 2.189401388168335,
+        "max": 2.305671215057373
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2613714645555541,
+        "median": 0.26013724277836814,
+        "p10": 0.23720068207311812,
+        "p90": 0.28560307137878577,
+        "min": 0.2164833579200005,
+        "max": 0.31611819745589503
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2941195075001035,
+        "median": 0.2934337854385376,
+        "p10": 0.26774486899375916,
+        "p90": 0.32153046131134033,
+        "min": 0.2434353530406952,
+        "max": 0.35289740562438965
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 9,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.029369602922131033,
+        "median": 0.029506050050258636,
+        "p10": 0.026736367493867874,
+        "p90": 0.03187400475144386,
+        "min": 0.024326886981725693,
+        "max": 0.03462691232562065
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03738101942449057,
+        "median": 0.037306491285562515,
+        "p10": 0.03670897334814072,
+        "p90": 0.038065239787101746,
+        "min": 0.0360461100935936,
+        "max": 0.059518106281757355
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.033700042925462,
+        "median": 0.03362518176436424,
+        "p10": 0.03322732821106911,
+        "p90": 0.03420044481754303,
+        "min": 0.032789938151836395,
+        "max": 0.053496140986680984
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.21844190349098,
+        "median": 2.218533754348755,
+        "p10": 2.1972010135650635,
+        "p90": 2.239086627960205,
+        "min": 2.170261859893799,
+        "max": 2.2680256366729736
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2648143437486896,
+        "median": 0.2659743630265084,
+        "p10": 0.24020847579483484,
+        "p90": 0.2883157816732288,
+        "min": 0.21624054431051104,
+        "max": 0.31135818470425625
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.293696028720431,
+        "median": 0.29506051540374756,
+        "p10": 0.26736366748809814,
+        "p90": 0.31874004006385803,
+        "min": 0.24326887726783752,
+        "max": 0.3462691307067871
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 10,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02921919711873311,
+        "median": 0.02921346388757229,
+        "p10": 0.026726551353931427,
+        "p90": 0.0318441167473793,
+        "min": 0.02304244041442871,
+        "max": 0.03546559438109398
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03718134630001894,
+        "median": 0.03711129352450371,
+        "p10": 0.0365111418068409,
+        "p90": 0.03786785155534744,
+        "min": 0.03551289439201355,
+        "max": 0.05692090466618538
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03395876948948668,
+        "median": 0.03384909778833389,
+        "p10": 0.033481113612651825,
+        "p90": 0.034511830657720566,
+        "min": 0.03297670930624008,
+        "max": 0.053160108625888824
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.1898288342131287,
+        "median": 2.1902503967285156,
+        "p10": 2.166658878326416,
+        "p90": 2.209754228591919,
+        "min": 2.133134126663208,
+        "max": 2.246246814727783
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2669024994728592,
+        "median": 0.26692104202504097,
+        "p10": 0.24351803919760995,
+        "p90": 0.2905062879288338,
+        "min": 0.21082353921840663,
+        "max": 0.32797863460630716
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2921919710245453,
+        "median": 0.2921346426010132,
+        "p10": 0.2672654986381531,
+        "p90": 0.31844115257263184,
+        "min": 0.2304244041442871,
+        "max": 0.3546559512615204
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 11,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.029087852276548618,
+        "median": 0.029141994193196297,
+        "p10": 0.026311153545975685,
+        "p90": 0.03172118961811066,
+        "min": 0.022832542657852173,
+        "max": 0.03476301208138466
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.037001661574389756,
+        "median": 0.036925382912158966,
+        "p10": 0.036324240267276764,
+        "p90": 0.03768801689147949,
+        "min": 0.035535771399736404,
+        "max": 0.05925174430012703
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.034157232558276476,
+        "median": 0.034076884388923645,
+        "p10": 0.03368998318910599,
+        "p90": 0.03467820584774017,
+        "min": 0.033295582979917526,
+        "max": 0.054526567459106445
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.166526175346695,
+        "median": 2.1666812896728516,
+        "p10": 2.145360231399536,
+        "p90": 2.187299966812134,
+        "min": 2.1128623485565186,
+        "max": 2.209562301635742
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.26856418943109284,
+        "median": 0.26939131400067495,
+        "p10": 0.24232693672247413,
+        "p90": 0.29319214193259685,
+        "min": 0.20705289339218616,
+        "max": 0.3214908101792878
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.29087852262148334,
+        "median": 0.29141995310783386,
+        "p10": 0.26311153173446655,
+        "p90": 0.31721189618110657,
+        "min": 0.22832542657852173,
+        "max": 0.347630113363266
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 12,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02876433525077936,
+        "median": 0.02881578914821148,
+        "p10": 0.026186849921941757,
+        "p90": 0.03139828145503998,
+        "min": 0.023063501343131065,
+        "max": 0.0345749668776989
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03680737461863445,
+        "median": 0.03675523027777672,
+        "p10": 0.036123890429735184,
+        "p90": 0.03748895600438118,
+        "min": 0.03536040708422661,
+        "max": 0.05817808583378792
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03430931200625516,
+        "median": 0.034221965819597244,
+        "p10": 0.03380589187145233,
+        "p90": 0.034816570580005646,
+        "min": 0.03333645313978195,
+        "max": 0.05373982712626457
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.145588109072517,
+        "median": 2.1459577083587646,
+        "p10": 2.122232675552368,
+        "p90": 2.1677658557891846,
+        "min": 2.084601402282715,
+        "max": 2.2068562507629395
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2681514253644909,
+        "median": 0.26807472433641305,
+        "p10": 0.24461015445239023,
+        "p90": 0.2933004054723736,
+        "min": 0.21331604149641745,
+        "max": 0.32862585698142155
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2876433518003015,
+        "median": 0.2881578803062439,
+        "p10": 0.26186850666999817,
+        "p90": 0.3139828145503998,
+        "min": 0.23063501715660095,
+        "max": 0.3457496762275696
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 13,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.028453630706717987,
+        "median": 0.02844017744064331,
+        "p10": 0.025953536853194237,
+        "p90": 0.03104754351079464,
+        "min": 0.02240237221121788,
+        "max": 0.034728001803159714
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03661976445372365,
+        "median": 0.0365428552031517,
+        "p10": 0.035926055163145065,
+        "p90": 0.037323951721191406,
+        "min": 0.03516949340701103,
+        "max": 0.05635278299450874
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03476174845039343,
+        "median": 0.03469519317150116,
+        "p10": 0.03418939560651779,
+        "p90": 0.03534763306379318,
+        "min": 0.03349399194121361,
+        "max": 0.05467353016138077
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.1069793953615075,
+        "median": 2.107630729675293,
+        "p10": 2.080005168914795,
+        "p90": 2.1327126026153564,
+        "min": 2.0560238361358643,
+        "max": 2.1733999252319336
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.27013654175370555,
+        "median": 0.26999782838683317,
+        "p10": 0.24478509959511904,
+        "p90": 0.2960418883593726,
+        "min": 0.21260793271248635,
+        "max": 0.3304318615484906
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2845363074491004,
+        "median": 0.2844017744064331,
+        "p10": 0.25953537225723267,
+        "p90": 0.3104754388332367,
+        "min": 0.2240237295627594,
+        "max": 0.34728002548217773
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 14,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.028179455116516403,
+        "median": 0.028202727437019348,
+        "p10": 0.025508295744657516,
+        "p90": 0.030728640034794807,
+        "min": 0.022280417382717133,
+        "max": 0.03536984324455261
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03642696282442878,
+        "median": 0.03633946552872658,
+        "p10": 0.03574729338288307,
+        "p90": 0.037182580679655075,
+        "min": 0.0348864383995533,
+        "max": 0.05741947144269943
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03513194428396826,
+        "median": 0.03504789248108864,
+        "p10": 0.034603897482156754,
+        "p90": 0.03567952662706375,
+        "min": 0.033988963812589645,
+        "max": 0.05481535568833351
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.0736906288050805,
+        "median": 2.074279546737671,
+        "p10": 2.051872730255127,
+        "p90": 2.09442400932312,
+        "min": 2.0088539123535156,
+        "max": 2.1185595989227295
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2718151949213543,
+        "median": 0.2722059108119348,
+        "p10": 0.2452206910883577,
+        "p90": 0.29712713790933265,
+        "min": 0.2123000007205562,
+        "max": 0.33863836342434767
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.28179455126533987,
+        "median": 0.2820272743701935,
+        "p10": 0.25508296489715576,
+        "p90": 0.30728641152381897,
+        "min": 0.22280417382717133,
+        "max": 0.3536984324455261
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 15,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.027965197436699347,
+        "median": 0.027924155816435814,
+        "p10": 0.025348614901304245,
+        "p90": 0.030667871236801147,
+        "min": 0.021339677274227142,
+        "max": 0.03311143070459366
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.036257571288767984,
+        "median": 0.03617697209119797,
+        "p10": 0.03560927137732506,
+        "p90": 0.036901965737342834,
+        "min": 0.03491726145148277,
+        "max": 0.057288773357868195
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035301220867814134,
+        "median": 0.035221826285123825,
+        "p10": 0.03481539338827133,
+        "p90": 0.03577519208192825,
+        "min": 0.034356504678726196,
+        "max": 0.05555487051606178
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.0541742164547703,
+        "median": 2.0546820163726807,
+        "p10": 2.0290496349334717,
+        "p90": 2.0759634971618652,
+        "min": 2.0073604583740234,
+        "max": 2.111987829208374
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.27229767697128354,
+        "median": 0.27244800176846834,
+        "p10": 0.24677995013041362,
+        "p90": 0.2999846557043019,
+        "min": 0.20622060727851227,
+        "max": 0.3250109559170358
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2796519746299551,
+        "median": 0.27924156188964844,
+        "p10": 0.25348615646362305,
+        "p90": 0.3066787123680115,
+        "min": 0.21339677274227142,
+        "max": 0.3311142921447754
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 16,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.027677849054086108,
+        "median": 0.02765865996479988,
+        "p10": 0.02475087344646454,
+        "p90": 0.030552834272384644,
+        "min": 0.02162003144621849,
+        "max": 0.034345127642154694
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.036062773905631874,
+        "median": 0.03601576387882233,
+        "p10": 0.03539885953068733,
+        "p90": 0.03668941929936409,
+        "min": 0.034616440534591675,
+        "max": 0.05494588986039162
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03539517396638373,
+        "median": 0.03530755266547203,
+        "p10": 0.034912772476673126,
+        "p90": 0.03589467704296112,
+        "min": 0.034315451979637146,
+        "max": 0.05493255704641342
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.0377499265831056,
+        "median": 2.038348436355591,
+        "p10": 2.015643358230591,
+        "p90": 2.059924840927124,
+        "min": 1.983023762702942,
+        "max": 2.0905730724334717
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.27168642985373426,
+        "median": 0.27102302299477155,
+        "p10": 0.2428924101720782,
+        "p90": 0.30080055000463246,
+        "min": 0.2129211424781835,
+        "max": 0.34170009797472106
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2767784907286908,
+        "median": 0.2765865921974182,
+        "p10": 0.24750873446464539,
+        "p90": 0.30552834272384644,
+        "min": 0.2162003219127655,
+        "max": 0.34345126152038574
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 17,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02738898537051277,
+        "median": 0.027455976232886314,
+        "p10": 0.024782411754131317,
+        "p90": 0.03004852868616581,
+        "min": 0.020728059113025665,
+        "max": 0.03297452628612518
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035892927596549024,
+        "median": 0.03584083542227745,
+        "p10": 0.035150106996297836,
+        "p90": 0.036556173115968704,
+        "min": 0.03452907130122185,
+        "max": 0.05848536267876625
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035424179671441805,
+        "median": 0.03534439578652382,
+        "p10": 0.0349046066403389,
+        "p90": 0.03592199087142944,
+        "min": 0.034230783581733704,
+        "max": 0.0569009967148304
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.026430154247444,
+        "median": 2.026608943939209,
+        "p10": 2.0011017322540283,
+        "p90": 2.049830675125122,
+        "min": 1.969191074371338,
+        "max": 2.0746188163757324
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2703550303508592,
+        "median": 0.2706701664322938,
+        "p10": 0.24446940054826136,
+        "p90": 0.2963970773418317,
+        "min": 0.20751253683363546,
+        "max": 0.32386402396967257
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.27388985447522973,
+        "median": 0.27455976605415344,
+        "p10": 0.24782411754131317,
+        "p90": 0.3004852831363678,
+        "min": 0.20728059113025665,
+        "max": 0.32974526286125183
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 18,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02716044734443436,
+        "median": 0.027245191857218742,
+        "p10": 0.024340568110346794,
+        "p90": 0.02982555702328682,
+        "min": 0.01995082199573517,
+        "max": 0.034352075308561325
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03570259219082464,
+        "median": 0.03566829115152359,
+        "p10": 0.03504369407892227,
+        "p90": 0.03632038086652756,
+        "min": 0.03414054587483406,
+        "max": 0.05755322426557541
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035467592902293725,
+        "median": 0.035385098308324814,
+        "p10": 0.03495635837316513,
+        "p90": 0.035973794758319855,
+        "min": 0.034479014575481415,
+        "max": 0.05696502700448036
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.013236682354903,
+        "median": 2.0137407779693604,
+        "p10": 1.9898426532745361,
+        "p90": 2.0344598293304443,
+        "min": 1.9566301107406616,
+        "max": 2.0638222694396973
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2698558463892275,
+        "median": 0.2711073005027052,
+        "p10": 0.24026991802621972,
+        "p90": 0.2972569240255934,
+        "min": 0.19951720294356412,
+        "max": 0.3418455007465758
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2716044740015719,
+        "median": 0.27245190739631653,
+        "p10": 0.24340568482875824,
+        "p90": 0.2982555627822876,
+        "min": 0.19950821995735168,
+        "max": 0.34352076053619385
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 19,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.026957430324258926,
+        "median": 0.0270494744181633,
+        "p10": 0.02419428527355194,
+        "p90": 0.02961304597556591,
+        "min": 0.019444946199655533,
+        "max": 0.03278667852282524
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03552936502740163,
+        "median": 0.035472460091114044,
+        "p10": 0.03482456132769585,
+        "p90": 0.0361846387386322,
+        "min": 0.03407207131385803,
+        "max": 0.05375618487596512
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03548122733330526,
+        "median": 0.03537975624203682,
+        "p10": 0.03497319296002388,
+        "p90": 0.03603188693523407,
+        "min": 0.03455469012260437,
+        "max": 0.05435021221637726
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 2.0027341932809652,
+        "median": 2.003906726837158,
+        "p10": 1.9797990322113037,
+        "p90": 2.0245003700256348,
+        "min": 1.9315305948257446,
+        "max": 2.0477678775787354
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2692375744650529,
+        "median": 0.269801656034971,
+        "p10": 0.24093182579349742,
+        "p90": 0.29535400676566737,
+        "min": 0.1938600245655113,
+        "max": 0.3301440055755723
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.269574303411636,
+        "median": 0.2704947590827942,
+        "p10": 0.2419428527355194,
+        "p90": 0.2961304485797882,
+        "min": 0.19444945454597473,
+        "max": 0.327866792678833
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 20,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.026624036552149708,
+        "median": 0.026515107601881027,
+        "p10": 0.02387310564517975,
+        "p90": 0.02944755367934704,
+        "min": 0.020684214308857918,
+        "max": 0.03343607112765312
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03536148051253888,
+        "median": 0.035307686775922775,
+        "p10": 0.0347195565700531,
+        "p90": 0.036018576472997665,
+        "min": 0.033777859061956406,
+        "max": 0.05402948334813118
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035475061883946425,
+        "median": 0.03538930043578148,
+        "p10": 0.03492221608757973,
+        "p90": 0.036093875765800476,
+        "min": 0.034419551491737366,
+        "max": 0.05424626171588898
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.993601339805026,
+        "median": 1.9939786195755005,
+        "p10": 1.96891450881958,
+        "p90": 2.019808053970337,
+        "min": 1.9230166673660278,
+        "max": 2.041787624359131
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.26712920553542285,
+        "median": 0.26623936046943864,
+        "p10": 0.2395496198758024,
+        "p90": 0.29643065550453895,
+        "min": 0.20557122338453337,
+        "max": 0.338980953551468
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2662403651646205,
+        "median": 0.26515108346939087,
+        "p10": 0.23873105645179749,
+        "p90": 0.2944755256175995,
+        "min": 0.20684213936328888,
+        "max": 0.3343607187271118
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 21,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.026327013077230014,
+        "median": 0.026288658380508423,
+        "p10": 0.023879490792751312,
+        "p90": 0.02900531515479088,
+        "min": 0.01795010268688202,
+        "max": 0.03164622560143471
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035184190278293705,
+        "median": 0.03511863574385643,
+        "p10": 0.03443284332752228,
+        "p90": 0.0358482301235199,
+        "min": 0.03344564884901047,
+        "max": 0.05484674125909805
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03544050777534477,
+        "median": 0.035352494567632675,
+        "p10": 0.03489849343895912,
+        "p90": 0.03598693758249283,
+        "min": 0.03434515744447708,
+        "max": 0.05519264191389084
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.9855248170740465,
+        "median": 1.9863241910934448,
+        "p10": 1.959956407546997,
+        "p90": 2.0094661712646484,
+        "min": 1.9291096925735474,
+        "max": 2.0336716175079346
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.265235091265282,
+        "median": 0.2647825017142799,
+        "p10": 0.24008528214273528,
+        "p90": 0.2926258305940679,
+        "min": 0.18076342836132123,
+        "max": 0.3206470950447097
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2632701303277697,
+        "median": 0.26288658380508423,
+        "p10": 0.23879490792751312,
+        "p90": 0.2900531589984894,
+        "min": 0.1795010268688202,
+        "max": 0.3164622485637665
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 22,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02600255816110543,
+        "median": 0.02596805803477764,
+        "p10": 0.023304900154471397,
+        "p90": 0.02873067371547222,
+        "min": 0.01868877001106739,
+        "max": 0.0361243411898613
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035019629567611114,
+        "median": 0.03494958579540253,
+        "p10": 0.03431611880660057,
+        "p90": 0.035717643797397614,
+        "min": 0.03325805813074112,
+        "max": 0.0533994622528553
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03544814687441377,
+        "median": 0.035386499017477036,
+        "p10": 0.03489968180656433,
+        "p90": 0.03594408184289932,
+        "min": 0.03437909483909607,
+        "max": 0.05415922403335571
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.9758386105048555,
+        "median": 1.9748996496200562,
+        "p10": 1.9503192901611328,
+        "p90": 2.003178119659424,
+        "min": 1.9058741331100464,
+        "max": 2.0355656147003174
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2632192330978358,
+        "median": 0.26260612073955236,
+        "p10": 0.23569246476150738,
+        "p90": 0.29194229391245585,
+        "min": 0.19118580159726645,
+        "max": 0.36638315925325576
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2600255815922713,
+        "median": 0.2596805691719055,
+        "p10": 0.23304900527000427,
+        "p90": 0.2873067259788513,
+        "min": 0.1868876963853836,
+        "max": 0.36124342679977417
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 23,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02569886620054726,
+        "median": 0.025639552623033524,
+        "p10": 0.023005615919828415,
+        "p90": 0.028360122814774513,
+        "min": 0.01754915341734886,
+        "max": 0.031852856278419495
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.034839759397656975,
+        "median": 0.03479185327887535,
+        "p10": 0.0341244600713253,
+        "p90": 0.03553146496415138,
+        "min": 0.0334382988512516,
+        "max": 0.05452088266611099
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03533903130588411,
+        "median": 0.03524182736873627,
+        "p10": 0.03482338413596153,
+        "p90": 0.035910025238990784,
+        "min": 0.034184906631708145,
+        "max": 0.053763240575790405
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.9717307443378351,
+        "median": 1.9712097644805908,
+        "p10": 1.9445222616195679,
+        "p90": 1.9986509084701538,
+        "min": 1.8948951959609985,
+        "max": 2.028184413909912
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2606981682231953,
+        "median": 0.2599030595870388,
+        "p10": 0.23298038270552884,
+        "p90": 0.28850330746005265,
+        "min": 0.1794710595015475,
+        "max": 0.31589294659841916
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.2569886617550329,
+        "median": 0.25639551877975464,
+        "p10": 0.23005616664886475,
+        "p90": 0.28360122442245483,
+        "min": 0.1754915416240692,
+        "max": 0.31852856278419495
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 24,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.025408950776738277,
+        "median": 0.025374528020620346,
+        "p10": 0.02251775562763214,
+        "p90": 0.028094464913010597,
+        "min": 0.017117006704211235,
+        "max": 0.031802836805582047
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.034655518009632576,
+        "median": 0.03461667522788048,
+        "p10": 0.033931706100702286,
+        "p90": 0.03530610725283623,
+        "min": 0.0331808365881443,
+        "max": 0.05480035021901131
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03525643548419496,
+        "median": 0.035185880959033966,
+        "p10": 0.03469543904066086,
+        "p90": 0.035792842507362366,
+        "min": 0.03403029590845108,
+        "max": 0.05410178005695343
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.965875097483146,
+        "median": 1.9665192365646362,
+        "p10": 1.9399231672286987,
+        "p90": 1.9894062280654907,
+        "min": 1.8873196840286255,
+        "max": 2.0258243083953857
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.25852404937480095,
+        "median": 0.25820698443663676,
+        "p10": 0.23004331526250957,
+        "p90": 0.28792689121028686,
+        "min": 0.17606884111767343,
+        "max": 0.3240309085137836
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.25408950836217703,
+        "median": 0.25374528765678406,
+        "p10": 0.2251775562763214,
+        "p90": 0.2809446454048157,
+        "min": 0.17117007076740265,
+        "max": 0.31802836060523987
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 25,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.025192100586009628,
+        "median": 0.025316745042800903,
+        "p10": 0.022203896194696426,
+        "p90": 0.027941269800066948,
+        "min": 0.01895422860980034,
+        "max": 0.03072010539472103
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03446900906557796,
+        "median": 0.03441194072365761,
+        "p10": 0.03378920257091522,
+        "p90": 0.03515036031603813,
+        "min": 0.032736316323280334,
+        "max": 0.053081199526786804
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03523291170972736,
+        "median": 0.03514474257826805,
+        "p10": 0.034687161445617676,
+        "p90": 0.03575519472360611,
+        "min": 0.03407875820994377,
+        "max": 0.05424021929502487
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.9566840616594843,
+        "median": 1.9574886560440063,
+        "p10": 1.929322600364685,
+        "p90": 1.9828153848648071,
+        "min": 1.8005292415618896,
+        "max": 2.0161662101745605
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2575303947340714,
+        "median": 0.25808291975981396,
+        "p10": 0.22607524660538408,
+        "p90": 0.2850526697646348,
+        "min": 0.1938581505197493,
+        "max": 0.31919487570880783
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.25192100570983245,
+        "median": 0.25316745042800903,
+        "p10": 0.22203895449638367,
+        "p90": 0.2794126868247986,
+        "min": 0.18954229354858398,
+        "max": 0.3072010576725006
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 26,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024889986223282933,
+        "median": 0.024809909984469414,
+        "p10": 0.022068090736865997,
+        "p90": 0.027557164430618286,
+        "min": 0.017699915915727615,
+        "max": 0.031581610441207886
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03428499279152446,
+        "median": 0.034239161759614944,
+        "p10": 0.033571939915418625,
+        "p90": 0.03490028902888298,
+        "min": 0.032842278480529785,
+        "max": 0.05350995063781738
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.035323183532772945,
+        "median": 0.03524797037243843,
+        "p10": 0.03474068269133568,
+        "p90": 0.03584859147667885,
+        "min": 0.0341765470802784,
+        "max": 0.05524519085884094
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.9412597598147994,
+        "median": 1.9436306953430176,
+        "p10": 1.9155850410461426,
+        "p90": 1.9642616510391235,
+        "min": 1.8349438905715942,
+        "max": 1.9985246658325195
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2564681974849634,
+        "median": 0.2556365431028216,
+        "p10": 0.22747287762888418,
+        "p90": 0.2847212226536298,
+        "min": 0.18115623815615425,
+        "max": 0.32605750438144293
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.24889986239561512,
+        "median": 0.24809910356998444,
+        "p10": 0.22068090736865997,
+        "p90": 0.27557164430618286,
+        "min": 0.17699915170669556,
+        "max": 0.31581610441207886
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 27,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.02471579399992939,
+        "median": 0.024688567966222763,
+        "p10": 0.02189740352332592,
+        "p90": 0.0274769626557827,
+        "min": 0.01824185624718666,
+        "max": 0.03182655945420265
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03413201700113401,
+        "median": 0.034094274044036865,
+        "p10": 0.03339776024222374,
+        "p90": 0.034826479852199554,
+        "min": 0.03269145265221596,
+        "max": 0.05202265456318855
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03555188660486406,
+        "median": 0.03547378256917,
+        "p10": 0.034967463463544846,
+        "p90": 0.03610788285732269,
+        "min": 0.03429142013192177,
+        "max": 0.0548216849565506
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.9201613039529624,
+        "median": 1.9205913543701172,
+        "p10": 1.8936264514923096,
+        "p90": 1.9454238414764404,
+        "min": 1.8631256818771362,
+        "max": 1.9802236557006836
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.25746459769373636,
+        "median": 0.25770065171407175,
+        "p10": 0.22729530646376545,
+        "p90": 0.2867744508546016,
+        "min": 0.18750913481209458,
+        "max": 0.33318186955982343
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.24715794001807687,
+        "median": 0.24688568711280823,
+        "p10": 0.2189740389585495,
+        "p90": 0.2747696340084076,
+        "min": 0.182418555021286,
+        "max": 0.3182655870914459
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 28,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024402918989042274,
+        "median": 0.024255622178316116,
+        "p10": 0.021497011184692383,
+        "p90": 0.027486270293593407,
+        "min": 0.018164729699492455,
+        "max": 0.030965741723775864
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.033919838246177225,
+        "median": 0.0338689349591732,
+        "p10": 0.033214788883924484,
+        "p90": 0.03455781564116478,
+        "min": 0.032474976032972336,
+        "max": 0.05375942960381508
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03568834874685071,
+        "median": 0.035621464252471924,
+        "p10": 0.03507070243358612,
+        "p90": 0.03626258671283722,
+        "min": 0.034586772322654724,
+        "max": 0.055578336119651794
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.9008722673945067,
+        "median": 1.9019135236740112,
+        "p10": 1.8760255575180054,
+        "p90": 1.9267445802688599,
+        "min": 1.823299765586853,
+        "max": 1.951491117477417
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2567797760588744,
+        "median": 0.2557828170263619,
+        "p10": 0.22622037280781146,
+        "p90": 0.28945744731757295,
+        "min": 0.19052010477863413,
+        "max": 0.32761713345494037
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.24402918990920572,
+        "median": 0.24255621433258057,
+        "p10": 0.21497011184692383,
+        "p90": 0.27486270666122437,
+        "min": 0.18164730072021484,
+        "max": 0.30965742468833923
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 29,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024180948546453685,
+        "median": 0.02420724555850029,
+        "p10": 0.021237270906567574,
+        "p90": 0.026874078437685966,
+        "min": 0.017338767647743225,
+        "max": 0.03223597630858421
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03373576385133407,
+        "median": 0.03367295116186142,
+        "p10": 0.03302762284874916,
+        "p90": 0.03437447175383568,
+        "min": 0.032330479472875595,
+        "max": 0.055578287690877914
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03585866265812842,
+        "median": 0.03577962517738342,
+        "p10": 0.03525976836681366,
+        "p90": 0.03640291467308998,
+        "min": 0.03475996106863022,
+        "max": 0.05756544694304466
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.8815578320447137,
+        "median": 1.882629156112671,
+        "p10": 1.8547074794769287,
+        "p90": 1.9059396982192993,
+        "min": 1.8202646970748901,
+        "max": 1.94545578956604
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2570521768534904,
+        "median": 0.25689936825516857,
+        "p10": 0.22548963492973123,
+        "p90": 0.2863485077862636,
+        "min": 0.18373240550916958,
+        "max": 0.33633847806026035
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.24180948568993255,
+        "median": 0.2420724630355835,
+        "p10": 0.21237270534038544,
+        "p90": 0.26874077320098877,
+        "min": 0.17338767647743225,
+        "max": 0.32235977053642273
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "epoch": 30,
+      "successful_update_receipts": 595,
+      "hidden_cosine": {
+        "n": 595,
+        "mean": 0.024017129418980175,
+        "median": 0.02407997101545334,
+        "p10": 0.02102060429751873,
+        "p90": 0.026826640591025352,
+        "min": 0.01757088303565979,
+        "max": 0.030342910438776016
+      },
+      "defined_cosines": 595,
+      "negative_cosines": 0,
+      "zero_cosines": 0,
+      "undefined_cosines": 0,
+      "primary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.03352801296390405,
+        "median": 0.033456575125455856,
+        "p10": 0.032823190093040466,
+        "p90": 0.03424796462059021,
+        "min": 0.032061900943517685,
+        "max": 0.054313626140356064
+      },
+      "auxiliary_hidden_gradient_norm": {
+        "n": 595,
+        "mean": 0.0359041388983987,
+        "median": 0.03579700365662575,
+        "p10": 0.035339538007974625,
+        "p90": 0.03652244433760643,
+        "min": 0.03477095067501068,
+        "max": 0.05724191665649414
+      },
+      "magnitude_ratio": {
+        "n": 595,
+        "mean": 1.8676240115606484,
+        "median": 1.8681857585906982,
+        "p10": 1.8404368162155151,
+        "p90": 1.8938971757888794,
+        "min": 1.8080867528915405,
+        "max": 1.921791672706604
+      },
+      "weighted_auxiliary_over_primary_norm": {
+        "n": 595,
+        "mean": 0.2572077704249913,
+        "median": 0.25732444991727293,
+        "p10": 0.22541230694696554,
+        "p90": 0.28753808268670794,
+        "min": 0.18747457718342475,
+        "max": 0.32304178264300204
+      },
+      "lambda": {
+        "n": 595,
+        "mean": 0.24017129365135642,
+        "median": 0.2407997101545334,
+        "p10": 0.2102060467004776,
+        "p90": 0.2682664096355438,
+        "min": 0.1757088303565979,
+        "max": 0.30342909693717957
+      },
+      "constant_lambda": null,
+      "zero_weight_reasons": {},
+      "cap_eligible": 595,
+      "cap_bound": 0,
+      "positive_cosines": 595,
+      "v2_saturation": 0,
+      "fp16_loss_scales": [
+        128.0
+      ],
+      "global_clip_bound_updates": 595
+    }
+  ],
+  "arm_summary": [
+    {
+      "arm": "standard_mtp",
+      "validation_points": 31,
+      "log_error": null,
+      "failures": [],
+      "controller_all_observed_updates": {
+        "arm": "standard_mtp",
+        "epoch": null,
+        "successful_update_receipts": 17850,
+        "hidden_cosine": {},
+        "defined_cosines": null,
+        "negative_cosines": null,
+        "zero_cosines": null,
+        "undefined_cosines": null,
+        "primary_hidden_gradient_norm": {},
+        "auxiliary_hidden_gradient_norm": {},
+        "magnitude_ratio": {},
+        "weighted_auxiliary_over_primary_norm": {},
+        "lambda": {},
+        "constant_lambda": 0.5,
+        "zero_weight_reasons": {},
+        "cap_eligible": null,
+        "cap_bound": null,
+        "positive_cosines": null,
+        "v2_saturation": null,
+        "fp16_loss_scales": [
+          128
+        ],
+        "global_clip_bound_updates": 17850
+      },
+      "checkpoint_provenance": {
+        "kernel_version": "evidence-lane-a/aie417-p2-007d-seed-502-standard-mtp/1",
+        "terminal": "exploratory/standard_mtp/checkpoint.pt",
+        "terminal_recovery": "exploratory/standard_mtp/recovery/update-000017850.pt",
+        "recovery_paths": [
+          "exploratory/standard_mtp/recovery/update-000017255.pt",
+          "exploratory/standard_mtp/recovery/update-000017850.pt"
+        ],
+        "all_output_paths": [
+          "exploratory/bootstrap.json",
+          "exploratory/bootstrap.log",
+          "exploratory/driver.log",
+          "exploratory/matched_initial.json",
+          "exploratory/runtime.json",
+          "exploratory/standard_mtp/checkpoint.pt",
+          "exploratory/standard_mtp/events.jsonl",
+          "exploratory/standard_mtp/metrics.json",
+          "exploratory/standard_mtp/recovery/update-000017255.pt",
+          "exploratory/standard_mtp/recovery/update-000017850.pt"
+        ],
+        "model_weights_downloaded": false,
+        "observed_utc": "2026-12-18T19:59:56.206308+00:00"
+      }
+    },
+    {
+      "arm": "ga_mtp_v1",
+      "validation_points": 31,
+      "log_error": null,
+      "failures": [],
+      "controller_all_observed_updates": {
+        "arm": "ga_mtp_v1",
+        "epoch": null,
+        "successful_update_receipts": 17850,
+        "hidden_cosine": {
+          "n": 17850,
+          "mean": 0.025877194732656025,
+          "median": 0.026193936355412006,
+          "p10": 0.022197404876351357,
+          "p90": 0.029649579897522926,
+          "min": -0.0014709278475493193,
+          "max": 0.034973494708538055
+        },
+        "defined_cosines": 17850,
+        "negative_cosines": 3,
+        "zero_cosines": 0,
+        "undefined_cosines": 0,
+        "primary_hidden_gradient_norm": {
+          "n": 17850,
+          "mean": 0.03532993560369943,
+          "median": 0.03515165112912655,
+          "p10": 0.032683245837688446,
+          "p90": 0.03821737691760063,
+          "min": 0.030714713037014008,
+          "max": 0.0612696036696434
+        },
+        "auxiliary_hidden_gradient_norm": {
+          "n": 17850,
+          "mean": 0.04180707128786323,
+          "median": 0.0431702584028244,
+          "p10": 0.03412499651312828,
+          "p90": 0.046951454132795334,
+          "min": 0.02916182577610016,
+          "max": 0.08109673112630844
+        },
+        "magnitude_ratio": {
+          "n": 17850,
+          "mean": 1.7267785819371542,
+          "median": 1.6273967027664185,
+          "p10": 1.3997968435287476,
+          "p90": 2.237039089202881,
+          "min": 1.1003128290176392,
+          "max": 2.69693660736084
+        },
+        "weighted_auxiliary_over_primary_norm": {
+          "n": 17850,
+          "mean": 0.015375497451567119,
+          "median": 0.015686105978671455,
+          "p10": 0.012531108873044134,
+          "p90": 0.018237831526151348,
+          "min": 0.0,
+          "max": 0.023408177964239572
+        },
+        "lambda": {
+          "n": 17850,
+          "mean": 0.012938673798049392,
+          "median": 0.013096968177706003,
+          "p10": 0.011098702438175678,
+          "p90": 0.014824789948761463,
+          "min": 0.0,
+          "max": 0.017486747354269028
+        },
+        "constant_lambda": null,
+        "zero_weight_reasons": {
+          "nonpositive_cosine": 3
+        },
+        "cap_eligible": 17850,
+        "cap_bound": 0,
+        "positive_cosines": 17847,
+        "v2_saturation": null,
+        "fp16_loss_scales": [
+          128
+        ],
+        "global_clip_bound_updates": 17850
+      },
+      "checkpoint_provenance": {
+        "kernel_version": "evidence-lane-a/aie417-p2-007d-seed-502-ga-mtp-v1/1",
+        "terminal": "exploratory/ga_mtp_v1/checkpoint.pt",
+        "terminal_recovery": "exploratory/ga_mtp_v1/recovery/update-000017850.pt",
+        "recovery_paths": [
+          "exploratory/ga_mtp_v1/recovery/update-000017255.pt",
+          "exploratory/ga_mtp_v1/recovery/update-000017850.pt"
+        ],
+        "all_output_paths": [
+          "exploratory/bootstrap.json",
+          "exploratory/bootstrap.log",
+          "exploratory/driver.log",
+          "exploratory/ga_mtp_v1/checkpoint.pt",
+          "exploratory/ga_mtp_v1/events.jsonl",
+          "exploratory/ga_mtp_v1/metrics.json",
+          "exploratory/ga_mtp_v1/recovery/update-000017255.pt",
+          "exploratory/ga_mtp_v1/recovery/update-000017850.pt",
+          "exploratory/matched_initial.json",
+          "exploratory/runtime.json"
+        ],
+        "model_weights_downloaded": false,
+        "observed_utc": "2026-12-18T22:46:31.328726+00:00"
+      }
+    },
+    {
+      "arm": "calibrated_ga_mtp_v2",
+      "validation_points": 31,
+      "log_error": null,
+      "failures": [],
+      "controller_all_observed_updates": {
+        "arm": "calibrated_ga_mtp_v2",
+        "epoch": null,
+        "successful_update_receipts": 17850,
+        "hidden_cosine": {
+          "n": 17850,
+          "mean": 0.026731231496517717,
+          "median": 0.027037866413593292,
+          "p10": 0.02288885973393917,
+          "p90": 0.030540183186531067,
+          "min": -0.00029763951897621155,
+          "max": 0.0361243411898613
+        },
+        "defined_cosines": 17850,
+        "negative_cosines": 2,
+        "zero_cosines": 0,
+        "undefined_cosines": 0,
+        "primary_hidden_gradient_norm": {
+          "n": 17850,
+          "mean": 0.036245474334524456,
+          "median": 0.036139244213700294,
+          "p10": 0.033932171761989594,
+          "p90": 0.03864378109574318,
+          "min": 0.032061900943517685,
+          "max": 0.0620654858648777
+        },
+        "auxiliary_hidden_gradient_norm": {
+          "n": 17850,
+          "mean": 0.034151953773818265,
+          "median": 0.03493163920938969,
+          "p10": 0.03090619295835495,
+          "p90": 0.035851381719112396,
+          "min": 0.02738012932240963,
+          "max": 0.05756544694304466
+        },
+        "magnitude_ratio": {
+          "n": 17850,
+          "mean": 2.135217579466288,
+          "median": 2.0477864742279053,
+          "p10": 1.9099572896957397,
+          "p90": 2.4951393604278564,
+          "min": 1.8005292415618896,
+          "max": 2.9000885486602783
+        },
+        "weighted_auxiliary_over_primary_norm": {
+          "n": 17850,
+          "mean": 0.2529170044036478,
+          "median": 0.2583807157672758,
+          "p10": 0.2151491115246523,
+          "p90": 0.289334872992295,
+          "min": 0.0,
+          "max": 0.36638315925325576
+        },
+        "lambda": {
+          "n": 17850,
+          "mean": 0.26731258355842186,
+          "median": 0.2703786641359329,
+          "p10": 0.228888601064682,
+          "p90": 0.30540183186531067,
+          "min": 0.0,
+          "max": 0.36124342679977417
+        },
+        "constant_lambda": null,
+        "zero_weight_reasons": {
+          "nonpositive_cosine": 2
+        },
+        "cap_eligible": 17850,
+        "cap_bound": 0,
+        "positive_cosines": 17848,
+        "v2_saturation": 0,
+        "fp16_loss_scales": [
+          128
+        ],
+        "global_clip_bound_updates": 17850
+      },
+      "checkpoint_provenance": {
+        "kernel_version": "evidence-lane-a/aie417-p2-007d-seed-502-calibrated-ga-mtp-v2/1",
+        "terminal": "exploratory/calibrated_ga_mtp_v2/checkpoint.pt",
+        "terminal_recovery": "exploratory/calibrated_ga_mtp_v2/recovery/update-000017850.pt",
+        "recovery_paths": [
+          "exploratory/calibrated_ga_mtp_v2/recovery/update-000017255.pt",
+          "exploratory/calibrated_ga_mtp_v2/recovery/update-000017850.pt"
+        ],
+        "all_output_paths": [
+          "exploratory/bootstrap.json",
+          "exploratory/bootstrap.log",
+          "exploratory/calibrated_ga_mtp_v2/checkpoint.pt",
+          "exploratory/calibrated_ga_mtp_v2/events.jsonl",
+          "exploratory/calibrated_ga_mtp_v2/metrics.json",
+          "exploratory/calibrated_ga_mtp_v2/recovery/update-000017255.pt",
+          "exploratory/calibrated_ga_mtp_v2/recovery/update-000017850.pt",
+          "exploratory/driver.log",
+          "exploratory/matched_initial.json",
+          "exploratory/runtime.json"
+        ],
+        "model_weights_downloaded": false,
+        "observed_utc": "2026-12-19T01:38:28.779675+00:00"
+      }
+    }
+  ]
+}

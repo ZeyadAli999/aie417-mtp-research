@@ -1,0 +1,92 @@
+[
+  {
+    "checkpoint": "417-ntp.pt",
+    "sha256": "728069ea46ea8a2d6eaeeb55ccafe564113a855311f95c78d84d4ff03248670b",
+    "bytes": 327682879,
+    "verified": true
+  },
+  {
+    "checkpoint": "417-mtp.pt",
+    "sha256": "b0b9cdee9915549e0c902c0ae0a09eca7d2caeca2afbcbc14f9b7f44b9d94372",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "417-ga_mtp.pt",
+    "sha256": "5a67e8cd76fa2457384a1d8768c13b4a2881cfb418913bc01942d2dad94b9424",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "417-alignment_only.pt",
+    "sha256": "ec9cba2d22e79160877e0bed8d7e09ace87653bacaadc997bf66323ec6c26efb",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "417-magnitude_cap_only.pt",
+    "sha256": "8e219e14a155a20ebeca0d07c9dd880200c09554cb71f3530efa53063f06af1c",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "418-ntp.pt",
+    "sha256": "bc1622ba35b9982b9d0b55977f648be752859a38f5b4501f03e28bb512aa6cbe",
+    "bytes": 327682879,
+    "verified": true
+  },
+  {
+    "checkpoint": "418-mtp.pt",
+    "sha256": "0b709433fad8f8501772f43ff2c96c49488f177732210ca02060d200be937ab3",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "418-ga_mtp.pt",
+    "sha256": "e24893f5234e87f1f5a67a8616e3fc35ec00fd85aae60f34836b2c195196a6eb",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "418-alignment_only.pt",
+    "sha256": "79199eff448701dda4aa20e711fbfc7c614b933225c9f1d06f792c5a1d1608b7",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "418-magnitude_cap_only.pt",
+    "sha256": "0bb6dcbc765341ae6663f39a5ee0a767f1534094d3a2a2caf42823d439e06e0d",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "419-ntp.pt",
+    "sha256": "cfa2b275865bf182d932be3311e4823304ecf027187c17211fbe2c9359bc8d3d",
+    "bytes": 327682879,
+    "verified": true
+  },
+  {
+    "checkpoint": "419-mtp.pt",
+    "sha256": "c7ce281c6484d0330d6be6a817b6572349ea305595cad116dc406732207c231e",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "419-ga_mtp.pt",
+    "sha256": "8c826f23ea16722a0553e9cee096316617ef4a2a44b461753bf949015534b35b",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "419-alignment_only.pt",
+    "sha256": "e459176a9572c7b93b1f69bb7df5cc228f0efb1737fbcec9827eba543e5df7af",
+    "bytes": 330042492,
+    "verified": true
+  },
+  {
+    "checkpoint": "419-magnitude_cap_only.pt",
+    "sha256": "e2e07036611982a2b5313ab38e18dc44f000fc94d8447ac8d136b33faa8efaff",
+    "bytes": 330042492,
+    "verified": true
+  }
+]

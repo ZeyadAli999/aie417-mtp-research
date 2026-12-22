@@ -1,0 +1,5 @@
+PASS: 303 inherited Git blobs scanned for credential patterns, restricted paths and GitHub file size. Largest: 2,153,014 bytes (results/review/cache/benchmark.json).
+PASS: 94 original raw archive members, 31 run streams, SHA-256 and credential-pattern scan.
+Project has no top-level license file. Public repository and pinned upstream model and data license metadata verified separately.
+PASS: 30 updated/indexed files checked for credential patterns, sizes and private file classes.
+PASS: 167 relative Markdown targets resolve in the candidate tree. Frozen confirmation notes retain their original archival paths.
